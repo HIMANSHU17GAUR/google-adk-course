@@ -1,0 +1,4 @@
+# Versions used in the videos (Part 1)
+google-adk[db]==2.17.0
+mcp>=2.3,<3
+aiosqlite>=0.22
