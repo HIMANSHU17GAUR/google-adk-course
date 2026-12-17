@@ -6,7 +6,7 @@ The course starts from zero (no AI or coding background needed) and goes all the
 
 **Part 1 (24 lessons, about 3.5 hours)** covers AI and LLM basics, then LLM agents with ADK: tools, sessions and state, structured output, memory, callbacks, agent teams, the limits of agents, and a complete help desk project.
 
-- Watch the course: **COURSE_LINK**
+- **Watch the course:** [Google ADK: from zero to production AI agents · Part 1](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY) (also in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
 - Every agent and script shown in the videos is in [`part1/`](part1). Each video description links to the exact folder.
 - Everything runs **locally on your laptop**. Nothing is deployed to the cloud.
 - Model answers change from run to run, so your wording will differ from the video. That is normal.
@@ -87,30 +87,30 @@ python ask.py "What is an AI agent?"
 
 | Lesson | Topic | Code | Video |
 |---|---|---|---|
-| 1 | Welcome | (no code) | VIDEO_01 |
-| 2 | What is AI, really? | (no code) | VIDEO_02 |
-| 3 | How an LLM works | [`part1/scripts`](part1/scripts) | VIDEO_03 |
-| 4 | Tokens, context and cost | [`part1/scripts`](part1/scripts) | VIDEO_04 |
-| 5 | Prompts that work | [`part1/scripts`](part1/scripts) | VIDEO_05 |
-| 6 | What models cannot do alone | [`part1/l06_limits`](part1/l06_limits), [`part1/scripts`](part1/scripts) | VIDEO_06 |
-| 7 | From chatbot to agent | [`part1/l07_agent_loop`](part1/l07_agent_loop) | VIDEO_07 |
-| 8 | Meet ADK | (no code) | VIDEO_08 |
-| 9 | Set up your laptop | [Set up](#set-up), [`.env.example`](.env.example) | VIDEO_09 |
-| 10 | Your first agent | [`part1/l10_first_agent`](part1/l10_first_agent) | VIDEO_10 |
-| 11 | The ADK web UI | [`part1/l11_web_ui`](part1/l11_web_ui) | VIDEO_11 |
-| 12 | Four ways to run an agent | [`part1/l12_four_ways`](part1/l12_four_ways) | VIDEO_12 |
-| 13 | Instructions that agents follow | [`part1/l13_instructions`](part1/l13_instructions) | VIDEO_13 |
-| 14 | Tools, part 1 | [`part1/l14_tools`](part1/l14_tools) | VIDEO_14 |
-| 15 | Tools, part 2 | [`part1/l15_tools_2`](part1/l15_tools_2) | VIDEO_15 |
-| 16 | Sessions, state and events | [`part1/l16_sessions_state`](part1/l16_sessions_state) | VIDEO_16 |
-| 17 | Structured output | [`part1/l17_structured_output`](part1/l17_structured_output) | VIDEO_17 |
-| 18 | Long-term memory | [`part1/l18_memory`](part1/l18_memory) | VIDEO_18 |
-| 19 | Callbacks | [`part1/l19_callbacks`](part1/l19_callbacks) | VIDEO_19 |
-| 20 | Agent teams, part 1 | [`part1/l20_agent_teams`](part1/l20_agent_teams) | VIDEO_20 |
-| 21 | Agent teams, part 2 | [`part1/l21_agent_teams_2`](part1/l21_agent_teams_2) | VIDEO_21 |
-| 22 | Limits of LLM agents | [`part1/l22_limits`](part1/l22_limits) | VIDEO_22 |
-| 23 | Project: help desk agent | [`part1/l23_project`](part1/l23_project) | VIDEO_23 |
-| 24 | Part 1 review | (no code) | VIDEO_24 |
+| 1 | Welcome | (no code) | [Watch](https://www.youtube.com/watch?v=FcWc25ehm6Q&list=PLDNeCbhHqMyY) |
+| 2 | What is AI, really? | (no code) | [Watch](https://www.youtube.com/watch?v=wB6N5GHcdJ0&list=PLDNeCbhHqMyY) |
+| 3 | How an LLM works | [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=L3EAeuJqSfM&list=PLDNeCbhHqMyY) |
+| 4 | Tokens, context and cost | [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=drIch2BwtnE&list=PLDNeCbhHqMyY) |
+| 5 | Prompts that work | [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=YTfZHdNEOkg&list=PLDNeCbhHqMyY) |
+| 6 | What models cannot do alone | [`part1/l06_limits`](part1/l06_limits), [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=hFGJ6vUBvGM&list=PLDNeCbhHqMyY) |
+| 7 | From chatbot to agent | [`part1/l07_agent_loop`](part1/l07_agent_loop) | [Watch](https://www.youtube.com/watch?v=erw2ju4-rrM&list=PLDNeCbhHqMyY) |
+| 8 | Meet ADK | (no code) | [Watch](https://www.youtube.com/watch?v=Un-slGP9_D4&list=PLDNeCbhHqMyY) |
+| 9 | Set up your laptop | [Set up](#set-up), [`.env.example`](.env.example) | [Watch](https://www.youtube.com/watch?v=08AoA7azf9M&list=PLDNeCbhHqMyY) |
+| 10 | Your first agent | [`part1/l10_first_agent`](part1/l10_first_agent) | [Watch](https://www.youtube.com/watch?v=GrmVtDoNFc8&list=PLDNeCbhHqMyY) |
+| 11 | The ADK web UI | [`part1/l11_web_ui`](part1/l11_web_ui) | [Watch](https://www.youtube.com/watch?v=I4JqI3xpD1o&list=PLDNeCbhHqMyY) |
+| 12 | Four ways to run an agent | [`part1/l12_four_ways`](part1/l12_four_ways) | [Watch](https://www.youtube.com/watch?v=eNkmGH7Rdws&list=PLDNeCbhHqMyY) |
+| 13 | Instructions that agents follow | [`part1/l13_instructions`](part1/l13_instructions) | [Watch](https://www.youtube.com/watch?v=ujwy9RpNgjI&list=PLDNeCbhHqMyY) |
+| 14 | Tools, part 1 | [`part1/l14_tools`](part1/l14_tools) | [Watch](https://www.youtube.com/watch?v=6bnaOfhWipg&list=PLDNeCbhHqMyY) |
+| 15 | Tools, part 2 | [`part1/l15_tools_2`](part1/l15_tools_2) | [Watch](https://www.youtube.com/watch?v=CeKUbd5iiIE&list=PLDNeCbhHqMyY) |
+| 16 | Sessions, state and events | [`part1/l16_sessions_state`](part1/l16_sessions_state) | [Watch](https://www.youtube.com/watch?v=UFXgDhK9BlA&list=PLDNeCbhHqMyY) |
+| 17 | Structured output | [`part1/l17_structured_output`](part1/l17_structured_output) | [Watch](https://www.youtube.com/watch?v=loCo4SJqlso&list=PLDNeCbhHqMyY) |
+| 18 | Long-term memory | [`part1/l18_memory`](part1/l18_memory) | [Watch](https://www.youtube.com/watch?v=Upq9Gdd1xoY&list=PLDNeCbhHqMyY) |
+| 19 | Callbacks | [`part1/l19_callbacks`](part1/l19_callbacks) | [Watch](https://www.youtube.com/watch?v=kxUUNlvKhkI&list=PLDNeCbhHqMyY) |
+| 20 | Agent teams, part 1 | [`part1/l20_agent_teams`](part1/l20_agent_teams) | [Watch](https://www.youtube.com/watch?v=swuOWBk9i40&list=PLDNeCbhHqMyY) |
+| 21 | Agent teams, part 2 | [`part1/l21_agent_teams_2`](part1/l21_agent_teams_2) | [Watch](https://www.youtube.com/watch?v=kvxl08nex5g&list=PLDNeCbhHqMyY) |
+| 22 | Limits of LLM agents | [`part1/l22_limits`](part1/l22_limits) | [Watch](https://www.youtube.com/watch?v=AhLAWNzTmMs&list=PLDNeCbhHqMyY) |
+| 23 | Project: help desk agent | [`part1/l23_project`](part1/l23_project) | [Watch](https://www.youtube.com/watch?v=NtMpTwyPfKY&list=PLDNeCbhHqMyY) |
+| 24 | Part 1 review | (no code) | [Watch](https://www.youtube.com/watch?v=FHg3uz1c3hk&list=PLDNeCbhHqMyY) |
 
 ## Good to know
 
