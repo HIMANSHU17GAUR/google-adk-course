@@ -1,0 +1,17 @@
+# Your settings and keys: never commit these
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Created when you run the lessons
+.adk/
+*.db
+notes.json
+
+# OS files
+.DS_Store
+Thumbs.db
