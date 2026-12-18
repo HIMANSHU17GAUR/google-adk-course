@@ -20,7 +20,7 @@ def get_hotel_price(city: str) -> dict:
 
 searcher = Agent(
     name="searcher",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Searches the web for current travel facts.",
     instruction="Answer briefly using Google Search.",
     tools=[google_search],
@@ -28,7 +28,7 @@ searcher = Agent(
 
 root_agent = Agent(
     name="trip_researcher",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "Help plan a trip. Use searcher for current events "
         "and get_hotel_price for hotel prices."

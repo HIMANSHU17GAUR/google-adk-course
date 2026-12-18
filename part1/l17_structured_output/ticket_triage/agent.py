@@ -16,7 +16,7 @@ class Ticket(BaseModel):
 
 root_agent = Agent(
     name="ticket_triage",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "Read the customer's message and fill in a support "
         "ticket. High priority means money lost or service "

@@ -3,7 +3,7 @@ from google.adk.agents import Agent
 
 root_agent = Agent(
     name="chef",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Suggests quick home recipes.",
     instruction=(
         "You are a friendly home chef. "

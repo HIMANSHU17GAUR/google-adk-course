@@ -18,7 +18,7 @@ def get_weather(city: str) -> dict:
 
 weather_expert = Agent(
     name="weather_expert",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Gives packing advice based on the weather.",
     instruction="Check the weather and give 3 packing tips.",
     tools=[get_weather],
@@ -26,7 +26,7 @@ weather_expert = Agent(
 
 root_agent = Agent(
     name="trip_planner_v1",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "Plan a short trip. Ask weather_expert for packing "
         "advice, then write a 3-line plan."

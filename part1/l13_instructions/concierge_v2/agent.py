@@ -23,6 +23,6 @@ You are the front-desk concierge of Hotel Lotus.
 
 root_agent = Agent(
     name="concierge_v2",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=INSTRUCTION,
 )

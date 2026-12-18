@@ -39,7 +39,7 @@ def book_hotel(city: str, nights: int,
 
 root_agent = Agent(
     name="trip_booker",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "You book hotels. First check the price with "
         "get_hotel_price and tell the total. Then call "

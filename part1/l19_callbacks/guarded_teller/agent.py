@@ -55,7 +55,7 @@ def audit(tool, args, tool_context, tool_response):
 
 root_agent = Agent(
     name="guarded_teller",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "You are a bank teller. Use get_balance. "
         "Answer in one short sentence."

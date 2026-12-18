@@ -42,7 +42,7 @@ def convert_currency(amount: float, from_code: str,
 
 root_agent = Agent(
     name="travel_desk",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "You help travellers. Use get_weather for weather "
         "and convert_currency for money. Never invent "

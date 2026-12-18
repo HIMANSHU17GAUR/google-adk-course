@@ -14,7 +14,7 @@ def check_parcel() -> dict:
 
 agent = Agent(
     name="anxious_tracker",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction="Call check_parcel again and again until "
                 "the parcel is delivered.",
     tools=[check_parcel],

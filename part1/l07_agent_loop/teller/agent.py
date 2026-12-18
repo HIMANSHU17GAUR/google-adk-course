@@ -20,7 +20,7 @@ def get_balance(account_id: str) -> dict:
 
 root_agent = Agent(
     name="teller",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Answers bank balance questions.",
     instruction=(
         "You are a polite bank teller. "

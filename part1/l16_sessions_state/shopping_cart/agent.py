@@ -30,7 +30,7 @@ def set_delivery_city(city: str,
 
 root_agent = Agent(
     name="shopping_cart",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "You run a fruit shop cart. Use the tools to change "
         "the cart. Current cart: {cart?}. "

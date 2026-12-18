@@ -8,7 +8,7 @@ from .tools import (create_ticket, lookup_order,
 
 refund_agent = Agent(
     name="refund_agent",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Explains the refund policy and next steps.",
     instruction=(
         "Refund policy: full refund within 10 days of "
@@ -19,7 +19,7 @@ refund_agent = Agent(
 
 root_agent = Agent(
     name="helpdesk",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Help desk of an online shop.",
     instruction=(
         "You are the help desk of an online shop.\n"

@@ -20,7 +20,7 @@ def get_hotel_price(city: str) -> dict:
 
 root_agent = Agent(
     name="mixed_tools_test",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction="Use your tools.",
     tools=[google_search, get_hotel_price],
 )

@@ -13,7 +13,7 @@ def get_today() -> dict:
 
 root_agent = Agent(
     name="clock_agent",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=("Use get_today for any question about "
                  "dates. Answer in one sentence."),
     tools=[get_today],

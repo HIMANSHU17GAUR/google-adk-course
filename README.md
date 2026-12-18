@@ -114,15 +114,17 @@ python ask.py "What is an AI agent?"
 
 ## Good to know
 
+- **The model:** the code uses `gemini-3.5-flash`. The videos show `gemini-2.5-flash`, whose published retirement date on Vertex AI (20 October 2026) has passed. Only the model name changed; answers will be worded a little differently from the videos.
 - **Folders ending in `_v1`** (`trip_planner_v1`, `helpdesk_v1`) are the first versions shown in the videos, with the real mistake still in them. Run them to see the problem, then compare with the fixed folder next to them.
 - **Lesson 12** starts the API server on port 8080 (`adk api_server --port 8080`), so it does not clash with `adk web` on port 8000.
 - **Lesson 15** `notes_mcp` starts a small local MCP server for you; `web_researcher` uses Google Search through Gemini.
+  `mixed_tools_test` puts Google Search next to a function tool in one agent. In the video, `gemini-2.5-flash` rejects that with a 400 error. `gemini-3.5-flash` accepts it. The fix shown in the video, `trip_researcher` (search in its own agent, used as a tool), works with both models and is still a good way to keep search separate.
 - **Lesson 16** `cart_db_demo.py` creates a local SQLite file, `carts.db`. Delete it to start fresh.
 - Agents keep their `adk run` / `adk web` sessions in a `.adk` folder inside the agent folder. It is ignored by git.
 
 ## Versions
 
-Tested with `google-adk` 2.17.0, `google-genai` 3.11.1 and `gemini-2.5-flash`. ADK changes quickly; if a newer version behaves differently, install the pinned versions from `requirements.txt`.
+Tested with `google-adk` 2.17.0, `google-genai` 3.11.1 and `gemini-3.5-flash` on 18 December 2026 (the videos were recorded with `gemini-2.5-flash`). ADK changes quickly; if a newer version behaves differently, install the pinned versions from `requirements.txt`.
 
 ## License
 

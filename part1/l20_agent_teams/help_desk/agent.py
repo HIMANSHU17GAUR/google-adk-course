@@ -26,7 +26,7 @@ def check_service_status(area: str) -> dict:
 
 billing_agent = Agent(
     name="billing_agent",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Handles bills, payments and refunds.",
     instruction="Solve billing questions with get_invoice. "
                 "Be brief.",
@@ -35,7 +35,7 @@ billing_agent = Agent(
 
 tech_agent = Agent(
     name="tech_agent",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Handles internet, login and app problems.",
     instruction="Solve technical problems. Use "
                 "check_service_status for outages. Be brief.",
@@ -44,7 +44,7 @@ tech_agent = Agent(
 
 root_agent = Agent(
     name="help_desk",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     description="Front desk of an internet provider.",
     instruction=(
         "You are the front desk. Do not solve problems "

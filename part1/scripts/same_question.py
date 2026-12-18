@@ -7,5 +7,5 @@ QUESTION = ("Suggest one name for a tea shop. "
 
 for i in range(1, 4):
     reply = client.models.generate_content(
-        model="gemini-2.5-flash", contents=QUESTION)
+        model="gemini-3.5-flash", contents=QUESTION)
     print(f"Try {i}: {reply.text.strip()}")

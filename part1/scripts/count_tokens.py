@@ -7,7 +7,7 @@ import sys
 from google import genai
 
 client = genai.Client()
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash"
 text = " ".join(sys.argv[1:]) or "Namaste! How are you today?"
 
 count = client.models.count_tokens(model=MODEL, contents=text)

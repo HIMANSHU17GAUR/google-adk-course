@@ -10,7 +10,7 @@ client = genai.Client()  # uses your gcloud login (Vertex AI)
 
 question = " ".join(sys.argv[1:]) or "Say hello in 5 words."
 reply = client.models.generate_content(
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     contents=question,
 )
 print(reply.text.strip())

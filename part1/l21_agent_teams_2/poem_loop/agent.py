@@ -4,7 +4,7 @@ from google.adk.tools import exit_loop
 
 poet = Agent(
     name="poet",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "Write a 4-line poem on the user's topic. If there "
         "is feedback, improve the poem.\n"
@@ -15,7 +15,7 @@ poet = Agent(
 
 critic = Agent(
     name="critic",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "Review this poem: {poem}\n"
         "House rule: exactly 4 lines, and the last line "

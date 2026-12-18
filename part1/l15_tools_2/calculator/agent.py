@@ -4,7 +4,7 @@ from google.adk.code_executors import BuiltInCodeExecutor
 
 root_agent = Agent(
     name="calculator",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "Solve maths and data questions by writing and "
         "running Python code. Show the final number clearly."

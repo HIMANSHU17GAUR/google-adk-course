@@ -10,7 +10,7 @@ from google.genai import types
 
 agent = Agent(
     name="cafe_buddy",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction=(
         "You are a cafe assistant. If you remember the "
         "customer from earlier visits, use it. "

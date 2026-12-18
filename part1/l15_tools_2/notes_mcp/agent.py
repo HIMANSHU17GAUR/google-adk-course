@@ -12,7 +12,7 @@ SERVER = Path(__file__).with_name("notes_server.py")
 
 root_agent = Agent(
     name="notes_mcp",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
     instruction="Help the user keep short notes.",
     tools=[McpToolset(
         connection_params=StdioConnectionParams(

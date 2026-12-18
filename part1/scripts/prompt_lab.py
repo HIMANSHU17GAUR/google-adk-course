@@ -12,7 +12,7 @@ Format: one sentence, under 20 words, no emojis."""
 
 for name, prompt in [("VAGUE", VAGUE), ("CLEAR", CLEAR)]:
     reply = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash",
         contents=prompt,
         config=types.GenerateContentConfig(temperature=0.7),
     )
