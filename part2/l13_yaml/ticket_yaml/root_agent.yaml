@@ -1,0 +1,11 @@
+# The ticket router from lesson 8, written as YAML.
+agent_class: Workflow
+name: ticket_yaml
+edges:
+  - - START
+    - label.yaml
+    - .agent.router
+  - - router
+    - billing: .agent.billing
+      tech: .agent.tech
+      __DEFAULT__: .agent.human

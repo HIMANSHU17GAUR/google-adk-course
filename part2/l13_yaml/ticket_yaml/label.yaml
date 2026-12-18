@@ -1,0 +1,8 @@
+agent_class: LlmAgent
+name: label
+model: gemini-3.1-flash-lite
+instruction: |
+  Label this support message.
+  Urgent means money lost, or the service is down.
+output_schema:
+  name: ticket_yaml.agent.Label
