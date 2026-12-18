@@ -1,0 +1,19 @@
+[0:03] Copying agent source code...
+[0:03] Copying agent source code complete.
+[0:03] Resolving files and dependencies...
+[0:03] Reading agent platform config from /Users/Shared/adk-course/part2/l29_deploy/refund_cloud/.agent_engine_config.json
+[0:03] Initializing Agent Platform client...
+[0:03] Agent Platform client initialized with project and region.
+[0:03] Deploying to Agent Platform...
+[0:06] Updating existing instance with display name "adk-course-refund": projects/123456789/locations/us-central1/reasoningEngines/ENGINE_ID
+[0:06] Creating Dockerfile...
+[0:06] Dockerfile created at /Users/Shared/adk-course/part2/l29_deploy/refund_cloud_tmp20261218_085914/Dockerfile.
+[3:04] Deployed to Agent Platform: projects/123456789/locations/us-central1/reasoningEngines/ENGINE_ID
+[3:04] 
+[3:04] 🎉 View your deployed agent here:
+[3:04] https://console.cloud.google.com/vertex-ai/agents/agent-engines/locations/us-central1/agent-engines/ENGINE_ID/playground?project=123456789
+[3:04] 
+[3:04] To make this agent available in Gemini Enterprise, register it by following:
+[3:04] https://docs.cloud.google.com/gemini/enterprise/docs/register-and-manage-an-adk-agent
+[3:04] 
+[3:04] Cleaning up the temp folder: /Users/Shared/adk-course/part2/l29_deploy/refund_cloud_tmp20261218_085914

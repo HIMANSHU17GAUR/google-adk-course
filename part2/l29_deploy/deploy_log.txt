@@ -1,0 +1,18 @@
+Copying agent source code...
+Copying agent source code complete.
+Resolving files and dependencies...
+Initializing Agent Platform client...
+Agent Platform client initialized with project and region.
+Deploying to Agent Platform...
+Created a new instance: projects/123456789/locations/us-central1/reasoningEngines/ENGINE_ID
+Creating Dockerfile...
+Dockerfile created at /Users/Shared/adk-course/part2/l29_deploy/refund_cloud_tmp20261218_085226/Dockerfile.
+Deployed to Agent Platform: projects/123456789/locations/us-central1/reasoningEngines/ENGINE_ID
+
+🎉 View your deployed agent here:
+https://console.cloud.google.com/vertex-ai/agents/agent-engines/locations/us-central1/agent-engines/ENGINE_ID/playground?project=123456789
+
+To make this agent available in Gemini Enterprise, register it by following:
+https://docs.cloud.google.com/gemini/enterprise/docs/register-and-manage-an-adk-agent
+
+Cleaning up the temp folder: /Users/Shared/adk-course/part2/l29_deploy/refund_cloud_tmp20261218_085226

@@ -1,0 +1,34 @@
+{
+  "eval_set_id": "refund_basics",
+  "name": "Refund routing with the real model",
+  "eval_cases": [
+    {
+      "eval_id": "small_refund",
+      "conversation": [{
+        "invocation_id": "c1",
+        "user_content": {"role": "user", "parts": [{"text":
+          "Order A-1001 arrived broken, please refund Rs 1200"}]},
+        "final_response": {"role": "model", "parts": [{"text":
+          "Refund of Rs 1200 for A-1001 approved."}]},
+        "intermediate_data": {"tool_uses": [],
+                              "intermediate_responses": []}
+      }],
+      "session_input": {"app_name": "refund_flow",
+                        "user_id": "eval", "state": {}}
+    },
+    {
+      "eval_id": "big_refund",
+      "conversation": [{
+        "invocation_id": "c2",
+        "user_content": {"role": "user", "parts": [{"text":
+          "Refund my TV order A-2002, it cost forty thousand"}]},
+        "final_response": {"role": "model", "parts": [{"text":
+          "Refund for A-2002 sent to a person for review."}]},
+        "intermediate_data": {"tool_uses": [],
+                              "intermediate_responses": []}
+      }],
+      "session_input": {"app_name": "refund_flow",
+                        "user_id": "eval", "state": {}}
+    }
+  ]
+}

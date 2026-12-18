@@ -1,0 +1,6 @@
+# Part 2: ADK workflows (ADK 2.17.1)
+google-adk[db,eval]==2.17.1
+pytest>=8
+
+# Lesson 29 only (deploy to Agent Runtime): uncomment
+# google-adk[gcp]==2.17.1
