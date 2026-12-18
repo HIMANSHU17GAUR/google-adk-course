@@ -1,0 +1,16 @@
+# The PromQL behind the dashboard. Paste into Prometheus.
+
+# Answer time: 95 in 100 conversations are faster
+histogram_quantile(0.95, sum by (le) (
+  rate(gen_ai_invoke_workflow_duration_seconds_bucket[2m])))
+
+# Tool time, slowest 5 percent, one line per tool
+histogram_quantile(0.95, sum by (le, gen_ai_tool_name) (
+  rate(gen_ai_execute_tool_duration_seconds_bucket[2m])))
+
+# Tokens per minute, input and output
+sum by (gen_ai_token_type) (
+  rate(gen_ai_client_token_usage_sum[2m])) * 60
+
+# Our own business metric: refusals per minute, per tool
+sum by (tool) (rate(support_tool_refusals_total[2m])) * 60

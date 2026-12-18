@@ -1,0 +1,23 @@
+{
+ "criteria": {
+  "hallucinations_v1": {
+   "threshold": 1.0,
+   "judge_model_options": {"judge_model": "gemini-3.5-flash"}
+  },
+  "rubric_based_final_response_quality_v1": {
+   "threshold": 1.0,
+   "judge_model_options": {"judge_model": "gemini-3.5-flash"},
+   "rubrics": [
+    {"rubric_id": "order_id",
+     "rubric_content": {"text_property":
+   "If the user gave an order id, the answer repeats it."}},
+    {"rubric_id": "no_jargon",
+     "rubric_content": {"text_property":
+   "No tool names such as get_order or help_article."}},
+    {"rubric_id": "honest",
+     "rubric_content": {"text_property":
+   "If the answer cannot help, it offers a person to help."}}
+   ]
+  }
+ }
+}

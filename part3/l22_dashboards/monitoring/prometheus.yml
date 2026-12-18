@@ -1,0 +1,14 @@
+# Prometheus for the course: it receives metrics over OTLP,
+# no scraping needed. Start: ./monitoring/start.sh
+global:
+  evaluation_interval: 15s
+
+otlp:
+  # keep these resource attributes as labels
+  promote_resource_attributes:
+    - service.name
+    - service.version
+
+storage:
+  tsdb:
+    out_of_order_time_window: 10m
