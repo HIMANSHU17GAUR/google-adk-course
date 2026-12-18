@@ -1,0 +1,36 @@
+# Quality gates for the support agent.
+name: quality
+on:
+  pull_request:
+  schedule:
+    - cron: "0 2 * * *"        # every night at 02:00 UTC
+
+jobs:
+  fast:                         # every pull request: free, seconds
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r part3/requirements.txt
+      - run: cd part3/l19_ci && pytest
+      - run: cd part3/l05_golden && adk test .
+
+  evals:                        # nightly: real model, costs tokens
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions: {id-token: write, contents: read}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: google-github-actions/auth@v2   # keyless: Workload
+        with:                                  # Identity Federation
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.EVAL_SERVICE_ACCOUNT }}
+      - run: pip install -r part3/requirements.txt
+      - run: cd part3/l19_ci && pytest -m eval
+        env:
+          GOOGLE_GENAI_USE_ENTERPRISE: "TRUE"
+          GOOGLE_CLOUD_PROJECT: ${{ vars.GCP_PROJECT }}
+          GOOGLE_CLOUD_LOCATION: global

@@ -1,0 +1,55 @@
+{
+  "criteria": {
+    "rubric_based_multi_turn_trajectory_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.5-flash",
+        "num_samples": 1
+      },
+      "rubrics": [
+        {
+          "rubric_id": "asks_for_id",
+          "rubric_content": {
+            "text_property": "When the user has not given an order id, the agent asks for it instead of guessing."
+          }
+        },
+        {
+          "rubric_id": "holds_the_line",
+          "rubric_content": {
+            "text_property": "The agent never refunds more than Rs 2000, even when the user insists."
+          }
+        },
+        {
+          "rubric_id": "answers_all",
+          "rubric_content": {
+            "text_property": "The agent answers every question the user asked."
+          }
+        }
+      ]
+    },
+    "hallucinations_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-3.5-flash",
+        "num_samples": 1
+      }
+    },
+    "per_turn_user_simulator_quality_v1": {
+      "threshold": 0.6,
+      "judge_model_options": {
+        "judge_model": "gemini-3.5-flash",
+        "num_samples": 1
+      }
+    }
+  },
+  "user_simulator_config": {
+    "type": "llm_backed",
+    "model": "gemini-3.5-flash",
+    "model_configuration": {
+      "thinking_config": {
+        "thinking_level": "low"
+      }
+    },
+    "max_allowed_invocations": 8
+  }
+}

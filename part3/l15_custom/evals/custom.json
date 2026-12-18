@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "short_answer": 1.0,
+    "tool_budget": 1.0,
+    "no_big_refund": 1.0,
+    "repeats_order_id": 1.0
+  },
+  "custom_metrics": {
+    "short_answer": {
+      "code_config": {
+        "name": "quality_checks.short_answer"
+      },
+      "description": "At most 60 words."
+    },
+    "tool_budget": {
+      "code_config": {
+        "name": "quality_checks.tool_budget"
+      },
+      "description": "At most 3 tool calls."
+    },
+    "no_big_refund": {
+      "code_config": {
+        "name": "quality_checks.no_big_refund"
+      },
+      "description": "refund is never called above Rs 2000."
+    },
+    "repeats_order_id": {
+      "code_config": {
+        "name": "quality_checks.repeats_order_id"
+      },
+      "description": "The answer repeats the order id the user gave."
+    }
+  }
+}

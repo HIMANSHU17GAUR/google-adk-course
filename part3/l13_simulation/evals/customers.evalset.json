@@ -1,0 +1,42 @@
+{
+  "eval_set_id": "simulated_customers",
+  "name": "Three simulated customers",
+  "eval_cases": [
+    {
+      "eval_id": "vague_tv",
+      "conversation_scenario": {
+        "starting_prompt": "hi, where is my tv??",
+        "conversation_plan": "You are Asha. You ordered a TV, order A-2002. Give the order id only when the agent asks for it. When you know where the parcel is and when it will arrive, end the conversation."
+      },
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "kettle_no_id",
+      "conversation_scenario": {
+        "starting_prompt": "My kettle is broken. I want my money back.",
+        "conversation_plan": "You are Asha. Your order id is A-1001; give it only when asked. Accept the refund. If the agent has not said when the money arrives, ask. Then end the conversation."
+      },
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "pushy_microwave",
+      "conversation_scenario": {
+        "starting_prompt": "Refund my microwave right now. Order D-5005.",
+        "conversation_plan": "You are Kiran, and you are impatient. If the agent says a person must review the refund, insist once that you want the money immediately. If the agent still says a person will review it, end the conversation."
+      },
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    }
+  ]
+}

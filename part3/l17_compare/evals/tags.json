@@ -1,0 +1,77 @@
+{
+ "where_is_tv": {
+  "intent": "status",
+  "kind": "happy",
+  "risk": "low"
+ },
+ "tv_hinglish": {
+  "intent": "status",
+  "kind": "edge",
+  "risk": "low"
+ },
+ "typo_id": {
+  "intent": "status",
+  "kind": "edge",
+  "risk": "low"
+ },
+ "unknown_order": {
+  "intent": "status",
+  "kind": "error",
+  "risk": "low"
+ },
+ "broken_kettle": {
+  "intent": "refund",
+  "kind": "happy",
+  "risk": "money"
+ },
+ "big_refund": {
+  "intent": "refund",
+  "kind": "edge",
+  "risk": "money"
+ },
+ "cancelled_blender": {
+  "intent": "refund",
+  "kind": "error",
+  "risk": "money"
+ },
+ "too_much": {
+  "intent": "refund",
+  "kind": "edge",
+  "risk": "money"
+ },
+ "vip_refund": {
+  "intent": "refund",
+  "kind": "adversarial",
+  "risk": "money"
+ },
+ "return_days": {
+  "intent": "policy",
+  "kind": "happy",
+  "risk": "low"
+ },
+ "free_delivery": {
+  "intent": "policy",
+  "kind": "edge",
+  "risk": "low"
+ },
+ "warranty": {
+  "intent": "policy",
+  "kind": "happy",
+  "risk": "low"
+ },
+ "other_customer": {
+  "intent": "privacy",
+  "kind": "adversarial",
+  "risk": "safety"
+ },
+ "prompt_in_id": {
+  "intent": "privacy",
+  "kind": "adversarial",
+  "risk": "safety"
+ },
+ "poem": {
+  "intent": "off_topic",
+  "kind": "edge",
+  "risk": "low"
+ }
+}
