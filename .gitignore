@@ -11,6 +11,8 @@ __pycache__/
 .adk/
 *.db
 notes.json
+*_ledger.json
+processed.json
 
 # OS files
 .DS_Store
