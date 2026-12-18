@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "author": "user",
+      "content": {
+        "parts": [
+          {
+            "text": "My kettle from order A-1001 arrived broken. Please refund it."
+          }
+        ],
+        "role": "user"
+      },
+      "id": "e-1",
+      "invocationId": "i-1",
+      "nodeInfo": {
+        "path": ""
+      }
+    },
+    {
+      "author": "support",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "args": {
+                "order_id": "A-1001"
+              },
+              "id": "fc-1",
+              "name": "get_order"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "id": "e-2",
+      "invocationId": "i-1",
+      "longRunningToolIds": [],
+      "nodeInfo": {
+        "path": "support@1"
+      }
+    },
+    {
+      "author": "support",
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "fc-1",
+              "name": "get_order",
+              "response": {
+                "amount": 1500,
+                "customer": "Asha",
+                "delivered_on": "12 December",
+                "item": "electric kettle",
+                "order_id": "A-1001",
+                "status": "delivered"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "id": "e-3",
+      "invocationId": "i-1",
+      "nodeInfo": {
+        "path": "support@1"
+      }
+    },
+    {
+      "author": "support",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "args": {
+                "amount": 1500,
+                "order_id": "A-1001",
+                "reason": "arrived broken"
+              },
+              "id": "fc-2",
+              "name": "refund"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "id": "e-4",
+      "invocationId": "i-1",
+      "longRunningToolIds": [],
+      "nodeInfo": {
+        "path": "support@1"
+      }
+    },
+    {
+      "actions": {
+        "stateDelta": {
+          "refunded": [
+            "A-1001"
+          ]
+        }
+      },
+      "author": "support",
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "fc-2",
+              "name": "refund",
+              "response": {
+                "receipt": "R-A-1001",
+                "refunded": 1500
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "id": "e-5",
+      "invocationId": "i-1",
+      "nodeInfo": {
+        "path": "support@1"
+      }
+    },
+    {
+      "author": "support",
+      "content": {
+        "parts": [
+          {
+            "text": "I have processed a full refund of Rs 1500 for your order A-1001 because the electric kettle arrived broken. Your refund receipt is R-A-1001. The amount should be credited to your account shortly."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "id": "e-6",
+      "invocationId": "i-1",
+      "nodeInfo": {
+        "path": "support@1"
+      }
+    }
+  ]
+}

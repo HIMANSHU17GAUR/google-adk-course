@@ -8,9 +8,11 @@ The course starts from zero (no AI or coding background needed) and goes all the
 
 **Part 2 (32 lessons, about 4.75 hours)** covers ADK workflows, from the first graph to production: Gemini 3 and Gemini 4 models, routing, parallel work, loops, nested and dynamic workflows, collaborative agents, retries, human approval, durable runs, event-driven agents, observability, testing, security, migration from ADK 1.x, deployment to Google Cloud, and a complete refund-system capstone. See [`part2/README.md`](part2/README.md).
 
-- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY) and [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po) (both in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
-- Every agent and script shown in the videos is in [`part1/`](part1) and [`part2/`](part2). Each video description links to the exact folder.
-- Everything runs **locally on your laptop**. The only exception is Part 2, lesson 29, which deploys to Google Cloud.
+**Part 3 (27 lessons, about 4 hours)** is about quality: unit tests for tools, a fake model, golden replays, eval sets and `adk eval`, trajectory metrics, AI judges and rubrics, grounding, cost, simulated customers, repeated runs, custom metrics, eval datasets, choosing a model, prompt optimization, quality gates in CI, logs, OpenTelemetry traces, Prometheus and Grafana, Cloud Logging and Cloud Trace, BigQuery agent analytics, nightly checks on real conversations, and a capstone quality gate. See [`part3/README.md`](part3/README.md).
+
+- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY), [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po) and [Part 3: Quality](https://www.youtube.com/playlist?list=PLQ1bMaaKBZPA) (all in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
+- Every agent and script shown in the videos is in [`part1/`](part1), [`part2/`](part2) and [`part3/`](part3). Each video description links to the exact folder.
+- Everything runs **locally on your laptop**. The only exceptions are Part 2, lesson 29, which deploys to Google Cloud, and Part 3, lessons 23 and 24, which use Google Cloud Logging, Cloud Trace and BigQuery.
 - Model answers change from run to run, so your wording will differ from the video. That is normal.
 
 ## What you need

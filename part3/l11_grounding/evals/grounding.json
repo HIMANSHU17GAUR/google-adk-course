@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "hallucinations_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.5-flash"
+      }
+    }
+  }
+}

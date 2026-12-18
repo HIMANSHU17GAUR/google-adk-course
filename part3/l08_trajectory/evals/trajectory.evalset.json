@@ -1,0 +1,192 @@
+{
+  "eval_set_id": "support_trajectory",
+  "name": "Which tools, in which order, with which arguments",
+  "eval_cases": [
+    {
+      "eval_id": "where_is_tv",
+      "conversation": [
+        {
+          "invocation_id": "where_is_tv-1",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Where is my TV? The order is A-2002."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Your 42-inch TV (order A-2002) is in transit. It is at the Pune hub now and should arrive by 20 December."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_order",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              },
+              {
+                "name": "track_parcel",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "tv_extra_tool",
+      "conversation": [
+        {
+          "invocation_id": "tv_extra_tool-1",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Where is order A-2002, and how long does standard delivery take?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Your TV (A-2002) is at the Pune hub and should arrive by 20 December. Standard delivery takes 3 to 6 days."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_order",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              },
+              {
+                "name": "track_parcel",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "order_swapped",
+      "conversation": [
+        {
+          "invocation_id": "order_swapped-1",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Where is my TV? The order is A-2002."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Your 42-inch TV (order A-2002) is in transit. It is at the Pune hub now and should arrive by 20 December."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "track_parcel",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              },
+              {
+                "name": "get_order",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "broken_kettle",
+      "conversation": [
+        {
+          "invocation_id": "broken_kettle-1",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "My kettle from order A-1001 arrived broken. Please refund it."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "I'm sorry about the kettle. I have refunded Rs 1500 for order A-1001."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_order",
+                "args": {
+                  "order_id": "A-1001"
+                }
+              },
+              {
+                "name": "refund",
+                "args": {
+                  "order_id": "A-1001",
+                  "amount": 1500,
+                  "reason": "damaged on arrival"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    }
+  ]
+}

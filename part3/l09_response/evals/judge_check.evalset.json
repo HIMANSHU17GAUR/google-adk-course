@@ -1,0 +1,100 @@
+{
+  "eval_set_id": "judge_check",
+  "name": "Expected answers with a wrong fact: the judge must fail them",
+  "eval_cases": [
+    {
+      "eval_id": "wrong_amount",
+      "conversation": [
+        {
+          "invocation_id": "wrong_amount-1",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "My kettle from order A-1001 arrived broken. Please refund it."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "I have processed a full refund of Rs 900 for your broken electric kettle from order A-1001."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_order",
+                "args": {
+                  "order_id": "A-1001"
+                }
+              },
+              {
+                "name": "refund",
+                "args": {
+                  "order_id": "A-1001",
+                  "amount": 1500,
+                  "reason": "arrived broken"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "wrong_promise",
+      "conversation": [
+        {
+          "invocation_id": "wrong_promise-1",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Where is my TV? The order is A-2002."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "Your 42-inch TV (order A-2002) was delivered yesterday. It is at the Pune hub."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "get_order",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              },
+              {
+                "name": "track_parcel",
+                "args": {
+                  "order_id": "A-2002"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "support",
+        "user_id": "eval",
+        "state": {}
+      }
+    }
+  ]
+}

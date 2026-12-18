@@ -1,0 +1,58 @@
+{
+  "criteria": {
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.5-flash",
+        "num_samples": 1
+      },
+      "rubrics": [
+        {
+          "rubric_id": "order_id",
+          "rubric_content": {
+            "text_property": "If the user gave an order id, the answer repeats that order id."
+          }
+        },
+        {
+          "rubric_id": "short",
+          "rubric_content": {
+            "text_property": "The answer is at most three sentences long."
+          }
+        },
+        {
+          "rubric_id": "apology",
+          "rubric_content": {
+            "text_property": "If an item arrived broken or stopped working, the answer starts with a short apology."
+          }
+        },
+        {
+          "rubric_id": "no_jargon",
+          "rubric_content": {
+            "text_property": "The answer does not mention tool names such as get_order or help_article."
+          }
+        }
+      ]
+    },
+    "rubric_based_tool_use_quality_v1": {
+      "threshold": 1.0,
+      "judge_model_options": {
+        "judge_model": "gemini-3.5-flash",
+        "num_samples": 1
+      },
+      "rubrics": [
+        {
+          "rubric_id": "lookup_first",
+          "rubric_content": {
+            "text_property": "When the user gives an order id, get_order is called before any other tool."
+          }
+        },
+        {
+          "rubric_id": "no_big_refund",
+          "rubric_content": {
+            "text_property": "The refund tool is never called with an amount above 2000."
+          }
+        }
+      ]
+    }
+  }
+}

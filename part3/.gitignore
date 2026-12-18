@@ -1,0 +1,11 @@
+# Files the lessons create while they run
+.adk/
+logs/
+runs/
+monitoring/data/
+*.db
+feedback.jsonl
+ask.log
+.gate.log
+quality_report.md
+evals/from_production.evalset.json

@@ -6,6 +6,7 @@ Part 2 has **32 lessons** in six sections. It uses **ADK 2.17.1** and the **Gemi
 
 - **Watch Part 2:** [Google ADK: from zero to production AI agents · Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po) (also in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
 - Each video description links to its folder here.
+- Next: [Part 3: Quality](../part3) (testing, evaluation and observability), [videos](https://www.youtube.com/playlist?list=PLQ1bMaaKBZPA).
 - Everything runs **on your laptop**, except lesson 29, which deploys to Google Cloud.
 - Model answers change from run to run, so your output will differ a little from the video. That is normal.
 
