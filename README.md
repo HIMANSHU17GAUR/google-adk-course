@@ -8,7 +8,7 @@ The course starts from zero (no AI or coding background needed) and goes all the
 
 **Part 2 (32 lessons, about 4.75 hours)** covers ADK workflows, from the first graph to production: Gemini 3 and Gemini 4 models, routing, parallel work, loops, nested and dynamic workflows, collaborative agents, retries, human approval, durable runs, event-driven agents, observability, testing, security, migration from ADK 1.x, deployment to Google Cloud, and a complete refund-system capstone. See [`part2/README.md`](part2/README.md).
 
-- **Watch the course:** [Google ADK: from zero to production AI agents · Part 1](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY) (Part 1 and Part 2 are both in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
+- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY) and [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po) (both in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
 - Every agent and script shown in the videos is in [`part1/`](part1) and [`part2/`](part2). Each video description links to the exact folder.
 - Everything runs **locally on your laptop**. The only exception is Part 2, lesson 29, which deploys to Google Cloud.
 - Model answers change from run to run, so your wording will differ from the video. That is normal.

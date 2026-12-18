@@ -4,7 +4,7 @@ Code for **Part 2** of the free video course **"Google ADK: from zero to product
 
 Part 2 has **32 lessons** in six sections. It uses **ADK 2.17.1** and the **Gemini 3** models, and explains every Gemini 3 and Gemini 4 model and when to use each.
 
-- Watch Part 2: in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses)
+- **Watch Part 2:** [Google ADK: from zero to production AI agents · Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po) (also in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
 - Each video description links to its folder here.
 - Everything runs **on your laptop**, except lesson 29, which deploys to Google Cloud.
 - Model answers change from run to run, so your output will differ a little from the video. That is normal.
@@ -41,40 +41,40 @@ python time_it.py     # scripts run from the same folder
 
 ## Lessons
 
-| # | Lesson | Folder | What is inside |
-|---|---|---|---|
-| 1 | Welcome to part 2 | (no code) | Course map and setup |
-| 2 | Gemini 3 models | `scripts/` | `model_lab.py`, `thinking_lab.py`: compare models and thinking levels |
-| 3 | Gemini 4, fallbacks and quotas | `l03_models/` | `ask.py`, a fallback agent, a strict agent |
-| 4 | Why workflows | `l04_first_workflow/` | The same leave request as an agent and as a workflow |
-| 5 | Nodes in depth | `l05_nodes/` | Cafe order with five kinds of node; two broken on purpose |
-| 6 | Passing data between nodes | `l06_data/` | Parcel flow: output, message and state; the placeholder trap |
-| 7 | State in depth | `l07_state/` | Cart flow: state scopes and artifacts |
-| 8 | Routing | `l08_routing/` | Ticket router; the silent failure; ClassifierNode |
-| 9 | Parallel branches and JoinNode | `l09_parallel/` | Loan check; blocking vs async timing; a failing branch |
-| 10 | Parallel workers | `l10_workers/` | Review batch, strict vs safe price batch |
-| 11 | Loops | `l11_loops/` | Slogan loop with a counter, judge loop, cycle error |
-| 12 | Nested workflows and workflows as tools | `l12_nesting/` | Shop assistant with a workflow tool; returns flow |
-| 13 | Workflows in YAML | `l13_yaml/` | Ticket workflow in YAML, with a test |
-| 14 | Dynamic workflows | `l14_dynamic/` | Menu translation with `ctx.run_node` |
-| 15 | Checkpoints and resume | `l15_checkpoints/` | What reruns after a pause; stable run ids |
-| 16 | Collaborative agents | `l16_collab/` | Help desk coordinator with task and single-turn helpers |
-| 17 | Mixing styles | `l17_mixing/` | Insurance claim: agent intake, then a workflow |
-| 18 | Retries and timeouts | `l18_retries/` | Courier tracker with `RetryConfig`; model retries |
-| 19 | Designing for failure | `l19_failures/` | Trip saga with compensation; graph fallback |
-| 20 | People in the loop | `l20_hitl/` | Expense approval with `RequestInput` |
-| 21 | Approvals in practice | `l21_approvals/` | Confirmation gates, credential requests, approving over HTTP |
-| 22 | Durable runs | `l22_durable/` | Nightly report that resumes after a crash |
-| 23 | Event-driven agents | `l23_ambient/` | Pub/Sub style ticket events, locally |
-| 24 | Running workflows | `l24_running/` | Inspect every event of a run |
-| 25 | Observability | `l25_observe/` | Traces and a cost plugin |
-| 26 | Testing workflows | `l26_testing/` | Unit tests, graph tests with fakes, an eval set |
-| 27 | Security | `l27_security/` | Prompt injection attack, limits in code, redaction plugin |
-| 28 | Migrating from 1.x | `l28_migration/` | The same pipeline in ADK 1.x and 2.x style |
-| 29 | Deploy to Google Cloud | `l29_deploy/` | Deploy, call (Python and curl), update and delete on Agent Runtime |
-| 30 | Patterns and common mistakes | `l30_patterns/` | Six broken workflows and what ADK says |
-| 31 | Capstone: build it | `l31_capstone/` | A complete refund system |
-| 32 | Capstone: harden it | `l31_capstone/` | 17 tests; a manager approves the next day after a restart |
+| # | Lesson | Video | Folder | What is inside |
+|---|---|---|---|---|
+| 1 | Welcome to part 2 | [Watch](https://www.youtube.com/watch?v=X84MzS39Qjw&list=PLZ-Gfmv7C0po) | (no code) | Course map and setup |
+| 2 | Gemini 3 models | [Watch](https://www.youtube.com/watch?v=fPqC2XLcv-c&list=PLZ-Gfmv7C0po) | [`scripts`](scripts) | `model_lab.py`, `thinking_lab.py`: compare models and thinking levels |
+| 3 | Gemini 4, fallbacks and quotas | [Watch](https://www.youtube.com/watch?v=1dtlZBRtcNw&list=PLZ-Gfmv7C0po) | [`l03_models`](l03_models) | `ask.py`, a fallback agent, a strict agent |
+| 4 | Why workflows | [Watch](https://www.youtube.com/watch?v=PJsxUSofhN4&list=PLZ-Gfmv7C0po) | [`l04_first_workflow`](l04_first_workflow) | The same leave request as an agent and as a workflow |
+| 5 | Nodes in depth | [Watch](https://www.youtube.com/watch?v=GoNRB0gnuYY&list=PLZ-Gfmv7C0po) | [`l05_nodes`](l05_nodes) | Cafe order with five kinds of node; two broken on purpose |
+| 6 | Passing data between nodes | [Watch](https://www.youtube.com/watch?v=qsnwgNaI0dk&list=PLZ-Gfmv7C0po) | [`l06_data`](l06_data) | Parcel flow: output, message and state; the placeholder trap |
+| 7 | State in depth | [Watch](https://www.youtube.com/watch?v=nAsf7M9C-fQ&list=PLZ-Gfmv7C0po) | [`l07_state`](l07_state) | Cart flow: state scopes and artifacts |
+| 8 | Routing | [Watch](https://www.youtube.com/watch?v=8y0ba7JTFTA&list=PLZ-Gfmv7C0po) | [`l08_routing`](l08_routing) | Ticket router; the silent failure; ClassifierNode |
+| 9 | Parallel branches and JoinNode | [Watch](https://www.youtube.com/watch?v=Z1qB1tVm8yU&list=PLZ-Gfmv7C0po) | [`l09_parallel`](l09_parallel) | Loan check; blocking vs async timing; a failing branch |
+| 10 | Parallel workers | [Watch](https://www.youtube.com/watch?v=CdoC8XJ1eDs&list=PLZ-Gfmv7C0po) | [`l10_workers`](l10_workers) | Review batch, strict vs safe price batch |
+| 11 | Loops | [Watch](https://www.youtube.com/watch?v=gz9RjnYLgMA&list=PLZ-Gfmv7C0po) | [`l11_loops`](l11_loops) | Slogan loop with a counter, judge loop, cycle error |
+| 12 | Nested workflows and workflows as tools | [Watch](https://www.youtube.com/watch?v=98S-HmxPWcA&list=PLZ-Gfmv7C0po) | [`l12_nesting`](l12_nesting) | Shop assistant with a workflow tool; returns flow |
+| 13 | Workflows in YAML | [Watch](https://www.youtube.com/watch?v=ErMevjOPx60&list=PLZ-Gfmv7C0po) | [`l13_yaml`](l13_yaml) | Ticket workflow in YAML, with a test |
+| 14 | Dynamic workflows | [Watch](https://www.youtube.com/watch?v=jCgUzcU46Jo&list=PLZ-Gfmv7C0po) | [`l14_dynamic`](l14_dynamic) | Menu translation with `ctx.run_node` |
+| 15 | Checkpoints and resume | [Watch](https://www.youtube.com/watch?v=EXg6bYvZY_0&list=PLZ-Gfmv7C0po) | [`l15_checkpoints`](l15_checkpoints) | What reruns after a pause; stable run ids |
+| 16 | Collaborative agents | [Watch](https://www.youtube.com/watch?v=6T8dlPU9D1o&list=PLZ-Gfmv7C0po) | [`l16_collab`](l16_collab) | Help desk coordinator with task and single-turn helpers |
+| 17 | Mixing styles | [Watch](https://www.youtube.com/watch?v=CRGrey5trkI&list=PLZ-Gfmv7C0po) | [`l17_mixing`](l17_mixing) | Insurance claim: agent intake, then a workflow |
+| 18 | Retries and timeouts | [Watch](https://www.youtube.com/watch?v=csdUZeSs5f4&list=PLZ-Gfmv7C0po) | [`l18_retries`](l18_retries) | Courier tracker with `RetryConfig`; model retries |
+| 19 | Designing for failure | [Watch](https://www.youtube.com/watch?v=5GN4jdPYfOw&list=PLZ-Gfmv7C0po) | [`l19_failures`](l19_failures) | Trip saga with compensation; graph fallback |
+| 20 | People in the loop | [Watch](https://www.youtube.com/watch?v=3KkQ8fV1zAA&list=PLZ-Gfmv7C0po) | [`l20_hitl`](l20_hitl) | Expense approval with `RequestInput` |
+| 21 | Approvals in practice | [Watch](https://www.youtube.com/watch?v=WjwvZ-mmtS4&list=PLZ-Gfmv7C0po) | [`l21_approvals`](l21_approvals) | Confirmation gates, credential requests, approving over HTTP |
+| 22 | Durable runs | [Watch](https://www.youtube.com/watch?v=-MOXHNinTxc&list=PLZ-Gfmv7C0po) | [`l22_durable`](l22_durable) | Nightly report that resumes after a crash |
+| 23 | Event-driven agents | [Watch](https://www.youtube.com/watch?v=nqTeIYA3xAE&list=PLZ-Gfmv7C0po) | [`l23_ambient`](l23_ambient) | Pub/Sub style ticket events, locally |
+| 24 | Running workflows | [Watch](https://www.youtube.com/watch?v=ZgXvNCUPd3k&list=PLZ-Gfmv7C0po) | [`l24_running`](l24_running) | Inspect every event of a run |
+| 25 | Observability | [Watch](https://www.youtube.com/watch?v=CbKxBdFKuWM&list=PLZ-Gfmv7C0po) | [`l25_observe`](l25_observe) | Traces and a cost plugin |
+| 26 | Testing workflows | [Watch](https://www.youtube.com/watch?v=tK3d29cVbCc&list=PLZ-Gfmv7C0po) | [`l26_testing`](l26_testing) | Unit tests, graph tests with fakes, an eval set |
+| 27 | Security | [Watch](https://www.youtube.com/watch?v=2O_CkiribOc&list=PLZ-Gfmv7C0po) | [`l27_security`](l27_security) | Prompt injection attack, limits in code, redaction plugin |
+| 28 | Migrating from 1.x | [Watch](https://www.youtube.com/watch?v=V71j-wWmM0Q&list=PLZ-Gfmv7C0po) | [`l28_migration`](l28_migration) | The same pipeline in ADK 1.x and 2.x style |
+| 29 | Deploy to Google Cloud | [Watch](https://www.youtube.com/watch?v=EuHPDlHd6xg&list=PLZ-Gfmv7C0po) | [`l29_deploy`](l29_deploy) | Deploy, call (Python and curl), update and delete on Agent Runtime |
+| 30 | Patterns and common mistakes | [Watch](https://www.youtube.com/watch?v=PzNPJY1iBwQ&list=PLZ-Gfmv7C0po) | [`l30_patterns`](l30_patterns) | Six broken workflows and what ADK says |
+| 31 | Capstone: build it | [Watch](https://www.youtube.com/watch?v=SZJ8q91xhwM&list=PLZ-Gfmv7C0po) | [`l31_capstone`](l31_capstone) | A complete refund system |
+| 32 | Capstone: harden it | [Watch](https://www.youtube.com/watch?v=qgvJHgX4qZo&list=PLZ-Gfmv7C0po) | [`l31_capstone`](l31_capstone) | 17 tests; a manager approves the next day after a restart |
 
 ## Lesson 29: deploying (costs money)
 
