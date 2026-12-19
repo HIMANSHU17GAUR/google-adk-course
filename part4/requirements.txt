@@ -1,0 +1,17 @@
+# Part 4: security and governance (ADK 2.17.1)
+google-adk==2.17.1
+httpx>=0.28
+pyjwt[crypto]>=2.10
+cryptography>=44
+cedarpy>=4.12
+pypdf>=5
+pillow>=11
+beautifulsoup4>=4.12   # lesson 80: ADK's load_web_page
+lxml>=5
+
+# Google Cloud lessons: module 4, lessons 49 to 51, 57, 58, 61, 68 and 77
+google-cloud-modelarmor>=0.7.5
+google-cloud-dlp>=3.40
+google-cloud-secret-manager>=2.34
+google-cloud-kms>=3.19
+google-cloud-agentplatform[adk]>=2.13
