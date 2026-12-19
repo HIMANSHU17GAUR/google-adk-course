@@ -1,0 +1,17 @@
+# Files the lessons create while they run
+.adk/
+__pycache__/
+*.db
+outbox.jsonl
+refunds.jsonl
+runs/
+threat_model.md
+vault.json
+.vault_key
+.sdp_key
+identity/.keys/
+cloud/.engine
+cloud/.bucket
+env.sh
+attacks/pages/chain/
+.env

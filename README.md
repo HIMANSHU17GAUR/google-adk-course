@@ -10,9 +10,11 @@ The course starts from zero (no AI or coding background needed) and goes all the
 
 **Part 3 (27 lessons, about 4 hours)** is about quality: unit tests for tools, a fake model, golden replays, eval sets and `adk eval`, trajectory metrics, AI judges and rubrics, grounding, cost, simulated customers, repeated runs, custom metrics, eval datasets, choosing a model, prompt optimization, quality gates in CI, logs, OpenTelemetry traces, Prometheus and Grafana, Cloud Logging and Cloud Trace, BigQuery agent analytics, nightly checks on real conversations, and a capstone quality gate. See [`part3/README.md`](part3/README.md).
 
-- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY), [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po) and [Part 3: Quality](https://www.youtube.com/playlist?list=PLQ1bMaaKBZPA) (all in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
-- Every agent and script shown in the videos is in [`part1/`](part1), [`part2/`](part2) and [`part3/`](part3). Each video description links to the exact folder.
-- Everything runs **locally on your laptop**. The only exceptions are Part 2, lesson 29, which deploys to Google Cloud, and Part 3, lessons 23 and 24, which use Google Cloud Logging, Cloud Trace and BigQuery.
+**Part 4 (security and governance, being published module by module)** is about keeping agents safe in production: threat modelling, prompt injection, guardrails, Model Armor and Sensitive Data Protection, identity and access, secrets, data protection and privacy, safe actions (confirmation, approvals, budgets, sandboxes, SSRF), and more. See [`part4/README.md`](part4/README.md).
+
+- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY), [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po), [Part 3: Quality](https://www.youtube.com/playlist?list=PLQ1bMaaKBZPA) and [Part 4: Security and governance](https://www.youtube.com/playlist?list=PLIZ462JObNbg), published module by module (Parts 1 to 3 are in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
+- Every agent and script shown in the videos is in [`part1/`](part1), [`part2/`](part2), [`part3/`](part3) and [`part4/`](part4). Each video description links to the exact folder.
+- Everything runs **locally on your laptop**. The only exceptions are Part 2, lesson 29, which deploys to Google Cloud, and Part 3, lessons 23 and 24, which use Google Cloud Logging, Cloud Trace and BigQuery. Part 4 has a few Google Cloud lessons too; [`part4/README.md`](part4/README.md) lists them.
 - Model answers change from run to run, so your wording will differ from the video. That is normal.
 
 ## What you need
