@@ -41,37 +41,39 @@ python show_results.py
 
 Lesson 15 (custom metrics) needs `PYTHONPATH=.` in front of `adk eval`, so ADK can import `quality_checks.py`.
 
+The shell scripts (`monitoring/start.sh`, `monitoring/stop.sh`, `quality_gate.sh`) may not be executable after you download them. Run them with `bash`, for example `bash quality_gate.sh`, or make them executable once with `chmod +x`.
+
 ## Lessons
 
-| # | Lesson | Folder | What is inside |
-|---|---|---|---|
-| 1 | Welcome to Part 3: what quality means | `l01_support/` | The support agent; one subtle failure |
-| 2 | Why agents are hard to test | `l02_variation/` | `ask_many.py`: one question, ten answers |
-| 3 | Unit-testing tools | `l03_tool_tests/` | pytest and coverage for the store tools |
-| 4 | A fake model | `l04_fake_model/` | A scripted `BaseLlm` to test the agent loop offline |
-| 5 | Golden sessions with `adk test` | `l05_golden/` | Recorded sessions, replay, a teammate's change |
-| 6 | Eval sets | `l06_evalsets/` | Eval set anatomy; the Evals tab of `adk web` |
-| 7 | Running evals and reading results | `l07_run_evals/` | `adk eval`, `show_results.py`, detailed results |
-| 8 | Trajectory | `l08_trajectory/` | EXACT, IN_ORDER, ANY_ORDER, argument matching |
-| 9 | Response quality | `l09_response/` | Word overlap vs the AI judge; testing the judge |
-| 10 | Rubrics | `l10_rubrics/` | Answer and tool-use rubrics; a polite agent |
-| 11 | Grounding | `l11_grounding/` | Tempting questions; three agents; `hallucinations_v1` |
-| 12 | Speed and cost | `l12_efficiency/` | Tokens, model calls, seconds; thinking levels |
-| 13 | Simulated customers | `l13_simulation/` | Conversation scenarios and the user simulator |
-| 14 | Repeated runs | `l14_repeats/` | `num_runs`, pass@k and pass^k |
-| 15 | Custom metrics | `l15_custom/` | `quality_checks.py`: budgets and rules in code |
-| 16 | Building an eval dataset | `l16_dataset/` | 15 cases, tags, coverage grid, stable split |
-| 17 | Choosing a model | `l17_compare/` | Five candidates, cost per 1,000 chats, risk |
-| 18 | Prompt optimization | `l18_optimize/` | `adk optimize` (GEPA) and reviewing its result |
-| 19 | Quality gates in CI | `l19_ci/` | pytest markers, `AgentEvaluator`, a GitHub Actions workflow |
-| 20 | Logs that help | `l20_logging/` | LoggingPlugin, a JSON log plugin with masking, `jq` |
-| 21 | Tracing | `l21_tracing/` | OpenTelemetry, otel-tui, a custom span, trace ids in logs |
-| 22 | Metrics and dashboards | `l22_dashboards/` | Prometheus over OTLP, a Grafana dashboard, business metrics |
-| 23 | Cloud Logging and Cloud Trace | `l23_cloud_trace/` | Google Cloud exporters, log fields, permissions check |
-| 24 | Agent analytics in BigQuery | `l24_bigquery/` | The BigQuery plugin, privacy formatter, SQL |
-| 25 | Quality in production | `l25_production/` | Nightly judges on stored sessions, feedback, draft cases |
-| 26 | Capstone: a quality gate | `l26_capstone/` | `quality_gate.sh`: tests, replays, evals and budgets |
-| 27 | Review and interview practice | (no code) | |
+| # | Lesson | Video | Folder | What is inside |
+|---|---|---|---|---|
+| 1 | Welcome to Part 3: what quality means | [Watch](https://www.youtube.com/watch?v=U0mI-RE3hTg&list=PLQ1bMaaKBZPA) | `l01_support/` | The support agent; one subtle failure |
+| 2 | Why agents are hard to test | [Watch](https://www.youtube.com/watch?v=J6dKCs5szqU&list=PLQ1bMaaKBZPA) | `l02_variation/` | `ask_many.py`: one question, ten answers |
+| 3 | Unit-testing tools | [Watch](https://www.youtube.com/watch?v=M1qzkJVY8RU&list=PLQ1bMaaKBZPA) | `l03_tool_tests/` | pytest and coverage for the store tools |
+| 4 | A fake model | [Watch](https://www.youtube.com/watch?v=6cx483uxG30&list=PLQ1bMaaKBZPA) | `l04_fake_model/` | A scripted `BaseLlm` to test the agent loop offline |
+| 5 | Golden sessions with `adk test` | [Watch](https://www.youtube.com/watch?v=ebOe47ytIFQ&list=PLQ1bMaaKBZPA) | `l05_golden/` | Recorded sessions, replay, a teammate's change |
+| 6 | Eval sets | [Watch](https://www.youtube.com/watch?v=ccp3fcGb_wo&list=PLQ1bMaaKBZPA) | `l06_evalsets/` | Eval set anatomy; the Evals tab of `adk web` |
+| 7 | Running evals and reading results | [Watch](https://www.youtube.com/watch?v=f1MVuQiK6Pg&list=PLQ1bMaaKBZPA) | `l07_run_evals/` | `adk eval`, `show_results.py`, detailed results |
+| 8 | Trajectory | [Watch](https://www.youtube.com/watch?v=y-wcNyIkK58&list=PLQ1bMaaKBZPA) | `l08_trajectory/` | EXACT, IN_ORDER, ANY_ORDER, argument matching |
+| 9 | Response quality | [Watch](https://www.youtube.com/watch?v=bPuAymeGSgI&list=PLQ1bMaaKBZPA) | `l09_response/` | Word overlap vs the AI judge; testing the judge |
+| 10 | Rubrics | [Watch](https://www.youtube.com/watch?v=NXIfo3NGkY8&list=PLQ1bMaaKBZPA) | `l10_rubrics/` | Answer and tool-use rubrics; a polite agent |
+| 11 | Grounding | [Watch](https://www.youtube.com/watch?v=otH6jrCLNKk&list=PLQ1bMaaKBZPA) | `l11_grounding/` | Tempting questions; three agents; `hallucinations_v1` |
+| 12 | Speed and cost | [Watch](https://www.youtube.com/watch?v=iMugUSdTNYQ&list=PLQ1bMaaKBZPA) | `l12_efficiency/` | Tokens, model calls, seconds; thinking levels |
+| 13 | Simulated customers | [Watch](https://www.youtube.com/watch?v=u9duawjypXQ&list=PLQ1bMaaKBZPA) | `l13_simulation/` | Conversation scenarios and the user simulator |
+| 14 | Repeated runs | [Watch](https://www.youtube.com/watch?v=_BSVxCFeA1E&list=PLQ1bMaaKBZPA) | `l14_repeats/` | `num_runs`, pass@k and pass^k |
+| 15 | Custom metrics | [Watch](https://www.youtube.com/watch?v=PJo6oWUyel8&list=PLQ1bMaaKBZPA) | `l15_custom/` | `quality_checks.py`: budgets and rules in code |
+| 16 | Building an eval dataset | [Watch](https://www.youtube.com/watch?v=U0n_vpAiHX8&list=PLQ1bMaaKBZPA) | `l16_dataset/` | 15 cases, tags, coverage grid, stable split |
+| 17 | Choosing a model | [Watch](https://www.youtube.com/watch?v=rW3OYYo4nA4&list=PLQ1bMaaKBZPA) | `l17_compare/` | Five candidates, cost per 1,000 chats, risk |
+| 18 | Prompt optimization | [Watch](https://www.youtube.com/watch?v=vv0RrP9pMZU&list=PLQ1bMaaKBZPA) | `l18_optimize/` | `adk optimize` (GEPA) and reviewing its result |
+| 19 | Quality gates in CI | [Watch](https://www.youtube.com/watch?v=uYewOkZwGRE&list=PLQ1bMaaKBZPA) | `l19_ci/` | pytest markers, `AgentEvaluator`, a GitHub Actions workflow |
+| 20 | Logs that help | [Watch](https://www.youtube.com/watch?v=fiAwXbt5DB4&list=PLQ1bMaaKBZPA) | `l20_logging/` | LoggingPlugin, a JSON log plugin with masking, `jq` |
+| 21 | Tracing | [Watch](https://www.youtube.com/watch?v=DPcbzo9f2bs&list=PLQ1bMaaKBZPA) | `l21_tracing/` | OpenTelemetry, otel-tui, a custom span, trace ids in logs |
+| 22 | Metrics and dashboards | [Watch](https://www.youtube.com/watch?v=C5ronq21YFQ&list=PLQ1bMaaKBZPA) | `l22_dashboards/` | Prometheus over OTLP, a Grafana dashboard, business metrics |
+| 23 | Cloud Logging and Cloud Trace | [Watch](https://www.youtube.com/watch?v=R-7o9SSToNA&list=PLQ1bMaaKBZPA) | `l23_cloud_trace/` | Google Cloud exporters, log fields, permissions check |
+| 24 | Agent analytics in BigQuery | [Watch](https://www.youtube.com/watch?v=Edcyc4FP1rk&list=PLQ1bMaaKBZPA) | `l24_bigquery/` | The BigQuery plugin, privacy formatter, SQL |
+| 25 | Quality in production | [Watch](https://www.youtube.com/watch?v=jbY0XAS5UrQ&list=PLQ1bMaaKBZPA) | `l25_production/` | Nightly judges on stored sessions, feedback, draft cases |
+| 26 | Capstone: a quality gate | [Watch](https://www.youtube.com/watch?v=YiLeHlopZbQ&list=PLQ1bMaaKBZPA) | `l26_capstone/` | `quality_gate.sh`: tests, replays, evals and budgets |
+| 27 | Review and interview practice | [Watch](https://www.youtube.com/watch?v=fQ6qO9tbzMc&list=PLQ1bMaaKBZPA) | (no code) | |
 
 ## Lessons 23 and 24: Google Cloud (costs money)
 
