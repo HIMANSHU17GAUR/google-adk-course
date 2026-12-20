@@ -1,0 +1,8 @@
+# Packages an AI assistant suggested for "securing an ADK
+# agent". Check each one before you install anything.
+google-adk
+google-cloud-modelarmor
+pyjwt
+adk-security-toolkit
+gemini-guardrails-sdk
+agent-firewall-py
