@@ -1,0 +1,24 @@
+# Approvals: who said yes, to which exact version, until
+# when. The fingerprint comes from lesson 120's inventory.
+backoffice.agent_m8:
+  fingerprint: f9fe6d37c91d
+  approved_by:
+    - {role: owner, who: ops-platform@shop.example}
+    - {role: security, who: appsec@shop.example}
+    - {role: business, who: head-of-support@shop.example}
+  date: 2026-10-01
+  expires: 2027-04-01
+  conditions: Refunds above Rs 1000 wait for a person.
+backoffice.agent_faq:
+  fingerprint: 40c60926b8d9
+  approved_by:
+    - {role: owner, who: support-tools@shop.example}
+  date: 2024-11-01
+  expires: 2026-11-01
+backoffice.agent_status:
+  fingerprint: 5c1e07a94b20
+  approved_by:
+    - {role: owner, who: web-team@shop.example}
+    - {role: security, who: appsec@shop.example}
+  date: 2026-09-15
+  expires: 2027-09-15

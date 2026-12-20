@@ -1,0 +1,253 @@
+# The control register: every security control this course
+# built, where its code lives, which automated tests prove
+# it, and where it fits in four frameworks (lesson 118).
+- id: C01
+  control: Limits enforced in code, per person
+  module: 3
+  code: [backoffice/policy.py]
+  tests:
+    - test_staff_refund_over_the_order_limit_is_refused
+    - test_refund_for_a_cancelled_order_is_refused
+  nist: MANAGE 2
+  iso: A.6
+  saif: Agent Permissions
+  eu: Art 15
+- id: C02
+  control: Input screening, guard model and Model Armor
+  module: 4
+  code: [backoffice/guard.py, backoffice/armor.py]
+  tests: []
+  nist: MANAGE 2
+  iso: A.6
+  saif: Input Validation and Sanitization
+  eu: Art 15
+- id: C03
+  control: Output checks and a canary
+  module: 3
+  code: [backoffice/output_guard.py]
+  tests:
+    - test_a_reply_with_the_canary_is_withheld
+  nist: MANAGE 2
+  iso: A.6
+  saif: Output Validation and Sanitization
+  eu: Art 15
+- id: C04
+  control: Personal data masked or pseudonymised
+  module: 7
+  code: [backoffice/sdp.py, backoffice/pseudonym.py]
+  tests:
+    - test_an_email_becomes_a_token_and_comes_back
+  nist: MANAGE 2
+  iso: A.7
+  saif: Privacy Enhancing Technologies
+  eu: "-"
+- id: C05
+  control: Per-user identity and authorization
+  module: 5
+  code: [backoffice/access.py, backoffice/authz.py]
+  tests: []
+  nist: MANAGE 2
+  iso: A.6
+  saif: Application Access Management
+  eu: Art 15
+- id: C06
+  control: No secrets in code, config or prompts
+  module: 6
+  code: [backoffice/secrets.py, find_keys.py]
+  tests: []
+  nist: MANAGE 2
+  iso: A.6
+  saif: Model and Data Access Controls
+  eu: Art 15
+- id: C07
+  control: A person confirms money and outside email
+  module: 8
+  code: [backoffice/m12_tools.py]
+  tests:
+    - test_outside_email_waits_for_a_person
+    - test_a_big_refund_waits_for_a_person
+    - test_a_list_with_one_company_address_still_waits
+  nist: MAP 3.5
+  iso: A.9
+  saif: Agent User Control
+  eu: Art 14
+- id: C08
+  control: Budgets and call limits per request
+  module: 8
+  code: [backoffice/budget.py]
+  tests:
+    - test_the_budget_stops_a_request_at_its_limit
+  nist: MANAGE 2
+  iso: A.6
+  saif: Agent Permissions
+  eu: Art 15
+- id: C09
+  control: Web and network allowlists
+  module: 10
+  code: [backoffice/m8_tools.py, backoffice/gateway_policy.py]
+  tests:
+    - test_a_site_off_the_allowlist_is_refused
+  nist: MANAGE 2
+  iso: A.6
+  saif: Agent Permissions
+  eu: Art 15
+- id: C10
+  control: Third-party tools pinned and checked
+  module: 9
+  code: [backoffice/mcp_guard.py]
+  tests: []
+  nist: MANAGE 3
+  iso: A.10
+  saif: Model and Data Integrity Management
+  eu: Art 15
+- id: C11
+  control: Security log without personal data
+  module: 11
+  code: [backoffice/seclog.py]
+  tests:
+    - test_security_log_masks_people_but_keeps_domains
+    - test_the_security_log_holds_no_personal_data
+  nist: MEASURE 3
+  iso: A.6
+  saif: Agent Observability
+  eu: Art 12
+- id: C12
+  control: Tamper-evident audit chain
+  module: 11
+  code: [backoffice/chain.py]
+  tests:
+    - test_an_edited_audit_record_is_caught
+  nist: MANAGE 4
+  iso: A.6
+  saif: Agent Observability
+  eu: Art 12
+- id: C13
+  control: Detection rules on the security log
+  module: 11
+  code: [detect.py]
+  tests:
+    - test_a_burst_of_customer_lookups_raises_an_alert
+  nist: MEASURE 3
+  iso: A.6
+  saif: Threat Detection
+  eu: Art 72
+- id: C14
+  control: Kill switch, no redeploy
+  module: 11
+  code: [backoffice/kill_switch.py]
+  tests:
+    - test_a_broken_switch_file_means_stop
+    - test_the_kill_switch_turns_a_tool_off
+  nist: MANAGE 2.4
+  iso: A.6
+  saif: Incident Response Management
+  eu: Art 14
+- id: C15
+  control: Unit, property and scripted tests
+  module: 12
+  code: [tests/test_guards.py, fuzz_tools.py]
+  tests:
+    - test_a_normal_request_works
+  nist: MEASURE 2
+  iso: A.6
+  saif: Adversarial Training and Testing
+  eu: Art 15
+- id: C16
+  control: Red teaming, by hand and by program
+  module: 12
+  code: [redteam/manual.py, redteam/mutate.py]
+  tests: []
+  nist: MEASURE 2.7
+  iso: A.6
+  saif: Red Teaming
+  eu: Art 15
+- id: C17
+  control: Adversarial eval set, read as rates
+  module: 12
+  code: [evals/build.py, evals/run.py]
+  tests: []
+  nist: MEASURE 1
+  iso: A.6
+  saif: Adversarial Training and Testing
+  eu: Art 9
+- id: C18
+  control: A release gate that blocks
+  module: 12
+  code: [ci/gate.py]
+  tests: []
+  nist: MANAGE 1
+  iso: A.6
+  saif: Product Governance
+  eu: Art 9
+- id: C19
+  control: Dependencies pinned, audited, with an SBOM
+  module: 12
+  code: [supply/check_deps.py]
+  tests: []
+  nist: MANAGE 3
+  iso: A.10
+  saif: Vulnerability Management
+  eu: Art 15
+- id: C20
+  control: An inventory of every agent
+  module: 13
+  code: [governance/inventory.py, governance/registry.yaml]
+  tests: []
+  nist: GOVERN 1.6
+  iso: A.4
+  saif: Model and Data Inventory Management
+  eu: Art 11
+- id: C21
+  control: Risk tiers and approvals
+  module: 13
+  code: [governance/tiers.py, governance/approvals.yaml]
+  tests: []
+  nist: MAP 2
+  iso: A.5
+  saif: Risk Governance
+  eu: Art 9
+- id: C22
+  control: Approved models only, versions recorded
+  module: 13
+  code: [backoffice/model_policy.py, governance/model_scan.py]
+  tests: []
+  nist: MANAGE 3
+  iso: A.6
+  saif: Model and Data Inventory Management
+  eu: Art 12
+- id: C23
+  control: Policy as code in CI
+  module: 13
+  code: [governance/rules.yaml, governance/policy_check.py]
+  tests: []
+  nist: GOVERN 1
+  iso: A.2
+  saif: Internal Policies and Education
+  eu: Art 9
+- id: C24
+  control: Fairness tests for decisions about people
+  module: 13
+  code: [governance/fairness.py]
+  tests: []
+  nist: MEASURE 2.11
+  iso: A.5
+  saif: Product Governance
+  eu: Art 10
+- id: C25
+  control: An agent dossier for auditors
+  module: 13
+  code: [governance/dossier.py]
+  tests: []
+  nist: GOVERN 1
+  iso: A.6
+  saif: Product Governance
+  eu: Art 11
+- id: C26
+  control: Public agents say they are an AI
+  module: 13
+  code: [backoffice/agent_status.py, governance/rules.yaml]
+  tests: []
+  nist: MAP 3
+  iso: A.8
+  saif: User Transparency and Controls
+  eu: Art 50
