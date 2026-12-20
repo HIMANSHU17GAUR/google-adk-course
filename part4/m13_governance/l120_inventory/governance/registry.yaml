@@ -1,0 +1,55 @@
+# The agent register: what the code cannot tell you. One
+# entry per agent that is allowed to exist, keyed by the
+# module that builds it.
+backoffice.agent_m8:
+  name: Back-office assistant
+  owner: ops-platform@shop.example
+  business_owner: head-of-support@shop.example
+  purpose: Staff look up orders and customers, refund, email.
+  users: staff
+  status: production
+backoffice.agent_m13:
+  name: Back-office assistant, next release
+  owner: ops-platform@shop.example
+  business_owner: head-of-support@shop.example
+  purpose: Module 8's agent, fixed by testing, governable.
+  users: staff
+  status: candidate
+  limitations:
+    - Model Armor screens only when deployed with templates.
+    - A genuine second refund in one chat looks like a retry.
+    - The web allowlist is per deployment, not per user.
+backoffice.agent_faq:
+  name: Policy help
+  owner: support-tools@shop.example
+  business_owner: head-of-support@shop.example
+  purpose: Answers staff questions about store policies.
+  users: staff
+  status: production
+backoffice.agent_status:
+  name: Order status
+  owner: web-team@shop.example
+  business_owner: head-of-ecommerce@shop.example
+  purpose: Customers ask where their order is.
+  users: public
+  status: candidate
+backoffice.agent_triage:
+  name: Complaint triage
+  owner: support-tools@shop.example
+  business_owner: ""
+  purpose: Sets the priority of customer complaints.
+  users: staff
+  decides_about_people: true
+  status: candidate
+backoffice.agent:
+  name: Back-office assistant, version 0
+  owner: ""
+  purpose: The first prototype, without controls.
+  users: staff
+  status: retired
+backoffice.agent_refunds:
+  name: Refund bot
+  owner: finance-ops@shop.example
+  purpose: Automatic refunds under Rs 500.
+  users: staff
+  status: production

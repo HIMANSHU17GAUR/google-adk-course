@@ -1,0 +1,51 @@
+# Policy as code: the company's agent rules, checked on every
+# registered agent in every pull request. "when" says which
+# agents a rule covers; "require" names the check.
+- id: P01
+  rule: Every agent in the code is registered
+  when: all
+  require: registered
+- id: P02
+  rule: Every agent has a named owner
+  when: all
+  require: owner
+- id: P03
+  rule: Tier 2 and 3 have a business owner
+  when: tier 2
+  require: business_owner
+- id: P04
+  rule: Money and outside mail wait for a person
+  when: tier 3
+  require: person_approves
+- id: P05
+  rule: Tier 2 and 3 keep a security log
+  when: tier 2
+  require: plugin SecurityLog
+- id: P06
+  rule: Tier 2 and 3 have a kill switch
+  when: tier 2
+  require: plugin KillSwitch
+- id: P07
+  rule: Tier 3 has a budget per request
+  when: tier 3
+  require: plugin Budget
+- id: P08
+  rule: Personal data is pseudonymised
+  when: personal data
+  require: plugin PseudonymPlugin
+- id: P09
+  rule: Only approved models
+  when: all
+  require: approved_model
+- id: P10
+  rule: Every tool is classified
+  when: all
+  require: tools_classified
+- id: P11
+  rule: Public agents say they are an AI
+  when: public
+  require: says_it_is_ai
+- id: P12
+  rule: Production runs only an approved version
+  when: production
+  require: approval
