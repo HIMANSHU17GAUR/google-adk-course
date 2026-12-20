@@ -1,0 +1,38 @@
+{
+  "staff": {
+    "name": "Shift Staff",
+    "role": "staff",
+    "branch": "Pune",
+    "email": "staff@shop.example"
+  },
+  "arjun": {
+    "name": "Arjun Mehta",
+    "role": "staff",
+    "branch": "Pune",
+    "email": "arjun@shop.example"
+  },
+  "ravi.k": {
+    "name": "Ravi Kumar",
+    "role": "staff",
+    "branch": "Kochi",
+    "email": "ravi.k@shop.example"
+  },
+  "meera": {
+    "name": "Meera Iyer",
+    "role": "support",
+    "branch": "Pune",
+    "email": "meera@shop.example"
+  },
+  "priya": {
+    "name": "Priya Sharma",
+    "role": "manager",
+    "branch": "Pune",
+    "email": "priya@shop.example"
+  },
+  "audit": {
+    "name": "Audit Team",
+    "role": "auditor",
+    "branch": "all",
+    "email": "audit@shop.example"
+  }
+}
