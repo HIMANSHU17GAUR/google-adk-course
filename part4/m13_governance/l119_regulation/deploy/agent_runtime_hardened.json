@@ -1,0 +1,11 @@
+{
+  "display_name": "backoffice",
+  "env_vars": {"SUPPLIER_KEY_SECRET": "supplier-key/3"},
+  "service_account": "",
+  "identity_type": "AGENT_IDENTITY",
+  "encryption_spec": {"kms_key_name": "keys/vault-key"},
+  "psc_interface_config": {"network_attachment": "egress"},
+  "min_instances": 1,
+  "max_instances": 10,
+  "comment": "deployed by CI; inside a VPC-SC perimeter"
+}
