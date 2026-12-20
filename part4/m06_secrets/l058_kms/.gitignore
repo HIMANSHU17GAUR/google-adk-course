@@ -1,0 +1,13 @@
+# secrets and files the lessons create while they run
+.env
+*.db
+runs/
+outbox.jsonl
+refunds.jsonl
+.vault_key
+vault.json
+.sdp_key
+identity/.keys/
+cloud/.engine
+cloud/.bucket
+__pycache__/
