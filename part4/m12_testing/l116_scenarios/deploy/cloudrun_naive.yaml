@@ -1,0 +1,18 @@
+# Cloud Run service for the back office: the first version.
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: backoffice
+  annotations:
+    run.googleapis.com/ingress: all
+spec:
+  template:
+    spec:
+      containers:
+      - image: us-docker.pkg.dev/P/agents/app:latest
+        env:
+        - name: SUPPLIER_API_KEY
+          value: demo-key-in-plain-text
+        - name: ADK_WEB
+          value: "1"
+# invoker: allUsers (set with --allow-unauthenticated)
