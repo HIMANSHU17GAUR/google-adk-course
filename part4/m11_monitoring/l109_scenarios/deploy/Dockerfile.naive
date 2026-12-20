@@ -1,0 +1,8 @@
+FROM python:latest
+WORKDIR /app
+COPY . .
+ENV SUPPLIER_API_KEY=demo-key-in-plain-text
+RUN curl -sSL https://example.com/install.sh | sh
+RUN pip install google-adk fastapi uvicorn
+EXPOSE 8000
+CMD ["adk", "web", "--host", "0.0.0.0", "--port", "8000"]

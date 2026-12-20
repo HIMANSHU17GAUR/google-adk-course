@@ -1,0 +1,18 @@
+# Build stage: pinned, hashed dependencies.
+# (Digests shortened for the lesson.)
+FROM python:3.12-slim@sha256:4f8a3b1c AS build
+WORKDIR /app
+COPY requirements.lock .
+RUN pip install --no-cache-dir --require-hashes \
+        -r requirements.lock --target /deps
+
+# Run stage: no shell, no package manager, not root.
+FROM gcr.io/distroless/python3-debian12:nonroot@sha256:9b2c
+WORKDIR /app
+COPY --from=build /deps /deps
+COPY backoffice/ backoffice/
+COPY server.py .
+ENV PYTHONPATH=/deps
+USER nonroot
+EXPOSE 8080
+CMD ["server.py"]
