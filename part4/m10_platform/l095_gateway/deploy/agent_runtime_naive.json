@@ -1,0 +1,11 @@
+{
+  "display_name": "backoffice",
+  "env_vars": {"SUPPLIER_API_KEY": "demo-key-in-plain-text"},
+  "service_account": "",
+  "identity_type": "",
+  "encryption_spec": null,
+  "psc_interface_config": null,
+  "min_instances": 1,
+  "max_instances": 100,
+  "comment": "deployed from a laptop, owner credentials"
+}
