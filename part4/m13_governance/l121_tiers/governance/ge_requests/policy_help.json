@@ -1,0 +1,11 @@
+{
+  "agent": "backoffice.agent_faq",
+  "runtime": "Agent Runtime",
+  "identity": "agent identity",
+  "user_data": "none",
+  "share_with": ["domain:shop.example"],
+  "model_armor": {"prompt": "staff-prompt-guard",
+                  "response": "staff-response-guard"},
+  "agent_gateway": false,
+  "audit_logs": true
+}

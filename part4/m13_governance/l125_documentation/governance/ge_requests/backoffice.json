@@ -1,0 +1,11 @@
+{
+  "agent": "backoffice.agent_m13",
+  "runtime": "Agent Runtime",
+  "identity": "agent identity",
+  "user_data": "user's own OAuth token",
+  "share_with": ["group:support-staff@shop.example"],
+  "model_armor": {"prompt": "backoffice-prompt-guard",
+                  "response": "backoffice-response-guard"},
+  "agent_gateway": true,
+  "audit_logs": true
+}
