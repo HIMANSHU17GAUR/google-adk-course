@@ -246,16 +246,16 @@ Files the lessons create while they run (`outbox.jsonl`, `refunds.jsonl`, keys i
 
 | # | Lesson | Video | Folder | What is inside |
 |---|---|---|---|---|
-| 117 | AI governance: who decides, and how you prove it | - | `m13_governance/l117_governance/` | A control register and an evidence check |
-| 118 | Frameworks: NIST AI RMF, ISO/IEC 42001, SAIF, EU AI Act | - | `m13_governance/l118_frameworks/` | A crosswalk of the register to four frameworks |
-| 119 | Regulation: the EU AI Act after the Digital Omnibus | - | `m13_governance/l119_regulation/` | A regulatory triage for seven use cases (not legal advice) |
-| 120 | The agent inventory | - | `m13_governance/l120_inventory/` | Every ADK app in the code, fingerprinted, with a register |
-| 121 | Risk tiers and approvals | - | `m13_governance/l121_tiers/` | Tiers from capabilities; approvals bound to fingerprints |
-| 122 | Model governance | - | `m13_governance/l122_models/` | Approved models, a scan and a run-time model policy |
-| 123 | Policy as code | - | `m13_governance/l123_policy_code/` | Twelve agent rules checked in CI |
-| 124 | Responsible AI | - | `m13_governance/l124_responsible/` | A counterfactual fairness test (real model) |
-| 125 | Documentation for auditors | - | `m13_governance/l125_documentation/` | A generated agent dossier with a hash manifest |
-| 126 | Governing agents in Gemini Enterprise, and the module drill | - | `m13_governance/l126_gemini_enterprise/` | An admission review and the candidate-to-release drill |
+| 117 | AI governance: who decides, and how you prove it | [Watch](https://www.youtube.com/watch?v=mszGBT0LKIg&list=PLIZ462JObNbg) | `m13_governance/l117_governance/` | A control register and an evidence check |
+| 118 | Frameworks: NIST AI RMF, ISO/IEC 42001, SAIF, EU AI Act | [Watch](https://www.youtube.com/watch?v=yQl9RdnU00k&list=PLIZ462JObNbg) | `m13_governance/l118_frameworks/` | A crosswalk of the register to four frameworks |
+| 119 | Regulation: the EU AI Act after the Digital Omnibus | [Watch](https://www.youtube.com/watch?v=KaizWQ6DD18&list=PLIZ462JObNbg) | `m13_governance/l119_regulation/` | A regulatory triage for seven use cases (not legal advice) |
+| 120 | The agent inventory | [Watch](https://www.youtube.com/watch?v=IpTHH8AAyWI&list=PLIZ462JObNbg) | `m13_governance/l120_inventory/` | Every ADK app in the code, fingerprinted, with a register |
+| 121 | Risk tiers and approvals | [Watch](https://www.youtube.com/watch?v=AzEdVABaYZg&list=PLIZ462JObNbg) | `m13_governance/l121_tiers/` | Tiers from capabilities; approvals bound to fingerprints |
+| 122 | Model governance | [Watch](https://www.youtube.com/watch?v=fnlpYmD07UM&list=PLIZ462JObNbg) | `m13_governance/l122_models/` | Approved models, a scan and a run-time model policy |
+| 123 | Policy as code | [Watch](https://www.youtube.com/watch?v=GIQqfvnYr7Y&list=PLIZ462JObNbg) | `m13_governance/l123_policy_code/` | Twelve agent rules checked in CI |
+| 124 | Responsible AI | [Watch](https://www.youtube.com/watch?v=9e466RAUk1E&list=PLIZ462JObNbg) | `m13_governance/l124_responsible/` | A counterfactual fairness test (real model) |
+| 125 | Documentation for auditors | [Watch](https://www.youtube.com/watch?v=yNCsFJNZ8Kc&list=PLIZ462JObNbg) | `m13_governance/l125_documentation/` | A generated agent dossier with a hash manifest |
+| 126 | Governing agents in Gemini Enterprise, and the module drill | [Watch](https://www.youtube.com/watch?v=weuF3nBfYR0&list=PLIZ462JObNbg) | `m13_governance/l126_gemini_enterprise/` | An admission review and the candidate-to-release drill |
 
 ### Module 14: capstones
 
