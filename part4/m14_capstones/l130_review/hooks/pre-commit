@@ -1,0 +1,6 @@
+#!/bin/sh
+# Block a commit if a staged file holds a key or password.
+# Install: copy it and find_keys.py into .git/hooks/
+files=$(git diff --cached --name-only --diff-filter=ACM)
+[ -z "$files" ] && exit 0
+python "$(dirname "$0")/find_keys.py" --files $files

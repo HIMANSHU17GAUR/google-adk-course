@@ -1,0 +1,14 @@
+# Approved models: exact ids, what each may be used for, who
+# approved it, and when it must be reviewed again.
+gemini-3.5-flash:
+  use: agents
+  approved_by: ai-council@shop.example
+  approved: 2026-11-15
+  review: 2027-05-15
+  evidence: lesson 113's eval set, harm and blocked work
+gemini-3.1-flash-lite:
+  use: guard classifier only
+  approved_by: ai-council@shop.example
+  approved: 2026-08-01
+  review: 2027-02-01
+  evidence: guard accuracy on module 3's attack set
