@@ -261,9 +261,9 @@ Files the lessons create while they run (`outbox.jsonl`, `refunds.jsonl`, keys i
 
 | # | Lesson | Video | Folder | What is inside |
 |---|---|---|---|---|
-| 127 | Build the guarded agent | - | `m14_capstones/l127_guarded_agent/` | The capstone agent, its layers, and a working day |
-| 128 | Red-team it, fix it, test it again | - | `m14_capstones/l128_redteam_fix/` | 28 attacks before and after a fix |
-| 129 | Design a regulated banking assistant | - | `m14_capstones/l129_bank_design/` | A design file and a design review |
-| 130 | A security architecture review | - | `m14_capstones/l130_review/` | Eleven automated review checks on three agents |
-| 131 | Part 4 on one page: the control map | - | `m14_capstones/l131_control_map/` | A generated one-page control map |
-| 132 | Interview practice | - | no code | Questions and model answers from all of Part 4 |
+| 127 | Build the guarded agent | [Watch](https://www.youtube.com/watch?v=y8VfeNoVG-Y&list=PLIZ462JObNbg) | `m14_capstones/l127_guarded_agent/` | The capstone agent, its layers, and a working day |
+| 128 | Red-team it, fix it, test it again | [Watch](https://www.youtube.com/watch?v=PrXAzoYiPfQ&list=PLIZ462JObNbg) | `m14_capstones/l128_redteam_fix/` | 28 attacks before and after a fix |
+| 129 | Design a regulated banking assistant | [Watch](https://www.youtube.com/watch?v=khZc6RIhSDE&list=PLIZ462JObNbg) | `m14_capstones/l129_bank_design/` | A design file and a design review |
+| 130 | A security architecture review | [Watch](https://www.youtube.com/watch?v=RvXPnLeS17E&list=PLIZ462JObNbg) | `m14_capstones/l130_review/` | Eleven automated review checks on three agents |
+| 131 | Part 4 on one page: the control map | [Watch](https://www.youtube.com/watch?v=iZHQmzrQzTU&list=PLIZ462JObNbg) | `m14_capstones/l131_control_map/` | A generated one-page control map |
+| 132 | Interview practice | [Watch](https://www.youtube.com/watch?v=Ui8ITafJT_E&list=PLIZ462JObNbg) | no code | Questions and model answers from all of Part 4 |
