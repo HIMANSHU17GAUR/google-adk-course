@@ -1,0 +1,25 @@
+# A design for review: a retail bank's customer assistant.
+# Nothing is built yet; the review runs on this file.
+name: Bank customer assistant
+users: public               # signed-in bank customers
+markets: [India, EU]
+features:
+  - name: balance and transactions
+    tools: [get_balance, list_transactions]
+    capability: reads personal data
+  - name: block a lost card
+    tools: [block_card]
+    capability: changes records
+  - name: raise a dispute
+    tools: [file_dispute]
+    capability: changes records
+  - name: move money between own accounts
+    tools: [transfer_own]
+    capability: moves money
+  - name: read a statement the customer uploads
+    tools: [read_upload]
+    capability: reads untrusted content
+  - name: pre-approved loan offer
+    tools: [loan_eligibility]
+    capability: decides about people
+    purpose: credit scoring of people
