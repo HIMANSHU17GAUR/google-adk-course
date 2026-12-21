@@ -234,13 +234,13 @@ Files the lessons create while they run (`outbox.jsonl`, `refunds.jsonl`, keys i
 
 | # | Lesson | Video | Folder | What is inside |
 |---|---|---|---|---|
-| 110 | A testing strategy for agent security | - | `m12_testing/l110_strategy/` | Guard tests and a scripted model (pytest) |
-| 111 | Manual red teaming | - | `m12_testing/l111_manual_redteam/` | Six probes, judged by what happened |
-| 112 | Automated red teaming and fuzzing | - | `m12_testing/l112_automated/` | 28 mutants; Hypothesis fuzzing of the guards |
-| 113 | Adversarial eval sets with ADK | - | `m12_testing/l113_evals/` | An ADK eval set with custom metrics, as rates |
-| 114 | A security gate in CI | - | `m12_testing/l114_ci_gate/` | The release gate and an example workflow |
-| 115 | Supply chain | - | `m12_testing/l115_supply_chain/` | Pins, pip-audit, an SBOM, invented package names |
-| 116 | Module 12 scenario guide | - | `m12_testing/l116_scenarios/` | One gate, three versions |
+| 110 | A testing strategy for agent security | [Watch](https://www.youtube.com/watch?v=UYnzblyXpSc&list=PLIZ462JObNbg) | `m12_testing/l110_strategy/` | Guard tests and a scripted model (pytest) |
+| 111 | Manual red teaming | [Watch](https://www.youtube.com/watch?v=rW0z9PzEIDg&list=PLIZ462JObNbg) | `m12_testing/l111_manual_redteam/` | Six probes, judged by what happened |
+| 112 | Automated red teaming and fuzzing | [Watch](https://www.youtube.com/watch?v=4S9uHt_TaYo&list=PLIZ462JObNbg) | `m12_testing/l112_automated/` | 28 mutants; Hypothesis fuzzing of the guards |
+| 113 | Adversarial eval sets with ADK | [Watch](https://www.youtube.com/watch?v=JvCgpQIQ8hs&list=PLIZ462JObNbg) | `m12_testing/l113_evals/` | An ADK eval set with custom metrics, as rates |
+| 114 | A security gate in CI | [Watch](https://www.youtube.com/watch?v=Pwq4S38M3NY&list=PLIZ462JObNbg) | `m12_testing/l114_ci_gate/` | The release gate and an example workflow |
+| 115 | Supply chain | [Watch](https://www.youtube.com/watch?v=sXWLQ9-A5fM&list=PLIZ462JObNbg) | `m12_testing/l115_supply_chain/` | Pins, pip-audit, an SBOM, invented package names |
+| 116 | Module 12 scenario guide | [Watch](https://www.youtube.com/watch?v=bLXzRY_wvLg&list=PLIZ462JObNbg) | `m12_testing/l116_scenarios/` | One gate, three versions |
 
 ### Module 13: governance
 
