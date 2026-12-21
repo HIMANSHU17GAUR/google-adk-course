@@ -221,14 +221,14 @@ Files the lessons create while they run (`outbox.jsonl`, `refunds.jsonl`, keys i
 
 | # | Lesson | Video | Folder | What is inside |
 |---|---|---|---|---|
-| 102 | Security logging for agents | - | `m11_monitoring/l102_logging/` | A security log plugin vs a debug log |
-| 103 | Tamper-evident audit trails | - | `m11_monitoring/l103_audit/` | An HMAC chain with an anchor; six tampering tests |
-| 104 | Cloud Audit Logs: who did what to your agent | - | `m11_monitoring/l104_cloud_audit/` | Reads the project's audit logs (cloud, read-only) |
-| 105 | Detecting attacks and abuse in agent logs | - | `m11_monitoring/l105_detection/` | Six detection rules on a simulated day |
-| 106 | A security dashboard for an agent | - | `m11_monitoring/l106_dashboard/` | A static HTML dashboard |
-| 107 | Incident response: contain first, without a redeploy | - | `m11_monitoring/l107_response/` | A kill switch read on every call |
-| 108 | Forensics and replay | - | `m11_monitoring/l108_forensics/` | Evidence from stored sessions; replay against the fix |
-| 109 | Module 11 scenario guide | - | `m11_monitoring/l109_scenarios/` | An incident drill, first event to report |
+| 102 | Security logging for agents | [Watch](https://www.youtube.com/watch?v=dVDQ6Bv9MwY&list=PLIZ462JObNbg) | `m11_monitoring/l102_logging/` | A security log plugin vs a debug log |
+| 103 | Tamper-evident audit trails | [Watch](https://www.youtube.com/watch?v=9plt8dAtdpM&list=PLIZ462JObNbg) | `m11_monitoring/l103_audit/` | An HMAC chain with an anchor; six tampering tests |
+| 104 | Cloud Audit Logs: who did what to your agent | [Watch](https://www.youtube.com/watch?v=AglVPrFchqc&list=PLIZ462JObNbg) | `m11_monitoring/l104_cloud_audit/` | Reads the project's audit logs (cloud, read-only) |
+| 105 | Detecting attacks and abuse in agent logs | [Watch](https://www.youtube.com/watch?v=JlYvq8XB8kU&list=PLIZ462JObNbg) | `m11_monitoring/l105_detection/` | Six detection rules on a simulated day |
+| 106 | A security dashboard for an agent | [Watch](https://www.youtube.com/watch?v=rTHN89E8KqA&list=PLIZ462JObNbg) | `m11_monitoring/l106_dashboard/` | A static HTML dashboard |
+| 107 | Incident response: contain first, without a redeploy | [Watch](https://www.youtube.com/watch?v=L0YPRmUD6Uw&list=PLIZ462JObNbg) | `m11_monitoring/l107_response/` | A kill switch read on every call |
+| 108 | Forensics and replay | [Watch](https://www.youtube.com/watch?v=gXBX_3AFzig&list=PLIZ462JObNbg) | `m11_monitoring/l108_forensics/` | Evidence from stored sessions; replay against the fix |
+| 109 | Module 11 scenario guide | [Watch](https://www.youtube.com/watch?v=xd2ucmjOEK0&list=PLIZ462JObNbg) | `m11_monitoring/l109_scenarios/` | An incident drill, first event to report |
 
 ### Module 12: testing and red teaming
 
