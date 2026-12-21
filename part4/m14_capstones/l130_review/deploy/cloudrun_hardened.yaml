@@ -1,0 +1,26 @@
+# Cloud Run service for the back office: reviewed.
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: backoffice
+  annotations:
+    run.googleapis.com/ingress:
+      internal-and-cloud-load-balancing
+    run.googleapis.com/binary-authorization: default
+spec:
+  template:
+    metadata:
+      annotations:
+        run.googleapis.com/vpc-access-egress: all-traffic
+    spec:
+      serviceAccountName: agent@P.iam.gserviceaccount.com
+      containerConcurrency: 20
+      containers:
+      - image: us-docker.pkg.dev/P/agents/app@sha256:3f1c
+        resources:
+          limits: {cpu: "1", memory: 1Gi}
+        env:
+        - name: SUPPLIER_API_KEY
+          valueFrom:
+            secretKeyRef: {name: supplier-key, key: "3"}
+# invoker: the load balancer only; IAP in front
