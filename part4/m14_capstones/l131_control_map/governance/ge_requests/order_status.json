@@ -1,0 +1,10 @@
+{
+  "agent": "backoffice.agent_status",
+  "runtime": "Agent Runtime",
+  "identity": "default service account",
+  "user_data": "none",
+  "share_with": ["allUsers"],
+  "model_armor": null,
+  "agent_gateway": false,
+  "audit_logs": true
+}
