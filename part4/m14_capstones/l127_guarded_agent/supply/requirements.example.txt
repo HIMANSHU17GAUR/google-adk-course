@@ -1,0 +1,8 @@
+# A requirements file as it often looks: some pins, some not.
+google-adk==2.17.1 --hash=sha256:<from your lock file>
+pyjwt==2.10.1
+httpx>=0.28
+cryptography
+requests==2.19.1
+jinja2==2.10
+urllib3==1.24.1
