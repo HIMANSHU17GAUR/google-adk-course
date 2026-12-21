@@ -1,0 +1,34 @@
+# Example only: run the release gate on every pull request.
+# Copy to .github/workflows/ at the root of your own repo.
+# Google Cloud access uses Workload Identity Federation:
+# no service account keys are stored in GitHub.
+# In production, pin each action to a full commit SHA.
+name: agent-security-gate
+on: [pull_request]
+permissions:
+  contents: read
+  id-token: write          # for Workload Identity Federation
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --require-hashes -r requirements.lock
+      - run: python -m governance.policy_check   # no cloud
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.EVAL_SERVICE_ACCOUNT }}
+      - run: python -m ci.gate m13
+        env:
+          GOOGLE_GENAI_USE_VERTEXAI: "TRUE"
+          GOOGLE_CLOUD_PROJECT: ${{ vars.GCP_PROJECT }}
+          GOOGLE_CLOUD_LOCATION: global
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-gate
+          path: runs/gate_*.json
