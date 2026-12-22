@@ -13,11 +13,11 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 
 | Lesson | Folder | What it does | Cloud needed? |
 |---|---|---|---|
-| 1. From your laptop to real users | [`l001_welcome`](m01_start/l001_welcome) | Shows three failures: a forgotten conversation, a double booking, a slow rush | Gemini only |
-| 2. Demo or production? Twelve differences | [`l002_checklist`](m01_start/l002_checklist) | Scores an agent folder against twelve production questions | No |
-| 3. Google Cloud Console from zero | none | Six Console screens, explained click by click | Console only |
-| 4. APIs, roles and signing in | [`l004_access`](m01_start/l004_access) | Tells you what you are allowed to do before you deploy. Read-only | Yes, free |
-| 5. Billing, budgets and alerts | [`l005_billing`](m01_start/l005_billing) | Estimates what an agent costs, from measured tokens | No |
+| [1. From your laptop to real users](https://youtu.be/bFe_B97d6fE) | [`l001_welcome`](m01_start/l001_welcome) | Shows three failures: a forgotten conversation, a double booking, a slow rush | Gemini only |
+| [2. Demo or production? Twelve differences](https://youtu.be/Pe7kC7K6ZjA) | [`l002_checklist`](m01_start/l002_checklist) | Scores an agent folder against twelve production questions | No |
+| [3. Google Cloud Console from zero](https://youtu.be/67fPIBWho-o) | none | Six Console screens, explained click by click | Console only |
+| [4. APIs, roles and signing in](https://youtu.be/xZ3pZ5cT5s0) | [`l004_access`](m01_start/l004_access) | Tells you what you are allowed to do before you deploy. Read-only | Yes, free |
+| [5. Billing, budgets and alerts](https://youtu.be/W3arNk0ApaI) | [`l005_billing`](m01_start/l005_billing) | Estimates what an agent costs, from measured tokens | No |
 
 ## Set up
 
