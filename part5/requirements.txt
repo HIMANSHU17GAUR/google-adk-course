@@ -1,0 +1,4 @@
+# Part 5: production and Google Cloud (ADK 2.17.1)
+google-adk==2.17.1
+google-auth>=2.40
+requests>=2.32
