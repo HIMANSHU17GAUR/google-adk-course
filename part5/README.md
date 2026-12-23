@@ -26,6 +26,7 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | [6. From a hotel's needs to a design](https://youtu.be/kcW8rzU0-YU) | [`l006_design`](m02_build/l006_design) | Counts one day of guest requests and checks a one-page design for holes | No |
 | [7. The data: rooms, bookings and guests](https://youtu.be/Xi8Ogefl7A8) | [`l007_data`](m02_build/l007_data) | Five SQLite tables that refuse wrong bookings | No |
 | [8. Booking tools that cannot double-book](https://youtu.be/2Fl1QQ7wmKY) | [`l008_tools`](m02_build/l008_tools) | Booking tools that hold under 20 guests at once, with tests | No |
+| [9. The agent team and the booking workflow](https://youtu.be/Q9iwxBF98XM) | [`l009_team`](m02_build/l009_team) | An agent that talks and a workflow that books, with a measured comparison and tests | Gemini only |
 
 ## Set up
 
@@ -58,7 +59,7 @@ cd ../l005_billing
 python estimate.py
 ```
 
-### Module 2 (no model calls)
+### Module 2
 
 ```bash
 cd part5/m02_build/l006_design       # from the repository root
@@ -77,6 +78,15 @@ python race.py careless 20           # results change from run to run
 python race.py tools 20
 python twice.py
 python -m pytest -q
+```
+
+Lessons 6 to 8 make no model calls. From lesson 9 on, StayDesk talks to Gemini.
+
+```bash
+cd part5/m02_build/l009_team         # from the repository root
+python chat.py                       # one guest, from question to booking
+python count.py 5                    # 45 short chats with the model
+python -m pytest -q                  # no model
 ```
 
 `estimate.py` holds list prices from when the lesson was recorded (December 2026). Check the [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) and change the two numbers at the top.
