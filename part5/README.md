@@ -27,6 +27,10 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | [7. The data: rooms, bookings and guests](https://youtu.be/Xi8Ogefl7A8) | [`l007_data`](m02_build/l007_data) | Five SQLite tables that refuse wrong bookings | No |
 | [8. Booking tools that cannot double-book](https://youtu.be/2Fl1QQ7wmKY) | [`l008_tools`](m02_build/l008_tools) | Booking tools that hold under 20 guests at once, with tests | No |
 | [9. The agent team and the booking workflow](https://youtu.be/Q9iwxBF98XM) | [`l009_team`](m02_build/l009_team) | An agent that talks and a workflow that books, with a measured comparison and tests | Gemini only |
+| [10. Answering from hotel documents](https://youtu.be/dKcRz5872gY) | [`l010_documents`](m02_build/l010_documents) | Finds the right section, answers with its source, and says when it does not know | Gemini only |
+| 11. Handing over to a person (video coming soon) | [`l011_handover`](m02_build/l011_handover) | Calls a person, writes a ticket, and stays quiet until the person is finished | Gemini only |
+| 12. A chat page with live answers (video coming soon) | [`l012_chat`](m02_build/l012_chat) | A small web server, a page for guests and a page for the front desk | Gemini only |
+| 13. The gate that every change must pass (video coming soon) | [`l013_gate`](m02_build/l013_gate) | One command that checks the code, real chats, time and cost | Gemini only |
 
 ## Set up
 
@@ -80,13 +84,33 @@ python twice.py
 python -m pytest -q
 ```
 
-Lessons 6 to 8 make no model calls. From lesson 9 on, StayDesk talks to Gemini.
+Lessons 6 to 8 make no model calls. From lesson 9 on, StayDesk talks to Gemini. Lesson 12 has a page for the front desk without a login: keep it on your own computer.
 
 ```bash
 cd part5/m02_build/l009_team         # from the repository root
 python chat.py                       # one guest, from question to booking
 python count.py 5                    # 45 short chats with the model
 python -m pytest -q                  # no model
+
+cd ../l010_documents
+python measure.py                    # three ways to search, compared
+python invent.py                     # without and with documents
+python honest.py                     # twenty questions
+
+cd ../l011_handover
+python both_sides.py                 # one chat, two sides
+python count.py                      # 24 short chats with the model
+python -m pytest -q                  # no model
+
+cd ../l012_chat
+uvicorn app:app --port 8010          # then open http://localhost:8010
+python first_word.py                 # seconds until something happens
+python -m pytest -q                  # no model
+
+cd ../l013_gate
+python gate.py --save                # 27 short chats with the model
+python gate.py changes/detail.txt
+python gate.py changes/detail.txt --only price --show
 ```
 
 `estimate.py` holds list prices from when the lesson was recorded (December 2026). Check the [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) and change the two numbers at the top.
