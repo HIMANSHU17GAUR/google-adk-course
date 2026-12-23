@@ -30,15 +30,16 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | [10. Answering from hotel documents](https://youtu.be/dKcRz5872gY) | [`l010_documents`](m02_build/l010_documents) | Finds the right section, answers with its source, and says when it does not know | Gemini only |
 | [11. Handing over to a person](https://youtu.be/k3WEY50wKcU) | [`l011_handover`](m02_build/l011_handover) | Calls a person, writes a ticket, and stays quiet until the person is finished | Gemini only |
 | [12. A chat page with live answers](https://youtu.be/4PxJ2FzOxAY) | [`l012_chat`](m02_build/l012_chat) | A small web server, a page for guests and a page for the front desk | Gemini only |
-| 13. The gate that every change must pass (video coming soon) | [`l013_gate`](m02_build/l013_gate) | One command that checks the code, real chats, time and cost | Gemini only |
+| [13. The gate that every change must pass](https://youtu.be/1WMYs82L5h4) | [`l013_gate`](m02_build/l013_gate) | One command that checks the code, real chats, time and cost | Gemini only |
 
 ## Module 3: put it in the cloud
 
 | Lesson | Folder | What it does | Cloud needed? |
 |---|---|---|---|
-| 14. Where should your agent live? (video coming soon) | [`l014_where`](m03_deploy/l014_where) | Compares what the choices cost for your own numbers | No |
+| [14. Where should your agent live?](https://youtu.be/2PPWq-_fcS0) | [`l014_where`](m03_deploy/l014_where) | Compares what the choices cost for your own numbers | No |
 | 15. Containers from zero (video coming soon) | [`l015_container`](m03_deploy/l015_container) | Puts StayDesk in a container that runs the same everywhere | Docker on your computer |
 | 16. Your image in Google Cloud (video coming soon) | [`l016_image`](m03_deploy/l016_image) | Builds in the cloud, stores the image and scans it | Yes, small cost |
+| 17. Deploy to Cloud Run, click by click (video coming soon) | [`l017_cloudrun`](m03_deploy/l017_cloudrun) | Runs StayDesk behind two locked doors, and tests it with a visitor from inside | Yes, small cost |
 
 ## Set up
 
@@ -132,6 +133,11 @@ docker build -t staydesk .           # pack the box
 
 cd ../l016_image
 bash build.sh v1                     # needs a shelf called "staydesk", see the video
+
+cd ../l017_cloudrun
+bash build.sh v5                     # the same box, plus visit.py
 ```
+
+Lesson 17 needs a Cloud Run service. The video shows every click, and how `visit.py` runs as a Cloud Run job. Delete the service and the job when you are finished.
 
 `estimate.py` holds list prices from when the lesson was recorded (December 2026). Check the [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) and change the two numbers at the top.
