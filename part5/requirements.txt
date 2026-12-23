@@ -2,3 +2,5 @@
 google-adk==2.17.1
 google-auth>=2.40
 requests>=2.32
+pytest>=8
+pyyaml>=6

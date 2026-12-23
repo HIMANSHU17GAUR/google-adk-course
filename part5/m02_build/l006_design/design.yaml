@@ -1,0 +1,36 @@
+# StayDesk on one page. Everyone in the project can read this.
+goal: answer guests in seconds, day and night
+promises:
+  first_words_seconds: 2
+  double_bookings: 0
+  cost_per_conversation_usd: 0.02
+jobs:
+  - name: answer_question
+    decides: model
+    writes: false
+    if_it_fails: say so, and offer a person
+  - name: check_availability
+    decides: code
+    writes: false
+    if_it_fails: say so, never guess a free room
+  - name: book_room
+    decides: code
+    writes: true
+    guest_confirms: true
+    limit: 14 nights, one room at a time
+    if_it_fails: nothing is booked, offer a person
+  - name: change_booking
+    decides: code
+    writes: true
+    guest_confirms: true
+    limit: own booking only
+    if_it_fails: the old booking stays
+  - name: refund
+    decides: person
+    writes: true
+    guest_confirms: true
+    limit: the agent only opens a ticket
+    if_it_fails: the front desk calls back
+never:
+  - promise a price that code did not return
+  - show one guest the booking of another

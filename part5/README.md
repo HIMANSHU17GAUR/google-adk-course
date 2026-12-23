@@ -19,6 +19,14 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | [4. APIs, roles and signing in](https://youtu.be/xZ3pZ5cT5s0) | [`l004_access`](m01_start/l004_access) | Tells you what you are allowed to do before you deploy. Read-only | Yes, free |
 | [5. Billing, budgets and alerts](https://youtu.be/W3arNk0ApaI) | [`l005_billing`](m01_start/l005_billing) | Estimates what an agent costs, from measured tokens | No |
 
+## Module 2: build the hotel agent
+
+| Lesson | Folder | What it does | Cloud needed? |
+|---|---|---|---|
+| [6. From a hotel's needs to a design](https://youtu.be/kcW8rzU0-YU) | [`l006_design`](m02_build/l006_design) | Counts one day of guest requests and checks a one-page design for holes | No |
+| [7. The data: rooms, bookings and guests](https://youtu.be/Xi8Ogefl7A8) | [`l007_data`](m02_build/l007_data) | Five SQLite tables that refuse wrong bookings | No |
+| [8. Booking tools that cannot double-book](https://youtu.be/2Fl1QQ7wmKY) | [`l008_tools`](m02_build/l008_tools) | Booking tools that hold under 20 guests at once, with tests | No |
+
 ## Set up
 
 From the repository root, in the same virtual environment as the other parts:
@@ -48,6 +56,27 @@ python check_access.py
 
 cd ../l005_billing
 python estimate.py
+```
+
+### Module 2 (no model calls)
+
+```bash
+cd part5/m02_build/l006_design       # from the repository root
+python make_log.py                   # invents one day at the front desk
+python sort_needs.py
+python check_design.py first_draft.yaml
+python check_design.py design.yaml
+
+cd ../l007_data
+python hotel_db.py                   # creates demo.db
+python refuses.py
+python two_ways.py
+
+cd ../l008_tools
+python race.py careless 20           # results change from run to run
+python race.py tools 20
+python twice.py
+python -m pytest -q
 ```
 
 `estimate.py` holds list prices from when the lesson was recorded (December 2026). Check the [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) and change the two numbers at the top.

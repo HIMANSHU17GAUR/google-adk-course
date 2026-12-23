@@ -1,0 +1,17 @@
+# The first draft. It looks fine, until you check it.
+goal: help our guests
+promises:
+  first_words_seconds: fast
+  double_bookings: 0
+jobs:
+  - name: answer_question
+    decides: model
+    writes: false
+    if_it_fails: say so, and offer a person
+  - name: book_room
+    decides: model
+    writes: true
+  - name: refund
+    decides: model
+    writes: true
+    guest_confirms: true
