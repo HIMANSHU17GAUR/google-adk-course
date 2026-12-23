@@ -28,9 +28,17 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | [8. Booking tools that cannot double-book](https://youtu.be/2Fl1QQ7wmKY) | [`l008_tools`](m02_build/l008_tools) | Booking tools that hold under 20 guests at once, with tests | No |
 | [9. The agent team and the booking workflow](https://youtu.be/Q9iwxBF98XM) | [`l009_team`](m02_build/l009_team) | An agent that talks and a workflow that books, with a measured comparison and tests | Gemini only |
 | [10. Answering from hotel documents](https://youtu.be/dKcRz5872gY) | [`l010_documents`](m02_build/l010_documents) | Finds the right section, answers with its source, and says when it does not know | Gemini only |
-| 11. Handing over to a person (video coming soon) | [`l011_handover`](m02_build/l011_handover) | Calls a person, writes a ticket, and stays quiet until the person is finished | Gemini only |
-| 12. A chat page with live answers (video coming soon) | [`l012_chat`](m02_build/l012_chat) | A small web server, a page for guests and a page for the front desk | Gemini only |
+| [11. Handing over to a person](https://youtu.be/k3WEY50wKcU) | [`l011_handover`](m02_build/l011_handover) | Calls a person, writes a ticket, and stays quiet until the person is finished | Gemini only |
+| [12. A chat page with live answers](https://youtu.be/4PxJ2FzOxAY) | [`l012_chat`](m02_build/l012_chat) | A small web server, a page for guests and a page for the front desk | Gemini only |
 | 13. The gate that every change must pass (video coming soon) | [`l013_gate`](m02_build/l013_gate) | One command that checks the code, real chats, time and cost | Gemini only |
+
+## Module 3: put it in the cloud
+
+| Lesson | Folder | What it does | Cloud needed? |
+|---|---|---|---|
+| 14. Where should your agent live? (video coming soon) | [`l014_where`](m03_deploy/l014_where) | Compares what the choices cost for your own numbers | No |
+| 15. Containers from zero (video coming soon) | [`l015_container`](m03_deploy/l015_container) | Puts StayDesk in a container that runs the same everywhere | Docker on your computer |
+| 16. Your image in Google Cloud (video coming soon) | [`l016_image`](m03_deploy/l016_image) | Builds in the cloud, stores the image and scans it | Yes, small cost |
 
 ## Set up
 
@@ -111,6 +119,19 @@ cd ../l013_gate
 python gate.py --save                # 27 short chats with the model
 python gate.py changes/detail.txt
 python gate.py changes/detail.txt --only price --show
+```
+
+Lessons 14 and 15 need no cloud. Lesson 15 needs [Docker](https://docs.docker.com/get-docker/). Lesson 16 builds in your own Google Cloud project, so it can cost a little.
+
+```bash
+cd part5/m03_deploy/l014_where       # from the repository root
+python cost.py                       # prices for one month
+
+cd ../l015_container
+docker build -t staydesk .           # pack the box
+
+cd ../l016_image
+bash build.sh v1                     # needs a shelf called "staydesk", see the video
 ```
 
 `estimate.py` holds list prices from when the lesson was recorded (December 2026). Check the [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) and change the two numbers at the top.
