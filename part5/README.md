@@ -16,7 +16,7 @@ Part 5 is a new edition from December 2026: twelve long lessons, each more than 
 | Lesson | Folder | What you learn |
 |---|---|---|
 | [1. Start here: from your laptop to real users](https://youtu.be/g36_r23kEOs) | [`lesson_01_start`](lesson_01_start) | What "production" really means: we break a working agent three times, build a readiness list of twelve questions, and take the first safe steps in Google Cloud. |
-| 2. Build StayDesk: design, data, tools and the team | coming soon | We design and build StayDesk properly: requirements first, then the data, safe tools that never sell a room twice, and a small team of agents. |
+| [2. Build StayDesk: design, data, tools and the team](https://youtu.be/FDaeZ9Eap4M) | [`lesson_02_build`](lesson_02_build) | We design and build StayDesk properly: requirements first, then the data, safe tools that never sell a room twice, and a small team of agents. |
 | 3. Build StayDesk: documents, people, a chat page and tests | coming soon | StayDesk learns to read the hotel's own documents, to hand a chat to a person, and to talk on a real web page. Then a gate of tests decides if it may go to the guests. |
 | 4. Deploy to Cloud Run: containers and the key settings | coming soon | Which home fits your agent, what a container really is, and how StayDesk goes to Cloud Run: every important setting of the form, the mistakes, and the repairs. |
 | 5. Agent Runtime, GKE, secrets and your own page | coming soon | Two more homes for StayDesk, Agent Runtime and GKE. Then settings and secrets, your own web page in front of the agent, and eight real situations where you decide. |

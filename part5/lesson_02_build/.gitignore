@@ -1,0 +1,10 @@
+# your keys, and your virtual environment
+.env
+.venv/
+# files that the scripts make
+*.db
+*.db-wal
+*.db-shm
+open.json
+.pytest_cache/
+__pycache__/

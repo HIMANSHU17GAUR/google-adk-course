@@ -1,0 +1,3 @@
+ALTER TABLE hotels ADD COLUMN check_in TEXT NOT NULL;
+ALTER TABLE hotels ADD COLUMN check_in TEXT NOT NULL DEFAULT '14:00';
+SELECT id, check_in FROM hotels;
