@@ -1,0 +1,16 @@
+# your keys, and files that the scripts make
+.env
+.venv/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.dump
+pgdata/
+pgdata_replica/
+store/
+mailbox.txt
+notes.txt
+.adk/
+.pytest_cache/
+__pycache__/
