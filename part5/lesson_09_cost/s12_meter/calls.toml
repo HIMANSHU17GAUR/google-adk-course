@@ -1,0 +1,83 @@
+# Real token counts of Gemini 3.5 Flash, December 2026.
+# They come from the shop assistant of Part 3: all 8 chats of
+# one evening, and each chat has one message from the customer.
+# For StayDesk we wrote down only the sum, never the parts.
+# So the questions here are invented, and the numbers are real.
+# One call: [tool, input, thinking, answer]. "" = no tool
+
+[[chat]]
+guest = "asha"
+hotel = "seaview"
+says = "Please book a double room for me."
+calls = [
+  ["check_rooms", 360, 42, 23],
+  ["book_room", 453, 156, 36],
+  ["", 652, 117, 55],
+]
+
+[[chat]]
+guest = "ravi"
+hotel = "garden"
+says = "Is breakfast included?"
+calls = [
+  ["hotel_rules", 358, 139, 16],
+  ["", 536, 408, 41],
+]
+
+[[chat]]
+guest = "mina"
+hotel = "seaview"
+says = "When do we have to leave the room?"
+calls = [
+  ["hotel_rules", 354, 59, 16],
+  ["", 450, 76, 23],
+]
+
+[[chat]]
+guest = "john"
+hotel = "garden"
+says = "Is a double room free on Friday?"
+calls = [
+  ["check_rooms", 357, 114, 46],
+  ["", 565, 130, 42],
+]
+
+[[chat]]
+guest = "lena"
+hotel = "seaview"
+says = "Is a family room free tonight?"
+calls = [
+  ["check_rooms", 357, 136, 23],
+  ["", 534, 46, 42],
+]
+
+[[chat]]
+guest = "omar"
+hotel = "garden"
+says = "Can I bring my dog?"
+calls = [
+  ["hotel_rules", 362, 116, 39],
+  ["", 566, 277, 60],
+]
+
+[[chat]]
+guest = "sara"
+hotel = "seaview"
+says = "A double room, and is parking free?"
+calls = [
+  ["check_rooms", 361, 110, 23],
+  ["check_rooms", 521, 97, 23],
+  ["hotel_rules", 662, 90, 16],
+  ["", 791, 470, 62],
+]
+
+[[chat]]
+guest = "toni"
+hotel = "garden"
+says = "My room was cold. What can you do?"
+calls = [
+  ["hotel_rules", 368, 275, 39],
+  ["hotel_rules", 731, 101, 33],
+  ["hotel_rules", 903, 70, 16],
+  ["", 1012, 840, 73],
+]

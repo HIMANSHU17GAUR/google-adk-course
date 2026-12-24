@@ -1,0 +1,12 @@
+{
+  "model_version": "gemini-3.5-flash",
+  "text": "Your 42-inch TV (Order A-2002) is currently in transit and is located at our Pune hub. It is expected to be delivered to you on 20 December.",
+  "finish_reason": "STOP",
+  "usage_metadata": {
+    "candidates_token_count": 42,
+    "prompt_token_count": 565,
+    "thoughts_token_count": 130,
+    "total_token_count": 737,
+    "traffic_type": "ON_DEMAND"
+  }
+}

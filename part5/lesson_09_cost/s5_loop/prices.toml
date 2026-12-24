@@ -1,0 +1,56 @@
+# List prices in US dollars, without the free part.
+# Models: global endpoint. The rest: region us-central1.
+# Open the pages again before you decide anything.
+
+# 1 million tokens: [input, cached input, output]
+# Output is the answer AND the thinking.
+["gemini-3.5-flash"]
+standard = [1.50, 0.15, 9.00]
+priority = [2.70, 0.27, 16.20]
+batch = [0.75, 0.075, 4.50]  # "flex" costs the same
+checked = 2026-12-24
+url = "https://cloud.google.com/model-garden/pricing"
+
+["gemini-3.5-flash-lite"]
+standard = [0.30, 0.03, 2.50]
+priority = [0.54, 0.054, 4.50]
+batch = [0.15, 0.015, 1.25]
+checked = 2026-12-24
+url = "https://cloud.google.com/model-garden/pricing"
+
+["gemini-3.1-flash-lite"]
+standard = [0.25, 0.025, 1.50]
+priority = [0.45, 0.045, 2.70]
+batch = [0.125, 0.0125, 0.75]
+checked = 2026-12-24
+url = "https://cloud.google.com/model-garden/pricing"
+
+["gemini-3.8-flash"]
+intro = [0.75, 0.075, 3.75]  # only until 2026-12-31
+standard = [1.50, 0.15, 7.50]  # from 2027-01-01
+priority = [2.70, 0.27, 13.50]
+batch = [0.75, 0.075, 3.75]
+checked = 2026-12-24
+url = "https://cloud.google.com/model-garden/pricing"
+
+[cloud_run]  # "request-based billing"
+cpu_second = 0.000024  # one vCPU, while it answers
+memory_second = 0.0000025  # one GiB, while it answers
+idle_cpu_second = 0.0000025  # a minimum instance that waits
+idle_memory_second = 0.0000025
+million_requests = 0.40
+checked = 2026-12-24
+url = "https://cloud.google.com/run/pricing"
+
+[cloud_sql]  # PostgreSQL, Enterprise edition, one machine
+cpu_hour = 0.0413  # with a second machine (HA): two times
+memory_hour = 0.007  # one GiB
+ssd_hour = 0.000232877  # one GiB, about 0.17 a month
+checked = 2026-12-24
+url = "https://cloud.google.com/sql/pricing"
+
+[logging]
+gib = 0.50  # 30 days of storage are included
+free_gib = 50  # for each project and month
+checked = 2026-12-24
+url = "https://cloud.google.com/products/observability/pricing"
