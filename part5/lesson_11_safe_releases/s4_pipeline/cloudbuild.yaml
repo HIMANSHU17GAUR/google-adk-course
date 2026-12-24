@@ -1,0 +1,37 @@
+# Cloud Build walks through these steps after every push to main.
+# If one step fails, the next one never starts.
+steps:
+  - id: packages
+    name: python:3.13-slim
+    script: |
+      python -m venv .venv
+      .venv/bin/pip install -q -r requirements.lock -r tools.txt
+  - id: lint
+    name: python:3.13-slim
+    script: PATH=/workspace/.venv/bin:$PATH bash steps.sh lint
+  - id: tests
+    name: python:3.13-slim
+    script: PATH=/workspace/.venv/bin:$PATH bash steps.sh tests
+  - id: gate
+    name: python:3.13-slim
+    script: PATH=/workspace/.venv/bin:$PATH bash steps.sh gate
+  - id: box
+    name: gcr.io/cloud-builders/docker
+    args: [build, -t, "$_BOX:$SHORT_SHA", .]
+  - id: shelf
+    name: gcr.io/cloud-builders/docker
+    args: [push, "$_BOX:$SHORT_SHA"]
+  - id: new-version-without-guests
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args: [run, deploy, staydesk, "--image=$_BOX:$SHORT_SHA",
+           --region=us-central1, --no-traffic, --tag=next]
+
+images: ["$_BOX:$SHORT_SHA"]
+substitutions:
+  _BOX: us-central1-docker.pkg.dev/$PROJECT_ID/staydesk/app
+serviceAccount: "projects/my-project/serviceAccounts/\
+  releaser@my-project.iam.gserviceaccount.com"
+options:
+  logging: CLOUD_LOGGING_ONLY
+  dynamicSubstitutions: true

@@ -1,0 +1,58 @@
+diff --git a/documents/seaview.md b/documents/seaview.md
+index e19efc2..cb078dd 100644
+--- a/documents/seaview.md
++++ b/documents/seaview.md
+@@ -1,7 +1,7 @@
+ # Seaview, Goa
+ 
+ ## Breakfast
+-Breakfast is served from 7:00 to 10:30 in the garden room.
++Breakfast is served from 7:30 to 10:30 in the garden room.
+ It is included in every booking. Vegan and Jain dishes are
+ marked on the buffet.
+ 
+diff --git a/requirements.lock b/requirements.lock
+index 28bec64..24be642 100644
+--- a/requirements.lock
++++ b/requirements.lock
+@@ -12,14 +12,16 @@ charset-normalizer==3.5.3
+ click==8.5.1
+ cryptography==51.0.1
+ distro==1.9.0
+-fastapi==0.168.1
++fastapi==0.168.4
+ google-adk==2.17.1
+ google-auth==2.63.7
+-google-genai==2.34.0
++google-genai==3.12.0
+ graphviz==0.21
+ h11==0.16.0
+ httpcore==1.0.9
++httpcore2==2.18.2
+ httpx==0.29.0
++httpx2==2.18.2
+ idna==3.22
+ joserfc==1.8.0
+ jsonschema==4.26.0
+@@ -43,6 +45,7 @@ rpds-py==2026.9.1
+ sniffio==1.3.1
+ starlette==1.11.2
+ tenacity==9.1.4
++truststore==0.10.5
+ typing-extensions==4.16.0
+ typing-inspection==0.4.5
+ urllib3==2.8.1
+diff --git a/staydesk/agent.py b/staydesk/agent.py
+index 66591f9..21334b1 100644
+--- a/staydesk/agent.py
++++ b/staydesk/agent.py
+@@ -33,7 +33,8 @@ it returns. If the answer is not there and the guest wants you to
+ ask, call hand_over. Then say that a person takes over, and when.
+ If a person has already answered in this chat, use their words.
+ You are a computer program. If someone asks, say so.
+-Write plain text, no stars or lists. Three sentences at most.""",
++Write plain text, no stars or lists. Three sentences at most.
++Add one nice detail about the hotel to every answer.""",
+     tools=[check_rooms, booking, answering, hand_over],
+     before_agent_callback=before_the_model,
+ )

@@ -1,0 +1,48 @@
+# GitHub walks through the same steps, after every push to main.
+name: staydesk
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -q -r requirements.lock -r tools.txt
+      - run: bash steps.sh lint
+      - run: bash steps.sh tests
+      - run: bash steps.sh gate
+
+  deploy:
+    needs: check  # only when every step above is green
+    environment: live  # GitHub can wait here for a person
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write  # may ask GitHub: tell Google who I am
+    env:
+      SHELF: us-central1-docker.pkg.dev
+      BOX: us-central1-docker.pkg.dev/my-project/staydesk/app
+    steps:
+      - uses: actions/checkout@v7
+      - uses: google-github-actions/auth@v3  # no key, no password
+        with:
+          workload_identity_provider: ${{ vars.PROVIDER }}
+          service_account: ${{ vars.DEPLOYER }}
+      - uses: google-github-actions/setup-gcloud@v3
+      - run: gcloud auth configure-docker --quiet "$SHELF"
+      - run: docker build -t "$BOX:$GITHUB_SHA" .
+      - run: docker push "$BOX:$GITHUB_SHA"
+      - uses: google-github-actions/deploy-cloudrun@v3
+        with:
+          service: staydesk
+          region: us-central1
+          image: ${{ env.BOX }}:${{ github.sha }}
+          no_traffic: true  # it runs, but it has no guests yet
+          tag: next

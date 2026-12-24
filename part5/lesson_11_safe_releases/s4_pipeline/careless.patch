@@ -1,0 +1,11 @@
+--- a/staydesk/booking.py
++++ b/staydesk/booking.py
+@@ -46,7 +46,7 @@
+ 
+ def decide(node_input: str, ctx: ToolContext):
+     """Step 3: only a clear yes counts."""
+-    if str(node_input).strip().lower().rstrip("!.") in YES:
++    if str(node_input).strip().lower().startswith("yes"):
+         return Event(route="book")
+     return Event(output={"booked": False,
+                          "reason": f"The guest said: {node_input}"},

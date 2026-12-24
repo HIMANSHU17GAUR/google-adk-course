@@ -1,0 +1,19 @@
+# your keys, and files that the scripts make
+.env
+.venv/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+pgdata/
+s1_record/project/
+s1_record/many/
+s1_record/records/
+s4_pipeline/project/
+written_down/work/
+step.sh
+gate.log
+.adk/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
