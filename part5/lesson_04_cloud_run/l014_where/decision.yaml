@@ -1,0 +1,16 @@
+decision: StayDesk runs on Cloud Run
+date: 2026-12-24
+owner: the two developers
+why:
+  - it has its own pages, for guests and for the desk
+  - nobody in the team knows Kubernetes
+  - almost no messages at night, so zero copies save money
+not_chosen:
+  agent_runtime: cannot show our page to guests
+  gke: too much work for two people
+  virtual_machine: updates and growth would be our job
+known_problem: the data is still in files
+look_again_when:
+  - more than 13000 messages a day
+  - one answer needs more than 60 minutes
+  - a hotel wants all data processed inside India

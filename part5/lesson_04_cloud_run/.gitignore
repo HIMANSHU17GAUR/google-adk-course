@@ -1,0 +1,7 @@
+# your keys, and files that the scripts make
+.env
+.venv/
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
