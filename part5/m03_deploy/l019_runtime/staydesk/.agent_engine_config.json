@@ -1,0 +1,7 @@
+{
+  "display_name": "staydesk",
+  "description": "The front desk of two hotels",
+  "min_instances": 0,
+  "max_instances": 1,
+  "resource_limits": {"cpu": "1", "memory": "2Gi"}
+}

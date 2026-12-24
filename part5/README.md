@@ -41,6 +41,7 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | [16. Your image in Google Cloud](https://youtu.be/8Kpa0EBl0RQ) | [`l016_image`](m03_deploy/l016_image) | Builds in the cloud, stores the image and scans it | Yes, small cost |
 | [17. Deploy to Cloud Run, click by click](https://youtu.be/NvCUc9V-Fp8) | [`l017_cloudrun`](m03_deploy/l017_cloudrun) | Runs StayDesk behind two locked doors, and tests it with a visitor from inside | Yes, small cost |
 | [18. Every Cloud Run setting, explained](https://youtu.be/QGm7Z_3wrAc) | [`l018_settings`](m03_deploy/l018_settings) | Measures the slow first visit, and many guests at once | Yes, small cost |
+| [19. Agent Runtime, and a tour of the Console](https://youtu.be/EHH9G1OVgsw) | [`l019_runtime`](m03_deploy/l019_runtime) | Deploys the same agent with one command, then tests what survives an update. Needs `pip install "google-cloud-aiplatform[agent_engines]>=2.2,<3"` | Yes, small cost |
 
 ## Set up
 
