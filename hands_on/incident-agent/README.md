@@ -7,6 +7,8 @@ But only after a person has approved it.
 You build it with Google ADK, try it in ADK Web, send it to Agent Runtime,
 and your colleagues use it in Gemini Enterprise.
 
+Watch the video, every step explained: https://youtu.be/EyAF_1S5ntg (32 min)
+
 ## What is in this folder
 
 | File | Why it is here |

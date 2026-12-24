@@ -2,6 +2,14 @@
 
 Hands-on code for the free video course **"Google ADK: from zero to production AI agents"** on the YouTube channel **[Cloud Tech](https://www.youtube.com/@cloudtech2708)**.
 
+## Start here: full hands-on videos
+
+| Video | Code and guide | What you build |
+|---|---|---|
+| [Build & deploy a real AI agent](https://youtu.be/EyAF_1S5ntg) (32 min) | [`hands_on/incident-agent`](hands_on/incident-agent) | Three agents that find out why a service is broken and repair it after your approval. ADK Web, Agent Runtime, Gemini Enterprise |
+
+## The course
+
 The course starts from zero (no AI or coding background needed) and goes all the way to how senior architects design secure, reliable agents with Google's [Agent Development Kit (ADK)](https://google.github.io/adk-docs/).
 
 **Part 1 (24 lessons, about 3.5 hours)** covers AI and LLM basics, then LLM agents with ADK: tools, sessions and state, structured output, memory, callbacks, agent teams, the limits of agents, and a complete help desk project.
