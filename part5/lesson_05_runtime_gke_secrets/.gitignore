@@ -1,0 +1,9 @@
+# your settings, and files that the scripts make
+.env
+.venv/
+*.db
+*.db-wal
+*.db-shm
+.adk/
+__pycache__/
+staydesk_tmp*/

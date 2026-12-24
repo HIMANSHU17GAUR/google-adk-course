@@ -19,22 +19,24 @@ Part 5 is a new edition from December 2026: twelve long lessons, each more than 
 | [2. Build StayDesk: design, data, tools and the team](https://youtu.be/FDaeZ9Eap4M) | [`lesson_02_build`](lesson_02_build) | We design and build StayDesk properly: requirements first, then the data, safe tools that never sell a room twice, and a small team of agents. |
 | [3. Build StayDesk: documents, people, a chat page and tests](https://youtu.be/1tznbDb7kiQ) | [`lesson_03_people_and_page`](lesson_03_people_and_page) | StayDesk learns to read the hotel's own documents, to hand a chat to a person, and to talk on a real web page. Then a gate of tests decides if it may go to the guests. |
 | [4. Deploy to Cloud Run: containers and the key settings](https://youtu.be/ju83LCNUDhY) | [`lesson_04_cloud_run`](lesson_04_cloud_run) | Which home fits your agent, what a container really is, and how StayDesk goes to Cloud Run: every important setting of the form, the mistakes, and the repairs. |
-| 5. Agent Runtime, GKE, secrets and your own page | coming soon | Two more homes for StayDesk, Agent Runtime and GKE. Then settings and secrets, your own web page in front of the agent, and eight real situations where you decide. |
+| [5. Agent Runtime, GKE, secrets and your own page](https://youtu.be/J0unGUhZ5ws) | [`lesson_05_runtime_gke_secrets`](lesson_05_runtime_gke_secrets) | Two more homes for StayDesk, Agent Runtime and GKE. Then settings and secrets, your own web page in front of the agent, and eight real situations where you decide. |
 | 6. State and data: nothing gets lost | coming soon | A server can stop at any moment. We find out what gets lost, move the chats into a database, choose the right store for each kind of data, and prove that a backup really works. |
 | 7. Speed: make one answer fast | coming soon | Where do the seconds go? We measure one answer of an agent piece by piece, make the model side and our own side faster, and keep it fast with a test. |
 | 8. Scale: many guests at once | coming soon | Many guests at once: we load the agent until it breaks, learn how to handle limits and errors, move long work out of the chat, and protect the database. |
 | 9. Cost: what does one chat cost? | coming soon | What does one chat cost? We count tokens for each chat, find the expensive ones, spend less without getting worse, and set limits that hold. |
 | 10. Logs, metrics, traces and alerts | coming soon | At two in the morning something goes wrong. We give the agent good logs, numbers and traces, build a dashboard and alerts, and walk through a real incident. |
-| 11. Safe releases: change it without fear | coming soon | How do you change an agent that real guests use every day? Versions, tests, small steps, a quick way back, and changes to prompts, models and databases without fear. |
+| 11. Safe releases: change it without fear | coming soon | How do you change an agent that real guests use every day? Names for every version, a pipeline with a gate, small steps, a quick way back, and changes to prompts, models and databases without fear. |
 | 12. Run it for years: reliability, projects, interviews | coming soon | The last lesson: failures, disaster plans, security reviews, daily work, complete project designs, and the questions you will hear in an interview. |
 
 ## Set up
 
-You need Python 3.11 or newer (the videos use 3.12). From the repository root:
+You need Python 3.11 or newer (the videos use 3.12). Lesson 9 needs Python 3.12 or newer. From the repository root:
 
 ```bash
 pip install -r part5/requirements.txt
 ```
+
+This list is enough for all lessons, except two: lesson 5 (the deployment to Agent Runtime) and lesson 10 (its exporters) have more packages in their own `requirements.txt`. If you like it small, make one environment per lesson, and install only the file in the lesson folder.
 
 Load your `.env` into the terminal as the main README shows under [Run a plain Python script](../README.md#run-a-plain-python-script). Then open the folder of a lesson: its README lists every command in the order of the video, and says what needs Gemini and what needs Google Cloud.
 

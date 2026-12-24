@@ -1,0 +1,87 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hotel
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: staydesk
+  namespace: hotel
+spec:
+  selector:
+    matchLabels: {app: staydesk}
+  template:
+    metadata:
+      labels: {app: staydesk}
+    spec:
+      serviceAccountName: staydesk
+      containers:
+      - name: staydesk
+        resources:
+          requests: {cpu: "250m", memory: "512Mi"}
+          limits: {memory: "512Mi"}
+        image: us-central1-docker.pkg.dev/my-project/hotel/staydesk:v5
+        ports:
+        - containerPort: 8080
+        startupProbe:
+          httpGet: {path: /health, port: 8080}
+          periodSeconds: 5
+          failureThreshold: 12
+        livenessProbe:
+          httpGet: {path: /health, port: 8080}
+          periodSeconds: 10
+          timeoutSeconds: 3
+          failureThreshold: 3
+        readinessProbe:
+          httpGet: {path: /ready, port: 8080}
+          periodSeconds: 5
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: staydesk
+  namespace: hotel
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: {app: staydesk}
+---
+apiVersion: autoscaling.gke.io/v1beta1
+kind: AutoscalingMetric
+metadata:
+  name: staydesk
+  namespace: hotel
+spec:
+  metrics:
+  - pod:
+      selector:
+        matchLabels:
+          app: staydesk
+      containers:
+      - endpoint:
+          port: 8080
+          path: /metrics
+        metrics:
+        - gauge:
+            name: answers
+            prometheusMetricName: staydesk_answers_running
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: staydesk
+  namespace: hotel
+spec:
+  scaleTargetRef:
+    {apiVersion: apps/v1, kind: Deployment, name: staydesk}
+  minReplicas: 2
+  maxReplicas: 8
+  metrics:
+  - type: Pods
+    pods:
+      metric:
+        name: autoscaling.gke.io|staydesk|answers
+      target:
+        type: AverageValue
+        averageValue: "10"

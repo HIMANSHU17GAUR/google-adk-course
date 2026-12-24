@@ -1,0 +1,7 @@
+{
+  "display_name": "desk",
+  "env_vars": {
+    "GOOGLE_CLOUD_LOCATION": "global",
+    "PAY_KEY": {"secret": "pay-key", "version": "1"}
+  }
+}

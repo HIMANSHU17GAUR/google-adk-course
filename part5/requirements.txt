@@ -1,10 +1,16 @@
 # Part 5: production and Google Cloud (ADK 2.17.1). Every lesson folder also has its own, shorter file.
+# Two lessons need a little more: lesson 5 for the deployment to Agent Runtime, lesson 10 for its exporters.
+# For these two, install the file in the lesson folder.
 google-adk==2.17.1
-google-genai==2.34.0
+google-genai[aiohttp]==2.34.0
 google-auth>=2.40
 requests>=2.32
 httpx2>=2
 pydantic-settings==2.16.4
+sqlalchemy[asyncio]==2.1.10
+asyncpg==0.32.0
+psycopg[binary]==3.3.11
+psycopg-pool==3.3.4
 pytest>=8
 pyyaml>=6
 tzdata; sys_platform == "win32"
