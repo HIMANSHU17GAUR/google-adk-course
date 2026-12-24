@@ -1,0 +1,15 @@
+bindings:
+- role: roles/run.developer
+  members:
+  - group:staydesk-team@example.com
+- role: roles/logging.viewer
+  members:
+  - user:helper@example.com
+  condition:
+    title: only_in_january
+    expression:
+      request.time < timestamp('2027-02-01T00:00:00Z')
+- role: roles/aiplatform.user
+  members:
+  - serviceAccount:staydesk@my-project.iam.gserviceaccount.com
+version: 3

@@ -21,9 +21,9 @@ The course starts from zero (no AI or coding background needed) and goes all the
 
 **Part 4 (132 lessons, security and governance)** is about keeping agents safe in production: threat modelling, prompt injection, guardrails, Model Armor and Sensitive Data Protection, identity and access, secrets, data protection and privacy, safe actions (confirmation, approvals, budgets, sandboxes, SSRF), and more. See [`part4/README.md`](part4/README.md).
 
-**Part 5 (production and Google Cloud, being published module by module)** takes one agent, a hotel assistant called StayDesk, from a laptop to real users: Google Cloud from the first click, deployment, data, speed, scale, cost and reliability. See [`part5/README.md`](part5/README.md).
+**Part 5 (12 long lessons, each more than one hour; production and Google Cloud)** takes one agent, a hotel assistant called StayDesk, from a laptop to real users: Google Cloud from the first click, deployment, data, speed, scale, cost, monitoring, safe releases and years of running. See [`part5/README.md`](part5/README.md).
 
-- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY), [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po), [Part 3: Quality](https://www.youtube.com/playlist?list=PLQ1bMaaKBZPA) [Part 4: Security and governance](https://www.youtube.com/playlist?list=PLIZ462JObNbg) and [Part 5: Production and Google Cloud](https://www.youtube.com/playlist?list=PLYgDk5vXCPwc), published module by module (Parts 1 to 3 are in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
+- **Watch the course:** [Part 1: Foundations](https://www.youtube.com/playlist?list=PLDNeCbhHqMyY), [Part 2: Workflows](https://www.youtube.com/playlist?list=PLZ-Gfmv7C0po), [Part 3: Quality](https://www.youtube.com/playlist?list=PLQ1bMaaKBZPA) [Part 4: Security and governance](https://www.youtube.com/playlist?list=PLIZ462JObNbg) and [Part 5: Production and Google Cloud](https://www.youtube.com/playlist?list=PLYgDk5vXCPwc) (Parts 1 to 3 are in the Courses tab of the [Cloud Tech channel](https://www.youtube.com/@cloudtech2708/courses))
 - Every agent and script shown in the videos is in [`part1/`](part1), [`part2/`](part2), [`part3/`](part3), [`part4/`](part4) and [`part5/`](part5). Each video description links to the exact folder.
 - Everything runs **locally on your laptop**. The only exceptions are Part 2, lesson 29, which deploys to Google Cloud, and Part 3, lessons 23 and 24, which use Google Cloud Logging, Cloud Trace and BigQuery. Part 4 has a few Google Cloud lessons too; [`part4/README.md`](part4/README.md) lists them. Part 5 is about Google Cloud, so more of its lessons need a project; [`part5/README.md`](part5/README.md) says which.
 - Model answers change from run to run, so your wording will differ from the video. That is normal.
@@ -32,7 +32,7 @@ The course starts from zero (no AI or coding background needed) and goes all the
 
 | | |
 |---|---|
-| Python | 3.10 or newer (the videos use 3.12) |
+| Python | 3.11 or newer (the videos use 3.12) |
 | Access to Gemini | **Option A:** a free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey) (easiest), or **Option B:** a Google Cloud project with the Vertex AI API on, and `gcloud auth application-default login` done on your laptop |
 | Extras for a few lessons | `curl` and `jq` (lesson 12) |
 
