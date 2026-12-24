@@ -37,9 +37,10 @@ One agent runs through every lesson: **StayDesk**, an assistant for a small, mad
 | Lesson | Folder | What it does | Cloud needed? |
 |---|---|---|---|
 | [14. Where should your agent live?](https://youtu.be/2PPWq-_fcS0) | [`l014_where`](m03_deploy/l014_where) | Compares what the choices cost for your own numbers | No |
-| 15. Containers from zero (video coming soon) | [`l015_container`](m03_deploy/l015_container) | Puts StayDesk in a container that runs the same everywhere | Docker on your computer |
-| 16. Your image in Google Cloud (video coming soon) | [`l016_image`](m03_deploy/l016_image) | Builds in the cloud, stores the image and scans it | Yes, small cost |
-| 17. Deploy to Cloud Run, click by click (video coming soon) | [`l017_cloudrun`](m03_deploy/l017_cloudrun) | Runs StayDesk behind two locked doors, and tests it with a visitor from inside | Yes, small cost |
+| [15. Containers from zero](https://youtu.be/COOSNfx_KxI) | [`l015_container`](m03_deploy/l015_container) | Puts StayDesk in a container that runs the same everywhere | Docker on your computer |
+| [16. Your image in Google Cloud](https://youtu.be/8Kpa0EBl0RQ) | [`l016_image`](m03_deploy/l016_image) | Builds in the cloud, stores the image and scans it | Yes, small cost |
+| [17. Deploy to Cloud Run, click by click](https://youtu.be/NvCUc9V-Fp8) | [`l017_cloudrun`](m03_deploy/l017_cloudrun) | Runs StayDesk behind two locked doors, and tests it with a visitor from inside | Yes, small cost |
+| [18. Every Cloud Run setting, explained](https://youtu.be/QGm7Z_3wrAc) | [`l018_settings`](m03_deploy/l018_settings) | Measures the slow first visit, and many guests at once | Yes, small cost |
 
 ## Set up
 
@@ -138,6 +139,6 @@ cd ../l017_cloudrun
 bash build.sh v5                     # the same box, plus visit.py
 ```
 
-Lesson 17 needs a Cloud Run service. The video shows every click, and how `visit.py` runs as a Cloud Run job. Delete the service and the job when you are finished.
+Lesson 17 needs a Cloud Run service. The video shows every click, and how `visit.py` runs as a Cloud Run job. `measure.py` from lesson 18 runs in the same way. Delete the service and the job when you are finished.
 
 `estimate.py` holds list prices from when the lesson was recorded (December 2026). Check the [pricing page](https://cloud.google.com/vertex-ai/generative-ai/pricing) and change the two numbers at the top.
