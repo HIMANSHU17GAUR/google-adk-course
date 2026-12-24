@@ -7,6 +7,7 @@ Hands-on code for the free video course **"Google ADK: from zero to production A
 | Video | Code and guide | What you build |
 |---|---|---|
 | [Build & deploy a real AI agent](https://youtu.be/EyAF_1S5ntg) (32 min) | [`hands_on/incident-agent`](hands_on/incident-agent) | Three agents that find out why a service is broken and repair it after your approval. ADK Web, Agent Runtime, Gemini Enterprise |
+| [One MCP server, two AI agents](https://youtu.be/w-QBnVrDY_8) (31 min) | [`hands_on/shared-toolbox`](hands_on/shared-toolbox) | One toolbox (MCP server) for two agents. Test it by hand, connect both agents, then repair one line that helps both. BigQuery, MCP Inspector, ADK Web |
 
 ## The course
 

@@ -2,7 +2,7 @@
 
 Hands-on session 2 of the Google ADK course. You build **one MCP server** with three tools, and **two ADK agents** that share it. Then one word in the data changes, both agents go blind, and one repaired line helps both.
 
-Video: follows soon on the YouTube channel [Cloud Tech](https://www.youtube.com/@cloudtech2708) · Session 1: [incident-agent](../incident-agent)
+Watch the video, every step explained: https://youtu.be/w-QBnVrDY_8 (31 min) · Session 1: [incident-agent](../incident-agent)
 
 ```text
 incident_agent  \
