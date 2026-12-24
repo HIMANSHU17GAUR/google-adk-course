@@ -1,0 +1,13 @@
+.env
+.venv/
+
+# files that the scripts make
+*.db
+*.db-wal
+*.db-shm
+repaired.py
+better_checks.py
+jar
+.adk/
+.pytest_cache/
+__pycache__/

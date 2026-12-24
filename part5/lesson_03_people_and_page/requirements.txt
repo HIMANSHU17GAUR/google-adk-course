@@ -1,0 +1,4 @@
+google-adk==2.17.1
+pytest>=8
+httpx2>=2
+tzdata; sys_platform == "win32"
