@@ -1,0 +1,11 @@
+# your keys, and files that the scripts make
+.env
+.venv/
+pgdata/
+seen/
+stand-in.jsonl
+evening.jsonl
+generated.jsonl
+.adk/
+.pytest_cache/
+__pycache__/
