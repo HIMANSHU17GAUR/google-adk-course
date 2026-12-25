@@ -2,6 +2,8 @@
 
 Hands-on code for the free video course **"Google ADK: from zero to production AI agents"** on the YouTube channel **[Cloud Tech](https://www.youtube.com/@cloudtech2708)**.
 
+**Himanshu Gaur** on LinkedIn: [linkedin.com/in/higa17](https://www.linkedin.com/in/higa17)
+
 ## Start here: full hands-on videos
 
 | Video | Code and guide | What you build |
@@ -13,7 +15,7 @@ Hands-on code for the free video course **"Google ADK: from zero to production A
 
 The course starts from zero (no AI or coding background needed) and goes all the way to how senior architects design secure, reliable agents with Google's [Agent Development Kit (ADK)](https://google.github.io/adk-docs/).
 
-**Part 1 (24 lessons, about 3.5 hours)** covers AI and LLM basics, then LLM agents with ADK: tools, sessions and state, structured output, memory, callbacks, agent teams, the limits of agents, and a complete help desk project.
+**Part 1 (22 long lectures, new edition)** starts from zero: agents and Google Cloud basics, all Gemini models, project setup, the web UI, tools, company knowledge, MCP, sessions, memory, teams, workflows, voice, safety, tests, monitoring, and production inside and outside Google Cloud. New lectures are added one by one. See [`part1/README.md`](part1/README.md).
 
 **Part 2 (32 lessons, about 4.75 hours)** covers ADK workflows, from the first graph to production: Gemini 3 and Gemini 4 models, routing, parallel work, loops, nested and dynamic workflows, collaborative agents, retries, human approval, durable runs, event-driven agents, observability, testing, security, migration from ADK 1.x, deployment to Google Cloud, and a complete refund-system capstone. See [`part2/README.md`](part2/README.md).
 
@@ -34,7 +36,7 @@ The course starts from zero (no AI or coding background needed) and goes all the
 |---|---|
 | Python | 3.11 or newer (the videos use 3.12) |
 | Access to Gemini | **Option A:** a free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey) (easiest), or **Option B:** a Google Cloud project with the Vertex AI API on, and `gcloud auth application-default login` done on your laptop |
-| Extras for a few lessons | `curl` and `jq` (lesson 12) |
+| Extras for a few older lessons | `curl` and `jq` |
 
 ## Set up
 
@@ -68,7 +70,9 @@ Check that it works:
 adk --version
 ```
 
-## Run an agent
+## Run an agent from the older Part 1 code
+
+The new lectures have their own guide in each lecture folder.
 
 An ADK agent is a folder with `__init__.py` and `agent.py`. Run commands from the **lesson folder**, the folder that contains the agent folders:
 
@@ -100,36 +104,36 @@ cd part1\scripts
 python ask.py "What is an AI agent?"
 ```
 
-## Lesson map
+## Part 1: the lectures
 
-| Lesson | Topic | Code | Video |
-|---|---|---|---|
-| 1 | Welcome | (no code) | [Watch](https://www.youtube.com/watch?v=FcWc25ehm6Q&list=PLDNeCbhHqMyY) |
-| 2 | What is AI, really? | (no code) | [Watch](https://www.youtube.com/watch?v=wB6N5GHcdJ0&list=PLDNeCbhHqMyY) |
-| 3 | How an LLM works | [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=L3EAeuJqSfM&list=PLDNeCbhHqMyY) |
-| 4 | Tokens, context and cost | [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=drIch2BwtnE&list=PLDNeCbhHqMyY) |
-| 5 | Prompts that work | [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=YTfZHdNEOkg&list=PLDNeCbhHqMyY) |
-| 6 | What models cannot do alone | [`part1/l06_limits`](part1/l06_limits), [`part1/scripts`](part1/scripts) | [Watch](https://www.youtube.com/watch?v=hFGJ6vUBvGM&list=PLDNeCbhHqMyY) |
-| 7 | From chatbot to agent | [`part1/l07_agent_loop`](part1/l07_agent_loop) | [Watch](https://www.youtube.com/watch?v=erw2ju4-rrM&list=PLDNeCbhHqMyY) |
-| 8 | Meet ADK | (no code) | [Watch](https://www.youtube.com/watch?v=Un-slGP9_D4&list=PLDNeCbhHqMyY) |
-| 9 | Set up your laptop | [Set up](#set-up), [`.env.example`](.env.example) | [Watch](https://www.youtube.com/watch?v=08AoA7azf9M&list=PLDNeCbhHqMyY) |
-| 10 | Your first agent | [`part1/l10_first_agent`](part1/l10_first_agent) | [Watch](https://www.youtube.com/watch?v=GrmVtDoNFc8&list=PLDNeCbhHqMyY) |
-| 11 | The ADK web UI | [`part1/l11_web_ui`](part1/l11_web_ui) | [Watch](https://www.youtube.com/watch?v=I4JqI3xpD1o&list=PLDNeCbhHqMyY) |
-| 12 | Four ways to run an agent | [`part1/l12_four_ways`](part1/l12_four_ways) | [Watch](https://www.youtube.com/watch?v=eNkmGH7Rdws&list=PLDNeCbhHqMyY) |
-| 13 | Instructions that agents follow | [`part1/l13_instructions`](part1/l13_instructions) | [Watch](https://www.youtube.com/watch?v=ujwy9RpNgjI&list=PLDNeCbhHqMyY) |
-| 14 | Tools, part 1 | [`part1/l14_tools`](part1/l14_tools) | [Watch](https://www.youtube.com/watch?v=6bnaOfhWipg&list=PLDNeCbhHqMyY) |
-| 15 | Tools, part 2 | [`part1/l15_tools_2`](part1/l15_tools_2) | [Watch](https://www.youtube.com/watch?v=CeKUbd5iiIE&list=PLDNeCbhHqMyY) |
-| 16 | Sessions, state and events | [`part1/l16_sessions_state`](part1/l16_sessions_state) | [Watch](https://www.youtube.com/watch?v=UFXgDhK9BlA&list=PLDNeCbhHqMyY) |
-| 17 | Structured output | [`part1/l17_structured_output`](part1/l17_structured_output) | [Watch](https://www.youtube.com/watch?v=loCo4SJqlso&list=PLDNeCbhHqMyY) |
-| 18 | Long-term memory | [`part1/l18_memory`](part1/l18_memory) | [Watch](https://www.youtube.com/watch?v=Upq9Gdd1xoY&list=PLDNeCbhHqMyY) |
-| 19 | Callbacks | [`part1/l19_callbacks`](part1/l19_callbacks) | [Watch](https://www.youtube.com/watch?v=kxUUNlvKhkI&list=PLDNeCbhHqMyY) |
-| 20 | Agent teams, part 1 | [`part1/l20_agent_teams`](part1/l20_agent_teams) | [Watch](https://www.youtube.com/watch?v=swuOWBk9i40&list=PLDNeCbhHqMyY) |
-| 21 | Agent teams, part 2 | [`part1/l21_agent_teams_2`](part1/l21_agent_teams_2) | [Watch](https://www.youtube.com/watch?v=kvxl08nex5g&list=PLDNeCbhHqMyY) |
-| 22 | Limits of LLM agents | [`part1/l22_limits`](part1/l22_limits) | [Watch](https://www.youtube.com/watch?v=AhLAWNzTmMs&list=PLDNeCbhHqMyY) |
-| 23 | Project: help desk agent | [`part1/l23_project`](part1/l23_project) | [Watch](https://www.youtube.com/watch?v=NtMpTwyPfKY&list=PLDNeCbhHqMyY) |
-| 24 | Part 1 review | (no code) | [Watch](https://www.youtube.com/watch?v=FHg3uz1c3hk&list=PLDNeCbhHqMyY) |
+| Lecture | Topic | Code |
+|---|---|---|
+| 1 | [Agentic AI and Google ADK from zero: your first working agent](https://youtu.be/8HyJMey3mTM) | [`lecture_01_first_agent`](part1/lecture_01_first_agent) |
+| 2 | All Gemini models: Gemini 3 and Gemini 4, one by one | coming soon |
+| 3 | ADK project setup and every ADK command explained | coming soon |
+| 4 | The ADK Web UI: every tab, every button | coming soon |
+| 5 | Every way to run an ADK agent | coming soon |
+| 6 | Every setting of an ADK agent | coming soon |
+| 7 | Connect any model to ADK: Gemini, Claude, OpenAI and local models | coming soon |
+| 8 | Your own tools in ADK | coming soon |
+| 9 | Ready made tools and company knowledge | coming soon |
+| 10 | MCP, OpenAPI, tool login and human approval | coming soon |
+| 11 | Skills and safe code execution | coming soon |
+| 12 | Sessions, state and events | coming soon |
+| 13 | Memory, files and long conversations | coming soon |
+| 14 | Teams of agents | coming soon |
+| 15 | Graph workflows in ADK 2 | coming soon |
+| 16 | Live and voice agents | coming soon |
+| 17 | Agents that work with other systems | coming soon |
+| 18 | Safety: callbacks, plugins and guardrails | coming soon |
+| 19 | Testing and improving an agent | coming soon |
+| 20 | Watching an agent: logs, metrics and traces | coming soon |
+| 21 | From laptop to production on Google Cloud | coming soon |
+| 22 | Agents outside Google Cloud, and every connection | coming soon |
 
-## Good to know
+## Good to know about the older Part 1 code
+
+These notes are for the folders `part1/l06_limits` to `part1/l23_project` and `part1/scripts`. They belong to the first edition with 24 short lessons, whose videos are no longer available.
 
 - **The model:** the code uses `gemini-3.5-flash`. The videos show `gemini-2.5-flash`, whose published retirement date on Vertex AI (20 October 2026) has passed. Only the model name changed; answers will be worded a little differently from the videos.
 - **Folders ending in `_v1`** (`trip_planner_v1`, `helpdesk_v1`) are the first versions shown in the videos, with the real mistake still in them. Run them to see the problem, then compare with the fixed folder next to them.

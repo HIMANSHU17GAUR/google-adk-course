@@ -1,0 +1,11 @@
+# Copy this file, and give the copy the name .env
+# Use way 1 or way 2, not both. Never put a real key on GitHub.
+
+# Way 1: free key from aistudio.google.com/apikey
+GOOGLE_GENAI_USE_ENTERPRISE=0
+GOOGLE_API_KEY=PASTE-YOUR-OWN-KEY-HERE
+
+# Way 2: Google Cloud login (gcloud auth application-default login)
+# GOOGLE_GENAI_USE_ENTERPRISE=1
+# GOOGLE_CLOUD_PROJECT=my-adk-project
+# GOOGLE_CLOUD_LOCATION=global
