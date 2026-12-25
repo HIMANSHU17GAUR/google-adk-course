@@ -1,0 +1,172 @@
+[
+ {
+  "name": "authlib",
+  "version": "1.9.12",
+  "latest_version": "1.10.0"
+ },
+ {
+  "name": "boto3",
+  "version": "1.45.3",
+  "latest_version": "1.45.8"
+ },
+ {
+  "name": "botocore",
+  "version": "1.45.3",
+  "latest_version": "1.45.8"
+ },
+ {
+  "name": "cedarpy",
+  "version": "4.12.2",
+  "latest_version": "4.12.3"
+ },
+ {
+  "name": "fastapi",
+  "version": "0.168.1",
+  "latest_version": "0.168.4"
+ },
+ {
+  "name": "filelock",
+  "version": "4.6.2",
+  "latest_version": "4.7.0"
+ },
+ {
+  "name": "google-genai",
+  "version": "2.34.0",
+  "latest_version": "3.12.0"
+ },
+ {
+  "name": "httpcore2",
+  "version": "2.18.1",
+  "latest_version": "2.18.2"
+ },
+ {
+  "name": "httpx2",
+  "version": "2.18.1",
+  "latest_version": "2.18.2"
+ },
+ {
+  "name": "huggingface-hub",
+  "version": "1.33.0",
+  "latest_version": "2.8.0"
+ },
+ {
+  "name": "hyperframe",
+  "version": "6.1.0",
+  "latest_version": "6.2.1"
+ },
+ {
+  "name": "hypothesis",
+  "version": "6.177.1",
+  "latest_version": "6.178.0"
+ },
+ {
+  "name": "importlib-metadata",
+  "version": "8.9.0",
+  "latest_version": "10.2.0"
+ },
+ {
+  "name": "litellm",
+  "version": "1.109.5",
+  "latest_version": "1.115.0"
+ },
+ {
+  "name": "mcp",
+  "version": "2.3.0",
+  "latest_version": "2.4.1"
+ },
+ {
+  "name": "mcp-types",
+  "version": "2.3.0",
+  "latest_version": "2.4.1"
+ },
+ {
+  "name": "openai",
+  "version": "3.72.0",
+  "latest_version": "3.76.1"
+ },
+ {
+  "name": "opentelemetry-api",
+  "version": "1.45.2",
+  "latest_version": "1.46.2"
+ },
+ {
+  "name": "opentelemetry-exporter-otlp-proto-common",
+  "version": "1.45.2",
+  "latest_version": "1.46.2"
+ },
+ {
+  "name": "opentelemetry-exporter-otlp-proto-http",
+  "version": "1.45.2",
+  "latest_version": "1.46.2"
+ },
+ {
+  "name": "opentelemetry-proto",
+  "version": "1.45.2",
+  "latest_version": "1.46.2"
+ },
+ {
+  "name": "opentelemetry-sdk",
+  "version": "1.45.2",
+  "latest_version": "1.46.2"
+ },
+ {
+  "name": "protobuf",
+  "version": "7.37.0",
+  "latest_version": "7.37.1"
+ },
+ {
+  "name": "pyarrow",
+  "version": "26.0.1",
+  "latest_version": "27.0.0"
+ },
+ {
+  "name": "pygments",
+  "version": "2.21.0",
+  "latest_version": "2.21.1"
+ },
+ {
+  "name": "pypdf",
+  "version": "7.4.1",
+  "latest_version": "7.4.2"
+ },
+ {
+  "name": "python-multipart",
+  "version": "0.0.34",
+  "latest_version": "0.0.37"
+ },
+ {
+  "name": "regex",
+  "version": "2026.12.10",
+  "latest_version": "2026.12.23"
+ },
+ {
+  "name": "s3transfer",
+  "version": "0.19.4",
+  "latest_version": "0.19.5"
+ },
+ {
+  "name": "soupsieve",
+  "version": "4.1.5",
+  "latest_version": "4.1.6"
+ },
+ {
+  "name": "starlette",
+  "version": "1.10.0",
+  "latest_version": "1.11.2"
+ },
+ {
+  "name": "tenacity",
+  "version": "9.1.4",
+  "latest_version": "9.2.1"
+ },
+ {
+  "name": "tokenizers",
+  "version": "0.23.3",
+  "latest_version": "1.0.1"
+ },
+ {
+  "name": "websockets",
+  "version": "15.0.1",
+  "latest_version": "17.4"
+ }
+]

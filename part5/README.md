@@ -9,7 +9,7 @@ Part 5 is a new edition from December 2026: twelve long lessons, each more than 
 - The hotels, guests and bookings are invented.
 - Some measurements use a stand-in model, a small program that only pretends to be a model. The videos and the lesson pages say where.
 - Answers and times change from run to run, so your numbers will differ from the videos.
-- Watch Part 5: [Google ADK · Part 5: Production and Google Cloud](https://www.youtube.com/playlist?list=PLYgDk5vXCPwc). New lessons are added as they are published.
+- Watch Part 5: [Google ADK · Part 5: Production and Google Cloud](https://www.youtube.com/playlist?list=PLYgDk5vXCPwc). All twelve lessons are online.
 
 ## Lessons
 
@@ -26,7 +26,7 @@ Part 5 is a new edition from December 2026: twelve long lessons, each more than 
 | [9. Cost: what does one chat cost?](https://youtu.be/cSLBN1vKkQE) | [`lesson_09_cost`](lesson_09_cost) | What does one chat cost? We count tokens for each chat, find the expensive ones, spend less without getting worse, and set limits that hold. |
 | [10. Logs, metrics, traces and alerts](https://youtu.be/0QcJ3migKZ8) | [`lesson_10_seeing`](lesson_10_seeing) | At two in the morning something goes wrong. We give the agent good logs, numbers and traces, build a dashboard and alerts, and walk through a real incident. |
 | [11. Safe releases: change it without fear](https://youtu.be/8PrvpInJPcI) | [`lesson_11_safe_releases`](lesson_11_safe_releases) | How do you change an agent that real guests use every day? Names for every version, a pipeline with a gate, small steps, a quick way back, and changes to prompts, models and databases without fear. |
-| 12. Run it for years: reliability, projects, interviews | coming soon | The last lesson: failures, disaster plans, security reviews, daily work, complete project designs, and the questions you will hear in an interview. |
+| [12. Run it for years: reliability, projects, interviews](https://youtu.be/Fa_z9g-2aEk) | [`lesson_12_years`](lesson_12_years) | The last lesson: failures, disaster plans, security reviews, daily work, complete project designs, and the questions you will hear in an interview. |
 
 ## Set up
 

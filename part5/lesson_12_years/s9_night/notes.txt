@@ -1,0 +1,11 @@
+# An invented night, for practice. Nothing here really happened.
+# time | where we found it | what happened | its mark, or -
+23:46 | phone | The night porter calls you at home | noticed
+23:05 | log | A new copy starts, wrong database password | harm
+00:04 | log | The new copy finds the database again | repaired
+21:40 | desk | You change the password of the database | cause
+23:22 | mail | An alert goes to a mailbox, nobody reads it | alert
+23:58 | log | You store the new password as a setting | action
+23:41 | phone | A guest asks the porter: is your chat broken? | -
+00:20 | desk | Meera writes to 9 guests with an open chat | closed
+23:52 | log | You read: the password is not valid | cause found
