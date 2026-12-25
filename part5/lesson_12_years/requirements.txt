@@ -1,0 +1,6 @@
+# all libraries of the final StayDesk, in exact versions
+-r final/requirements.lock
+# only for the scripts and the tests of this lesson
+psycopg[binary]==3.3.11
+pytest>=8
+httpx2>=2

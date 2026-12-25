@@ -1,0 +1,8 @@
+.env
+*.db
+*.db-*
+.git
+__pycache__
+tests
+*Dockerfile
+.venv

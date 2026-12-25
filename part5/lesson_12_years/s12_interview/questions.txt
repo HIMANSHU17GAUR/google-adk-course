@@ -1,0 +1,30 @@
+When is an agent the wrong tool? | When the rule is fixed: normal code is cheaper, and always the same
+One agent, or many? | I start with one: 2 model calls. A manager with a helper: 4
+What may the model never decide? | Money, dates and rights. It understands, my code decides
+How do you stop invented answers? | A source, a check in code, and "I cannot find this" is allowed
+What makes a good tool? | Few fields, a clear text, and an error that the model understands
+What is a cold start? | No copy is awake, so the first guest waits. We measured 11 seconds
+How does it sign in, without a key file? | With a service account: tokens that expire, and few rights
+What belongs in a liveness check? | Only: am I alive? Never the database, never the model
+A tag or a digest? | A tag is a name and can move. A digest is the fingerprint of one image
+Session, state or memory? | One chat. Short notes. A search in old chats. A price comes from none of them
+Two guests, one last room? | One step in the database: take a room, but only if one is free
+Is a replica a backup? | No. In our test, it copied a wrong DELETE within 13 milliseconds
+RPO and RTO? | How much may we lose? How long may it take? And: we tested the way back
+10 messages a second, 4 seconds for an answer: how many guests are inside? | 10 x 4 = 40. Then I ask what breaks first
+Why not the average time? | Average 3.2 seconds, and nobody waited 3.2. I report p95
+Where do you try again? | In one place. Three layers with three tries each: 27 calls
+What do you never cache? | Free rooms. Our cache offered a room that was already sold
+Why do long chats cost more? | Each question sends the whole chat again. No. 50 costs 14 x No. 1
+A model for half the price? | How big is its part of our bill? Then the gate
+Metric, trace or log? | A metric says that. A trace says where. A log says why
+What never goes into a log? | Names, keys, the words of a guest. Check your error texts, too
+SLO or SLA? | An SLO is our own goal. An SLA is a contract, with a credit if it fails
+How do you release a new prompt? | Like code: a version, the gate, a few guests first, a quick way back
+Your model can be switched off in May. And now? | The date is in our calendar. Gate, read the failures, small steps
+The model is down. What does the guest see? | After 8 seconds, plan B: the hotel book, or a person
+Three parts, each with 99.5 % or more. Together? | They multiply: 259 minutes a month. With plan B for the model: 43
+Can you promise that nobody tricks your agent? | No. I assume that the model obeys the attacker, and test what my code still allows
+Tell me about a mistake | What broke, what I saw, what I changed
+What is missing in your project? | The biggest risk, and my next test
+You do not know the answer | I have not used it. I would find out like this

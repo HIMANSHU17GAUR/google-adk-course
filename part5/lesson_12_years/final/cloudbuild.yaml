@@ -1,0 +1,22 @@
+# The way of every change: tests first. If a step is red, the
+# build stops, and there is no new box.
+# gcloud builds submit --config cloudbuild.yaml \
+#   --substitutions _VERSION=v4 .
+steps:
+  - id: tests
+    name: python:3.13-slim
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        pip install -q -r requirements.lock pytest httpx
+        python -m pytest -q tests
+  - id: box
+    name: gcr.io/cloud-builders/docker
+    args: [build, -t, "$_SHELF/app:$_VERSION", .]
+images: ["$_SHELF/app:$_VERSION"]
+substitutions:
+  _SHELF: us-central1-docker.pkg.dev/$PROJECT_ID/staydesk
+  _VERSION: test
+options:
+  dynamicSubstitutions: true
