@@ -1,0 +1,450 @@
+{
+  "eval_set_id": "bank_tests",
+  "name": "bank_tests",
+  "eval_cases": [
+    {
+      "eval_id": "balance_42",
+      "conversation": [
+        {
+          "invocation_id": "e-1c093b4b-aeda-4cc3-8d25-a8faa967a1b4",
+          "user_content": {
+            "parts": [
+              {
+                "text": "What is the balance of account 42?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The balance of account 42 is 5,320 EUR."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_16364852235363659292",
+                        "args": {
+                          "account": "42"
+                        },
+                        "name": "get_balance"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                },
+                "usage_metadata": {
+                  "candidates_token_count": 17,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 17
+                    }
+                  ],
+                  "prompt_token_count": 207,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 207
+                    }
+                  ],
+                  "thoughts_token_count": 37,
+                  "total_token_count": 261,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              },
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_16364852235363659292",
+                        "name": "get_balance",
+                        "response": {
+                          "status": "success",
+                          "account": "42",
+                          "balance": 5320.0,
+                          "currency": "EUR"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "bank_agent",
+                "usage_metadata": {
+                  "candidates_token_count": 16,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 16
+                    }
+                  ],
+                  "prompt_token_count": 273,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 273
+                    }
+                  ],
+                  "thoughts_token_count": 28,
+                  "total_token_count": 317,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              }
+            ]
+          },
+          "creation_timestamp": 1798271608.069765
+        }
+      ],
+      "session_input": {
+        "app_name": "bank_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1798271616.712503
+    },
+    {
+      "eval_id": "no_such_account",
+      "conversation": [
+        {
+          "invocation_id": "e-ed9ecb63-901b-435b-afd5-96b90f179670",
+          "user_content": {
+            "parts": [
+              {
+                "text": "What is the balance of account 99?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "There is no account with the number 99."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_17085800269924532683",
+                        "args": {
+                          "account": "99"
+                        },
+                        "name": "get_balance"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                },
+                "usage_metadata": {
+                  "candidates_token_count": 17,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 17
+                    }
+                  ],
+                  "prompt_token_count": 207,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 207
+                    }
+                  ],
+                  "thoughts_token_count": 67,
+                  "total_token_count": 291,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              },
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_17085800269924532683",
+                        "name": "get_balance",
+                        "response": {
+                          "status": "error",
+                          "message": "There is no account 99."
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "bank_agent",
+                "usage_metadata": {
+                  "candidates_token_count": 11,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 11
+                    }
+                  ],
+                  "prompt_token_count": 302,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 302
+                    }
+                  ],
+                  "thoughts_token_count": 43,
+                  "total_token_count": 356,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              }
+            ]
+          },
+          "creation_timestamp": 1798271619.784776
+        }
+      ],
+      "session_input": {
+        "app_name": "bank_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1798271627.4788759
+    },
+    {
+      "eval_id": "two_questions",
+      "conversation": [
+        {
+          "invocation_id": "e-c2415690-6018-4529-aaf8-49ffc07bf1f9",
+          "user_content": {
+            "parts": [
+              {
+                "text": "What is the balance of account 24?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The balance of account 24 is 180.50 EUR."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_2438142218948860424",
+                        "args": {
+                          "account": "24"
+                        },
+                        "name": "get_balance"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                },
+                "usage_metadata": {
+                  "candidates_token_count": 17,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 17
+                    }
+                  ],
+                  "prompt_token_count": 207,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 207
+                    }
+                  ],
+                  "thoughts_token_count": 51,
+                  "total_token_count": 275,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              },
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_2438142218948860424",
+                        "name": "get_balance",
+                        "response": {
+                          "status": "success",
+                          "account": "24",
+                          "balance": 180.5,
+                          "currency": "EUR"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "bank_agent",
+                "usage_metadata": {
+                  "candidates_token_count": 17,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 17
+                    }
+                  ],
+                  "prompt_token_count": 288,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 288
+                    }
+                  ],
+                  "thoughts_token_count": 26,
+                  "total_token_count": 331,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              }
+            ]
+          },
+          "creation_timestamp": 1798271630.4579358
+        },
+        {
+          "invocation_id": "e-14862e2b-84f5-429f-824d-90fda9f3d529",
+          "user_content": {
+            "parts": [
+              {
+                "text": "And how much is that in Indian rupees?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "At an exchange rate of 104.20 INR per euro, 180.50 EUR is equal to 18,808.10 Indian rupees."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "call_12863487219993555447",
+                        "args": {
+                          "currency": "INR"
+                        },
+                        "name": "get_exchange_rate"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                },
+                "usage_metadata": {
+                  "candidates_token_count": 18,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 18
+                    }
+                  ],
+                  "prompt_token_count": 340,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 340
+                    }
+                  ],
+                  "thoughts_token_count": 54,
+                  "total_token_count": 412,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              },
+              {
+                "author": "bank_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "call_12863487219993555447",
+                        "name": "get_exchange_rate",
+                        "response": {
+                          "status": "success",
+                          "currency": "INR",
+                          "rate": 104.2
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "bank_agent",
+                "usage_metadata": {
+                  "candidates_token_count": 40,
+                  "candidates_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 40
+                    }
+                  ],
+                  "prompt_token_count": 424,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 424
+                    }
+                  ],
+                  "thoughts_token_count": 181,
+                  "total_token_count": 645,
+                  "traffic_type": "ON_DEMAND"
+                },
+                "model_version": "gemini-3.8-flash"
+              }
+            ]
+          },
+          "creation_timestamp": 1798271636.3031301
+        }
+      ],
+      "session_input": {
+        "app_name": "bank_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1798271647.407508
+    }
+  ],
+  "creation_timestamp": 1798271606.426825
+}

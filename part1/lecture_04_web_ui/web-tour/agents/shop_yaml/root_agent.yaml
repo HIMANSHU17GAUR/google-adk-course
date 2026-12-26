@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/google/adk-python/refs/heads/main/src/google/adk/agents/config_schemas/AgentConfig.json
+agent_class: LlmAgent
+name: shop_yaml
+model: gemini-3.8-flash
+description: The first contact for customers of the shop.
+instruction: |
+  You are the first contact for customers of the shop.
+  Questions about orders go to order_helper. Questions about products go to product_helper.
+sub_agents:
+  - config_path: order_helper.yaml
+  - config_path: product_helper.yaml

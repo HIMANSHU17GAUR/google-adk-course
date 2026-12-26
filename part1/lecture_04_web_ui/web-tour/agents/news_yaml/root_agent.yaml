@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/google/adk-python/refs/heads/main/src/google/adk/agents/config_schemas/AgentConfig.json
+name: news_yaml
+model: gemini-3.8-flash
+description: Answers questions with Google Search.
+instruction: |
+  You answer questions about current facts.
+  Always search first. Answer in two short sentences.
+tools:
+  - name: google_search
