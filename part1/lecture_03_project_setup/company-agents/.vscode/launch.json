@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Ask the order agent",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "google.adk.cli",
+      "args": ["run", "agents/order_agent", "Where is my order A-1002?"],
+      "console": "internalConsole"
+    },
+    {
+      "name": "Web page with all agents",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "google.adk.cli",
+      "args": ["web", "agents"],
+      "console": "internalConsole"
+    }
+  ]
+}

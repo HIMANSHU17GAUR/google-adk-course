@@ -107,7 +107,7 @@ python token_count.py
 |---|---|---|
 | 1 | [Agentic AI and Google ADK from zero: your first working agent](https://youtu.be/8HyJMey3mTM) | [`lecture_01_first_agent`](part1/lecture_01_first_agent) |
 | 2 | [All Gemini models: Gemini 3 and Gemini 4, one by one](https://youtu.be/xQ9Rs-Qh1Cs) | [`lecture_02_gemini_models`](part1/lecture_02_gemini_models) |
-| 3 | ADK project setup and every ADK command explained | coming soon |
+| 3 | [ADK project setup and every ADK command explained](https://youtu.be/M6pnVjZDjas) | [`lecture_03_project_setup`](part1/lecture_03_project_setup) |
 | 4 | The ADK Web UI: every tab, every button | coming soon |
 | 5 | Every way to run an ADK agent | coming soon |
 | 6 | Every setting of an ADK agent | coming soon |

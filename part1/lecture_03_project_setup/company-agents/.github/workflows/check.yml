@@ -1,0 +1,11 @@
+name: check
+on: pull_request
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked
+      - run: uvx ruff check agents
+      - run: uv run adk test agents/ops_agent

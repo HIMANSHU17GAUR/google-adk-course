@@ -1,0 +1,13 @@
+# Settings and keys
+.env
+*.key.json
+
+# Data that ADK writes on this laptop
+.adk/
+
+# Python
+.venv/
+__pycache__/
+
+# Other languages
+node_modules/
