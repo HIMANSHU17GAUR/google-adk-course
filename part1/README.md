@@ -10,7 +10,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 2 | [All Gemini models: Gemini 3 and Gemini 4, one by one](https://youtu.be/xQ9Rs-Qh1Cs) | [`lecture_02_gemini_models`](lecture_02_gemini_models) |
 | 3 | [ADK project setup and every ADK command explained](https://youtu.be/M6pnVjZDjas) | [`lecture_03_project_setup`](lecture_03_project_setup) |
 | 4 | [The ADK Web UI: every tab, every button](https://youtu.be/bc0KQumeMJg) | [`lecture_04_web_ui`](lecture_04_web_ui) |
-| 5 | Every way to run an ADK agent | coming soon |
+| 5 | [Every way to run an ADK agent](https://youtu.be/fOL6k5qocQY) | [`lecture_05_ways_to_run`](lecture_05_ways_to_run) |
 | 6 | Every setting of an ADK agent | coming soon |
 | 7 | Connect any model to ADK: Gemini, Claude, OpenAI and local models | coming soon |
 | 8 | Your own tools in ADK | coming soon |

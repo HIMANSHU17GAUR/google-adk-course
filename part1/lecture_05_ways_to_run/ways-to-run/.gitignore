@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.adk/
+*.db
+*.session.json
+audit.log
+answers.csv
+tasks.log
+power_off
+done.log

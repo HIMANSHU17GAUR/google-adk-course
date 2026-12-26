@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Sample Shop, parcel service</title>
+<style>
+  body { margin: 0; font: 17px/1.5 system-ui; background: #f3f1ec; color: #22303c }
+  header { background: #14532d; color: #fff; padding: 14px 32px; display: flex; gap: 14px; align-items: center }
+  header b { font-size: 21px; flex: 1 }
+  main { max-width: 760px; margin: 22px auto; padding: 0 20px }
+  #talk { height: 400px; overflow: auto; background: #fff; border-radius: 14px; padding: 20px }
+  .me, .agent { max-width: 78%; padding: 10px 16px; border-radius: 14px; margin: 8px 0; width: fit-content }
+  .me { background: #14532d; color: #fff; margin-left: auto }
+  .agent { background: #e9efe9 }
+  .step { color: #6b7a72; font-size: 15px; margin: 4px 6px }
+  .error { background: #fde4e1 }
+  form { display: flex; gap: 10px; margin-top: 14px }
+  input { flex: 1; font: inherit; padding: 12px 16px; border: 1px solid #c4ccc6; border-radius: 12px }
+  button { font: inherit; padding: 10px 20px; border: 0; border-radius: 12px; background: #e8b04a; cursor: pointer }
+</style>
+<header><b>Sample Shop</b><span id="who">Who are you?</span>
+  <button onclick="login('anna')">Anna</button><button onclick="login('ben')">Ben</button></header>
+<main>
+  <div id="talk"></div>
+  <form><input id="text" placeholder="Ask about your parcel" autocomplete="off"><button>Send</button></form>
+</main>
+<script>
+  const talk = document.getElementById("talk"), box = document.getElementById("text");
+  function add(kind, text) {
+    const div = document.createElement("div");
+    div.className = kind;
+    div.textContent = text;               // textContent, never innerHTML
+    talk.append(div);
+    talk.scrollTop = talk.scrollHeight;
+    return div;
+  }
+  async function login(name) {
+    await fetch("/login/" + name, { method: "POST" });
+    document.getElementById("who").textContent = "Hello, " + name;
+    talk.replaceChildren();
+  }
+  document.querySelector("form").onsubmit = async (event) => {
+    event.preventDefault();
+    const text = box.value;
+    box.value = "";
+    add("me", text);
+    const answer = await fetch("/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    if (!answer.ok) return add("agent error", (await answer.json()).detail);
+    const reader = answer.body.pipeThrough(new TextDecoderStream()).getReader();
+    let rest = "", bubble = null;
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      const lines = (rest + value).split("\n\n");
+      rest = lines.pop();
+      for (const line of lines) {
+        const { kind, value } = JSON.parse(line.slice(6));
+        if (kind === "step") add("step", "⚙ " + value + " …");
+        if (kind === "text") (bubble ??= add("agent", "")).textContent += value;
+        if (kind === "error") add("agent error", value);
+      }
+    }
+  };
+</script>
+</html>

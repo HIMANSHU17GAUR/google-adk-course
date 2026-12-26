@@ -1,0 +1,9 @@
+{
+  "appName": "parcel_agent",
+  "userId": "anna",
+  "sessionId": "s1",
+  "newMessage": {
+    "role": "user",
+    "parts": [{"text": "Where is parcel A100?"}]
+  }
+}
