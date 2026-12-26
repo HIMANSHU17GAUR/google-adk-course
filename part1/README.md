@@ -7,7 +7,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | Lecture | Topic | Code |
 |---|---|---|
 | 1 | [Agentic AI and Google ADK from zero: your first working agent](https://youtu.be/8HyJMey3mTM) | [`lecture_01_first_agent`](lecture_01_first_agent) |
-| 2 | All Gemini models: Gemini 3 and Gemini 4, one by one | coming soon |
+| 2 | [All Gemini models: Gemini 3 and Gemini 4, one by one](https://youtu.be/xQ9Rs-Qh1Cs) | [`lecture_02_gemini_models`](lecture_02_gemini_models) |
 | 3 | ADK project setup and every ADK command explained | coming soon |
 | 4 | The ADK Web UI: every tab, every button | coming soon |
 | 5 | Every way to run an ADK agent | coming soon |
@@ -29,6 +29,4 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 21 | From laptop to production on Google Cloud | coming soon |
 | 22 | Agents outside Google Cloud, and every connection | coming soon |
 
-## The older code
-
-The folders `l06_limits` to `l23_project` and `scripts` belong to the first edition of Part 1, with 24 short lessons. Those videos are no longer available. The code still works and stays here as extra examples. The main [`README.md`](../README.md) shows how to run it.
+Each lecture folder has its own guide: what the files are, and how to run them on a Mac, on Linux and on Windows.

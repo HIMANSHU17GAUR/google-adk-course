@@ -36,7 +36,6 @@ The course starts from zero (no AI or coding background needed) and goes all the
 |---|---|
 | Python | 3.11 or newer (the videos use 3.12) |
 | Access to Gemini | **Option A:** a free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey) (easiest), or **Option B:** a Google Cloud project with the Vertex AI API on, and `gcloud auth application-default login` done on your laptop |
-| Extras for a few older lessons | `curl` and `jq` |
 
 ## Set up
 
@@ -70,38 +69,36 @@ Check that it works:
 adk --version
 ```
 
-## Run an agent from the older Part 1 code
+## Run an agent
 
-The new lectures have their own guide in each lecture folder.
-
-An ADK agent is a folder with `__init__.py` and `agent.py`. Run commands from the **lesson folder**, the folder that contains the agent folders:
+An ADK agent is a folder with an `agent.py`. Run the commands from the folder that contains the agent folder:
 
 ```bash
-cd part1/l10_first_agent
-adk run chef        # chat in the terminal
-adk web             # open the web UI at http://localhost:8000 and pick "chef"
+cd part1/lecture_01_first_agent
+adk run ops_agent        # chat in the terminal
+adk web                  # open the web UI at http://localhost:8000 and pick "ops_agent"
 ```
 
-`adk run` and `adk web` find the `.env` file in the repository root on their own (they search the parent folders).
+`adk run` and `adk web` find the `.env` file in the repository root on their own (they search the parent folders). Each lecture and lesson folder has its own guide.
 
 ## Run a plain Python script
 
-Some lessons use plain Python scripts (`part1/scripts/*.py`, `*_demo.py`, `run_teller.py`, `loop_limit.py`). These read the settings from environment variables, so load `.env` into your terminal first (from the repository root), then run each script from its own folder, as in the videos.
+Some lessons use plain Python scripts, for example `token_count.py` or files with the ending `_demo.py`. These read the settings from environment variables, so load `.env` into your terminal first (from the repository root), then run each script from its own folder, as in the videos.
 
 Mac or Linux:
 
 ```bash
 set -a; source .env; set +a
-cd part1/scripts
-python ask.py "What is an AI agent?"
+cd part1/lecture_02_gemini_models
+python token_count.py
 ```
 
 Windows (PowerShell):
 
 ```powershell
 Get-Content .env | Where-Object { $_ -match '^\s*[^#].*=' } | ForEach-Object { $k, $v = $_ -split '=', 2; Set-Item "Env:$($k.Trim())" $v.Trim() }
-cd part1\scripts
-python ask.py "What is an AI agent?"
+cd part1\lecture_02_gemini_models
+python token_count.py
 ```
 
 ## Part 1: the lectures
@@ -109,7 +106,7 @@ python ask.py "What is an AI agent?"
 | Lecture | Topic | Code |
 |---|---|---|
 | 1 | [Agentic AI and Google ADK from zero: your first working agent](https://youtu.be/8HyJMey3mTM) | [`lecture_01_first_agent`](part1/lecture_01_first_agent) |
-| 2 | All Gemini models: Gemini 3 and Gemini 4, one by one | coming soon |
+| 2 | [All Gemini models: Gemini 3 and Gemini 4, one by one](https://youtu.be/xQ9Rs-Qh1Cs) | [`lecture_02_gemini_models`](part1/lecture_02_gemini_models) |
 | 3 | ADK project setup and every ADK command explained | coming soon |
 | 4 | The ADK Web UI: every tab, every button | coming soon |
 | 5 | Every way to run an ADK agent | coming soon |
@@ -130,18 +127,6 @@ python ask.py "What is an AI agent?"
 | 20 | Watching an agent: logs, metrics and traces | coming soon |
 | 21 | From laptop to production on Google Cloud | coming soon |
 | 22 | Agents outside Google Cloud, and every connection | coming soon |
-
-## Good to know about the older Part 1 code
-
-These notes are for the folders `part1/l06_limits` to `part1/l23_project` and `part1/scripts`. They belong to the first edition with 24 short lessons, whose videos are no longer available.
-
-- **The model:** the code uses `gemini-3.5-flash`. The videos show `gemini-2.5-flash`, whose published retirement date on Vertex AI (20 October 2026) has passed. Only the model name changed; answers will be worded a little differently from the videos.
-- **Folders ending in `_v1`** (`trip_planner_v1`, `helpdesk_v1`) are the first versions shown in the videos, with the real mistake still in them. Run them to see the problem, then compare with the fixed folder next to them.
-- **Lesson 12** starts the API server on port 8080 (`adk api_server --port 8080`), so it does not clash with `adk web` on port 8000.
-- **Lesson 15** `notes_mcp` starts a small local MCP server for you; `web_researcher` uses Google Search through Gemini.
-  `mixed_tools_test` puts Google Search next to a function tool in one agent. In the video, `gemini-2.5-flash` rejects that with a 400 error. `gemini-3.5-flash` accepts it. The fix shown in the video, `trip_researcher` (search in its own agent, used as a tool), works with both models and is still a good way to keep search separate.
-- **Lesson 16** `cart_db_demo.py` creates a local SQLite file, `carts.db`. Delete it to start fresh.
-- Agents keep their `adk run` / `adk web` sessions in a `.adk` folder inside the agent folder. It is ignored by git.
 
 ## Versions
 
