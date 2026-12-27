@@ -13,7 +13,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 5 | [Every way to run an ADK agent](https://youtu.be/fOL6k5qocQY) | [`lecture_05_ways_to_run`](lecture_05_ways_to_run) |
 | 6 | [Every setting of an ADK agent](https://youtu.be/AbCJ_WL_dco) | [`lecture_06_agent_settings`](lecture_06_agent_settings) |
 | 7 | [Connect any model to ADK: Gemini, Claude, OpenAI and local models](https://youtu.be/YjxLq4pZ3eU) | [`lecture_07_any_model`](lecture_07_any_model) |
-| 8 | Your own tools in ADK | coming soon |
+| 8 | [Your own tools in ADK](https://youtu.be/M76bmU3vipU) | [`lecture_08_own_tools`](lecture_08_own_tools) |
 | 9 | Ready made tools and company knowledge | coming soon |
 | 10 | MCP, OpenAPI, tool login and human approval | coming soon |
 | 11 | Skills and safe code execution | coming soon |
