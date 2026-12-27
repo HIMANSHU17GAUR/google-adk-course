@@ -1,0 +1,11 @@
+NORTH LIGHT ELECTRICS
+
+Invoice NL-9021                Date 8 December 2026
+Order PO-2047                  Payable by 7 January 2027
+
+ 8 x LED lamp         45.00     360.00
+ 2 x Installation    140.00     280.00
+
+Net amount                      700.00 EUR
+VAT 19%                         133.00 EUR
+Amount to pay                   833.00 EUR

@@ -110,7 +110,7 @@ python token_count.py
 | 3 | [ADK project setup and every ADK command explained](https://youtu.be/M6pnVjZDjas) | [`lecture_03_project_setup`](part1/lecture_03_project_setup) |
 | 4 | [The ADK Web UI: every tab, every button](https://youtu.be/bc0KQumeMJg) | [`lecture_04_web_ui`](part1/lecture_04_web_ui) |
 | 5 | [Every way to run an ADK agent](https://youtu.be/fOL6k5qocQY) | [`lecture_05_ways_to_run`](part1/lecture_05_ways_to_run) |
-| 6 | Every setting of an ADK agent | coming soon |
+| 6 | [Every setting of an ADK agent](https://youtu.be/AbCJ_WL_dco) | [`lecture_06_agent_settings`](part1/lecture_06_agent_settings) |
 | 7 | Connect any model to ADK: Gemini, Claude, OpenAI and local models | coming soon |
 | 8 | Your own tools in ADK | coming soon |
 | 9 | Ready made tools and company knowledge | coming soon |

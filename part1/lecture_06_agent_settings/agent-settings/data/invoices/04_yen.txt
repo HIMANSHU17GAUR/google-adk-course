@@ -1,0 +1,9 @@
+SAKURA SAMPLE TRADING, Osaka
+
+Invoice  SK-77120
+Issued   2026-12-07       Payment due  2026-12-31
+Your order  PO-2052
+
+200  Gift boxes, small    @ 120      24,000
+Consumption tax 10%                   2,400
+Total JPY                            26,400

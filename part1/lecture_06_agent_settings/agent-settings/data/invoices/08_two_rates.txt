@@ -1,0 +1,12 @@
+GREEN TABLE CATERING
+
+Invoice GT-554      10 December 2026      due 24 December 2026
+For your order PO-2055
+
+Food for 30 people        30 x 14.00     420.00
+Service and dishes         1 x 180.00    180.00
+
+Net                                      600.00 EUR
+VAT 7% on food                            29.40 EUR
+VAT 19% on service                        34.20 EUR
+Total                                    663.60 EUR

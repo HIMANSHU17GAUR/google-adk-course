@@ -1,0 +1,9 @@
+SAMPLE CLOUD TOOLS INC.
+
+INVOICE #US-20418
+Date: 12/03/2026          Terms: net 30
+PO-2058
+
+1  Design software, yearly plan     $1,188.00
+Sales tax                               $0.00
+AMOUNT DUE                          $1,188.00

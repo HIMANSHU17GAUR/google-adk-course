@@ -1,0 +1,12 @@
+Holzwerk Beispiel GmbH, Musterstadt
+
+RECHNUNG Nr. 2026/0457                     Datum: 04.12.2026
+Ihre Bestellung: PO-2050
+
+3 Regale Eiche       je 350,00 EUR       1.050,00 EUR
+
+Nettobetrag                              1.050,00 EUR
+MwSt. 19 %                                 199,50 EUR
+Rechnungsbetrag                          1.249,50 EUR
+
+Zahlbar bis 03.01.2027 ohne Abzug
