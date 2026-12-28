@@ -15,7 +15,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 7 | [Connect any model to ADK: Gemini, Claude, OpenAI and local models](https://youtu.be/YjxLq4pZ3eU) | [`lecture_07_any_model`](lecture_07_any_model) |
 | 8 | [Your own tools in ADK](https://youtu.be/M76bmU3vipU) | [`lecture_08_own_tools`](lecture_08_own_tools) |
 | 9 | [Ready made tools and company knowledge](https://youtu.be/GaaBkYF0Zf8) | [`lecture_09_company_knowledge`](lecture_09_company_knowledge) |
-| 10 | MCP, OpenAPI, tool login and human approval | coming soon |
+| 10 | [MCP, OpenAPI, tool login and human approval](https://youtu.be/-Olyxfuk284) | [`lecture_10_mcp_login_approval`](lecture_10_mcp_login_approval) |
 | 11 | Skills and safe code execution | coming soon |
 | 12 | Sessions, state and events | coming soon |
 | 13 | Memory, files and long conversations | coming soon |
