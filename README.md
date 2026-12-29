@@ -115,7 +115,7 @@ python token_count.py
 | 8 | [Your own tools in ADK](https://youtu.be/M76bmU3vipU) | [`lecture_08_own_tools`](part1/lecture_08_own_tools) |
 | 9 | [Ready made tools and company knowledge](https://youtu.be/GaaBkYF0Zf8) | [`lecture_09_company_knowledge`](part1/lecture_09_company_knowledge) |
 | 10 | [MCP, OpenAPI, tool login and human approval](https://youtu.be/-Olyxfuk284) | [`lecture_10_mcp_login_approval`](part1/lecture_10_mcp_login_approval) |
-| 11 | Skills and safe code execution | coming soon |
+| 11 | [Skills and safe code execution](https://youtu.be/29SogaLs86I) | [`lecture_11_skills_code`](part1/lecture_11_skills_code) |
 | 12 | Sessions, state and events | coming soon |
 | 13 | Memory, files and long conversations | coming soon |
 | 14 | Teams of agents | coming soon |
