@@ -117,7 +117,7 @@ python token_count.py
 | 10 | [MCP, OpenAPI, tool login and human approval](https://youtu.be/-Olyxfuk284) | [`lecture_10_mcp_login_approval`](part1/lecture_10_mcp_login_approval) |
 | 11 | [Skills and safe code execution](https://youtu.be/29SogaLs86I) | [`lecture_11_skills_code`](part1/lecture_11_skills_code) |
 | 12 | [Sessions, state and events](https://youtu.be/7qkdo7RCJtI) | [`lecture_12_sessions_state`](part1/lecture_12_sessions_state) |
-| 13 | Memory, files and long conversations | coming soon |
+| 13 | [Memory, files and long conversations](https://youtu.be/ybAMcfb_svo) | [`lecture_13_memory_files`](part1/lecture_13_memory_files) |
 | 14 | Teams of agents | coming soon |
 | 15 | Graph workflows in ADK 2 | coming soon |
 | 16 | Live and voice agents | coming soon |

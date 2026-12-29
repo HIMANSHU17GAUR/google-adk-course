@@ -1,0 +1,20 @@
+[
+ {"name": "Lily of the valley", "latin": "Convallaria majalis", "light": "shade", "height_cm": 20, "price": 4.9, "flowers": "May", "poisonous_for_dogs": true},
+ {"name": "Hosta", "latin": "Hosta sieboldiana", "light": "shade", "height_cm": 60, "price": 8.5, "flowers": "July", "poisonous_for_dogs": true},
+ {"name": "Foxglove", "latin": "Digitalis purpurea", "light": "half shade", "height_cm": 120, "price": 5.4, "flowers": "June", "poisonous_for_dogs": true},
+ {"name": "Hydrangea", "latin": "Hydrangea macrophylla", "light": "half shade", "height_cm": 130, "price": 19.9, "flowers": "July", "poisonous_for_dogs": true},
+ {"name": "Ivy", "latin": "Hedera helix", "light": "shade", "height_cm": 300, "price": 6.2, "flowers": "-", "poisonous_for_dogs": true},
+ {"name": "Boston fern", "latin": "Nephrolepis exaltata", "light": "shade", "height_cm": 60, "price": 9.8, "flowers": "-", "poisonous_for_dogs": false},
+ {"name": "Astilbe", "latin": "Astilbe arendsii", "light": "shade", "height_cm": 70, "price": 7.6, "flowers": "July", "poisonous_for_dogs": false},
+ {"name": "Coral bells", "latin": "Heuchera sanguinea", "light": "half shade", "height_cm": 40, "price": 6.9, "flowers": "June", "poisonous_for_dogs": false},
+ {"name": "Camellia", "latin": "Camellia japonica", "light": "half shade", "height_cm": 200, "price": 34.0, "flowers": "March", "poisonous_for_dogs": false},
+ {"name": "Snapdragon", "latin": "Antirrhinum majus", "light": "sun", "height_cm": 50, "price": 2.8, "flowers": "June", "poisonous_for_dogs": false},
+ {"name": "Sunflower", "latin": "Helianthus annuus", "light": "sun", "height_cm": 200, "price": 1.9, "flowers": "August", "poisonous_for_dogs": false},
+ {"name": "Rose", "latin": "Rosa", "light": "sun", "height_cm": 120, "price": 16.5, "flowers": "June", "poisonous_for_dogs": false},
+ {"name": "Lavender", "latin": "Lavandula angustifolia", "light": "sun", "height_cm": 50, "price": 4.8, "flowers": "July", "poisonous_for_dogs": true},
+ {"name": "Oleander", "latin": "Nerium oleander", "light": "sun", "height_cm": 200, "price": 24.0, "flowers": "July", "poisonous_for_dogs": true},
+ {"name": "Tomato", "latin": "Solanum lycopersicum", "light": "sun", "height_cm": 150, "price": 3.5, "flowers": "June", "poisonous_for_dogs": true},
+ {"name": "Basil", "latin": "Ocimum basilicum", "light": "sun", "height_cm": 40, "price": 2.4, "flowers": "July", "poisonous_for_dogs": false},
+ {"name": "Strawberry", "latin": "Fragaria ananassa", "light": "sun", "height_cm": 20, "price": 2.9, "flowers": "May", "poisonous_for_dogs": false},
+ {"name": "Petunia", "latin": "Petunia", "light": "sun", "height_cm": 30, "price": 2.2, "flowers": "June", "poisonous_for_dogs": false}
+]
