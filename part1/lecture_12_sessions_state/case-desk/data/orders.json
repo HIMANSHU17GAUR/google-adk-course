@@ -1,0 +1,6 @@
+{
+  "1042": {"customer": "ana", "item": "rain jacket, size M", "euros": 129.0, "status": "delivered on 14 December"},
+  "1043": {"customer": "ben", "item": "camping lamp", "euros": 34.9, "status": "on the way, arrives tomorrow"},
+  "1044": {"customer": "mira", "item": "hiking boots, size 42", "euros": 179.9, "status": "packed, leaves today"},
+  "1045": {"customer": "ana", "item": "backpack", "euros": 89.0, "status": "delivered on 11 November"}
+}

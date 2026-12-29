@@ -17,7 +17,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 9 | [Ready made tools and company knowledge](https://youtu.be/GaaBkYF0Zf8) | [`lecture_09_company_knowledge`](lecture_09_company_knowledge) |
 | 10 | [MCP, OpenAPI, tool login and human approval](https://youtu.be/-Olyxfuk284) | [`lecture_10_mcp_login_approval`](lecture_10_mcp_login_approval) |
 | 11 | [Skills and safe code execution](https://youtu.be/29SogaLs86I) | [`lecture_11_skills_code`](lecture_11_skills_code) |
-| 12 | Sessions, state and events | coming soon |
+| 12 | [Sessions, state and events](https://youtu.be/7qkdo7RCJtI) | [`lecture_12_sessions_state`](lecture_12_sessions_state) |
 | 13 | Memory, files and long conversations | coming soon |
 | 14 | Teams of agents | coming soon |
 | 15 | Graph workflows in ADK 2 | coming soon |
