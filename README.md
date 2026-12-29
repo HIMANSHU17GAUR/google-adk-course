@@ -118,7 +118,7 @@ python token_count.py
 | 11 | [Skills and safe code execution](https://youtu.be/29SogaLs86I) | [`lecture_11_skills_code`](part1/lecture_11_skills_code) |
 | 12 | [Sessions, state and events](https://youtu.be/7qkdo7RCJtI) | [`lecture_12_sessions_state`](part1/lecture_12_sessions_state) |
 | 13 | [Memory, files and long conversations](https://youtu.be/ybAMcfb_svo) | [`lecture_13_memory_files`](part1/lecture_13_memory_files) |
-| 14 | Teams of agents | coming soon |
+| 14 | [Teams of agents](https://youtu.be/vUhDqEtCcug) | [`lecture_14_agent_teams`](part1/lecture_14_agent_teams) |
 | 15 | Graph workflows in ADK 2 | coming soon |
 | 16 | Live and voice agents | coming soon |
 | 17 | Agents that work with other systems | coming soon |

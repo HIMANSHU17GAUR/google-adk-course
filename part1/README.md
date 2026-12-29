@@ -19,7 +19,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 11 | [Skills and safe code execution](https://youtu.be/29SogaLs86I) | [`lecture_11_skills_code`](lecture_11_skills_code) |
 | 12 | [Sessions, state and events](https://youtu.be/7qkdo7RCJtI) | [`lecture_12_sessions_state`](lecture_12_sessions_state) |
 | 13 | [Memory, files and long conversations](https://youtu.be/ybAMcfb_svo) | [`lecture_13_memory_files`](lecture_13_memory_files) |
-| 14 | Teams of agents | coming soon |
+| 14 | [Teams of agents](https://youtu.be/vUhDqEtCcug) | [`lecture_14_agent_teams`](lecture_14_agent_teams) |
 | 15 | Graph workflows in ADK 2 | coming soon |
 | 16 | Live and voice agents | coming soon |
 | 17 | Agents that work with other systems | coming soon |
