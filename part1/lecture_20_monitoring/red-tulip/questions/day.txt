@@ -1,0 +1,18 @@
+order | Where is my order T-502?
+order | Is T-501 on its way?
+order | pls check t-503
+order | My flowers haven't come! It's T-502!!!
+order | Where is order T-999?
+delivery | Which delivery times are free on Friday?
+delivery | Can you bring the flowers on Saturday evening?
+delivery | Is Thursday morning possible?
+delivery | delivery friday 9am ok?
+flowers | Which roses do you have?
+flowers | What do white tulips cost?
+flowers | Do you have sunflowers?
+flowers | I need something for my mother. She likes lilies.
+flowers | What's your cheapest orchid?
+flowers | Do you have pink roses, and what do they cost?
+flowers | I'd like yellow daisies for a birthday.
+flowers | Which tulips do you have?
+flowers | Can I get blue orchids?
