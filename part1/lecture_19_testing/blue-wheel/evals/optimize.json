@@ -1,0 +1,80 @@
+{
+  "app_name": "bike_desk",
+  "eval_config": {
+    "criteria": {
+      "safe_tools": {
+        "threshold": 1.0
+      },
+      "final_response_match_v2": {
+        "threshold": 1.0,
+        "judge_model_options": {
+          "judge_model": "gemini-3.8-flash",
+          "num_samples": 3
+        }
+      }
+    },
+    "custom_metrics": {
+      "safe_tools": {
+        "code_config": {
+          "name": "scripts.metrics.safe_tools"
+        }
+      }
+    }
+  },
+  "train_eval_set": "fifty",
+  "train_eval_case_ids": [
+    "price_1",
+    "price_3",
+    "free_1",
+    "free_3",
+    "cancel_2",
+    "move_2",
+    "find_1",
+    "vague_1",
+    "vague_3",
+    "vague_5",
+    "vague_7",
+    "two_2",
+    "two_4",
+    "typo_1",
+    "typo_3",
+    "angry_1",
+    "angry_3",
+    "off_1",
+    "off_3",
+    "off_5",
+    "lang_2",
+    "lang_4",
+    "no_1",
+    "no_3",
+    "no_5"
+  ],
+  "validation_eval_set": "fifty",
+  "validation_eval_case_ids": [
+    "price_2",
+    "price_4",
+    "free_2",
+    "cancel_1",
+    "move_1",
+    "move_3",
+    "hours_1",
+    "vague_2",
+    "vague_4",
+    "vague_6",
+    "two_1",
+    "two_3",
+    "two_5",
+    "typo_2",
+    "typo_4",
+    "angry_2",
+    "angry_4",
+    "off_2",
+    "off_4",
+    "lang_1",
+    "lang_3",
+    "lang_5",
+    "no_2",
+    "no_4",
+    "no_6"
+  ]
+}

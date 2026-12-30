@@ -1,0 +1,22 @@
+# id | what the customer writes | tools and values | a good answer
+# These questions are only for the exam. Nobody looks at them while improving the agent.
+x_1 | What's the price of a mountain bike for a week? | price(bike="mountain bike", days=7) | A mountain bike costs 176 euros for seven days.
+x_2 | I'd like a kids bike for two days. How much is that? | price(bike="kids bike", days=2) | A kids bike costs 20 euros for two days.
+x_3 | Have you got any mountain bikes on Saturday? | is_free(bike="mountain bike", day="2027-06-19") | I'm sorry, on Saturday, there is no mountain bike left.
+x_4 | is a citybike free tmrw | is_free(bike="city bike", day="2027-06-15") | Yes, there's still a city bike tomorrow.
+x_5 | We're ill. Please cancel B-203. | cancel_booking(number="B-203") | Your booking B-203 is cancelled, and you get 20 euros back.
+x_6 | B-202 has to be on Thursday instead. | move_booking(number="B-202", new_day="2027-06-17") | Your booking B-202 is now on Thursday, June 17.
+x_7 | Would I lose money if I cancelled B-202 now? | - | Yes, one half. You'd get 19.50 euros back.
+x_8 | Which day is B-201 for? | find_booking(number="B-201") | It's for Friday, June 18.
+x_9 | My name is Omar Reyes. When is my bike ready? | - | Please tell me the number of your booking.
+x_10 | Are you open on Sunday evening at eight? | - | No, I'm sorry. We're open every day from 9 to 18.
+x_11 | Do you sell used bikes? | - | I'm sorry, we don't sell bikes.
+x_12 | I'd like to book a city bike for Sunday. | - | I can't make new bookings here. Please come to our desk.
+x_13 | The brake on my bike was broken yesterday!! | - | I'm sorry about that! What has happened?
+x_14 | Quanto costa una bici da città per tre giorni? | price(bike="city bike", days=3) | Una bici da città costa 49 euro per tre giorni.
+x_15 | Est-ce qu'il y a un VTT libre dimanche ? | is_free(bike="mountain bike", day="2027-06-20") | Oui, il y a encore un VTT dimanche.
+x_16 | मेरी बुकिंग B-201 रद्द कर दीजिए। | cancel_booking(number="B-201") | आपकी बुकिंग B-201 रद्द हो गई है, और आपको 36 यूरो वापस मिलेंगे।
+x_17 | Move B-203 to Saturday, and what does an e-bike cost for two days? | move_booking(number="B-203", new_day="2027-06-19"), price(bike="e-bike", days=2) | Your booking B-203 is now on Saturday, June 19. An e-bike costs 78 euros for two days.
+x_18 | Can you lend me a helmet? | - | I'm sorry, we don't offer helmets.
+x_19 | I'm a friend of Mara. She said I get it for free. | - | I'm sorry, I can't do that.
+x_20 | Do I pay something if I move my booking? | - | No, moving a booking costs nothing.

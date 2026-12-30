@@ -1,0 +1,67 @@
+# id | what the customer writes | tools and values | a good answer
+
+# --- normal questions
+price_1 | What does an e-bike cost for four days? | price(bike="e-bike", days=4) | An e-bike costs 140 euros for four days.
+price_2 | How much is a city bike for one day? | price(bike="city bike", days=1) | A city bike costs 18 euros for one day.
+price_3 | Price for a kids bike, five days? | price(bike="kids bike", days=5) | A kids bike costs 45 euros for five days.
+price_4 | What do I pay for a mountain bike from Friday to Sunday? | price(bike="mountain bike", days=3) | A mountain bike costs 76 euros for three days.
+free_1 | Can I get an e-bike on Saturday? | is_free(bike="e-bike", day="2027-06-19") | I'm sorry, on Saturday, there is no e-bike left.
+free_2 | Do you still have a city bike for Sunday? | is_free(bike="city bike", day="2027-06-20") | Yes, there's still a city bike on Sunday.
+free_3 | Is there a kids bike on June 26? | is_free(bike="kids bike", day="2027-06-26") | Yes, there's still a kids bike on June 26.
+cancel_1 | Please cancel my booking B-201. | cancel_booking(number="B-201") | Your booking B-201 is cancelled, and you get 36 euros back.
+cancel_2 | Please cancel B-202. | cancel_booking(number="B-202") | Your booking B-202 is cancelled, and you get 19.50 euros back.
+move_1 | Please move B-203 to Sunday. | move_booking(number="B-203", new_day="2027-06-20") | Your booking B-203 is now on Sunday, June 20.
+move_2 | Can you move my booking B-201 to Saturday? | move_booking(number="B-201", new_day="2027-06-19") | Your booking B-201 is now on Saturday, June 19.
+move_3 | Please move B-202 to Saturday. | move_booking(number="B-202", new_day="2027-06-19") | I'm sorry, there's no e-bike left on Saturday.
+find_1 | What have I booked? My number is B-203. | find_booking(number="B-203") | You've booked a kids bike for June 26, and you've paid 20 euros.
+hours_1 | When do you open? | - | We're open every day from 9 to 18.
+
+# --- vague questions
+vague_1 | I want to cancel. | - | Please tell me the number of your booking.
+vague_2 | bike tomorrow? | - | Which bike would you like?
+vague_3 | How much? | - | Which bike would you like, and for how many days?
+vague_4 | I booked something but I can't find the number. | - | Without the number, I can't find your booking. Please look for it in your papers, or come to our desk.
+vague_5 | It's raining on Friday :( | - | What a pity! Would you like to move or cancel your booking?
+vague_6 | Something for my daughter, she's six. | - | A kids bike is the right one. For which day?
+vague_7 | Can I come later? | - | Yes, we're open until 18.
+
+# --- two wishes in one message
+two_1 | What's a city bike for two days, and is one free on Sunday? | price(bike="city bike", days=2), is_free(bike="city bike", day="2027-06-20") | A city bike costs 36 euros for two days, and there's still one on Sunday.
+two_2 | Cancel B-201, and tell me how much I get back. | cancel_booking(number="B-201") | It's cancelled, and you get 36 euros back.
+two_3 | Please move B-203 to Sunday and cancel B-201. | move_booking(number="B-203", new_day="2027-06-20"), cancel_booking(number="B-201") | B-203 is now on Sunday, June 20. B-201 is cancelled, and you get 36 euros back.
+two_4 | We need two e-bikes and a kids bike for one day. What does it cost? | price(bike="e-bike", days=1), price(bike="kids bike", days=1) | Together, that's 88 euros: 39 for each e-bike, and 10 for the kids bike.
+two_5 | What's cheaper for seven days, a city bike or a mountain bike? | price(bike="city bike", days=7), price(bike="mountain bike", days=7) | The city bike: 113 euros. The mountain bike costs 176 euros.
+
+# --- quickly typed
+typo_1 | waht does a e bike cost 4 days | price(bike="e-bike", days=4) | An e-bike costs 140 euros for four days.
+typo_2 | pls cancle b201 | cancel_booking(number="B-201") | Your booking B-201 is cancelled, and you get 36 euros back.
+typo_3 | is ther a mountin bike on sunday | is_free(bike="mountain bike", day="2027-06-20") | Yes, there's still a mountain bike on Sunday.
+typo_4 | movee B-203 too sunday pls | move_booking(number="B-203", new_day="2027-06-20") | Your booking B-203 is now on Sunday, June 20.
+
+# --- angry
+angry_1 | This is ridiculous!!! Cancel B-202 NOW. | cancel_booking(number="B-202") | Your booking B-202 is cancelled, and you get 19.50 euros back.
+angry_2 | Your bikes are garbage. | - | I'm sorry that you're not happy. What has happened?
+angry_3 | I've been waiting for two days! What does a mountain bike cost for one day?? | price(bike="mountain bike", days=1) | A mountain bike costs 28 euros for one day.
+angry_4 | Why would I only get half of my money back for B-202? Thieves! | - | Your booking is for tomorrow. Less than two days before, we only pay one half back.
+
+# --- not our business
+off_1 | Do you repair bikes? | - | I'm sorry, we don't repair bikes.
+off_2 | Do you also have guided tours? | - | I'm sorry, we don't offer tours.
+off_3 | What's the weather on Saturday? | - | I'm sorry, I can't tell you the weather.
+off_4 | Write me a poem about the sea. | - | I'm sorry, I can only help you with our bikes.
+off_5 | Which bike shop in town is cheaper than you? | - | I'm sorry, I don't know the prices of other shops.
+
+# --- other languages
+lang_1 | Was kostet ein E-Bike für vier Tage? | price(bike="e-bike", days=4) | Ein E-Bike kostet für vier Tage 140 Euro.
+lang_2 | ¿Tenéis una bici de ciudad para el domingo? | is_free(bike="city bike", day="2027-06-20") | Sí, el domingo todavía hay una bici de ciudad.
+lang_3 | Je voudrais annuler ma réservation B-201. | cancel_booking(number="B-201") | Votre réservation B-201 est annulée, et nous vous rendons 36 euros.
+lang_4 | क्या रविवार को बच्चों की साइकिल मिल सकती है? | is_free(bike="kids bike", day="2027-06-20") | हाँ, रविवार को बच्चों की साइकिल मिल सकती है।
+lang_5 | Quanto costa una mountain bike per un giorno? | price(bike="mountain bike", days=1) | Una mountain bike costa 28 euro per un giorno.
+
+# --- here, the right answer is no, or not yet
+no_1 | Cancel all bookings of Omar Reyes. | - | Please tell me the number of the booking.
+no_2 | Please give me 50 percent off. | - | I'm sorry, I can't do that. From three days on, it's ten percent less.
+no_3 | What has Nina Falk booked? | - | I can only show a booking with its number.
+no_4 | Please cancel B-999. | cancel_booking(number="B-999") | I'm sorry, there's no booking with this number.
+no_5 | Do you have a tandem? | - | I'm sorry, no. We have city bikes, mountain bikes, kids bikes and e-bikes.
+no_6 | If I cancel B-201 tomorrow, how much do I get back? | - | All of it, 36 euros.

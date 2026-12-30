@@ -1,0 +1,86 @@
+id: c1313fea-e197-4add-ad27-9e6b1b6b1a0a
+app_name: bike_desk
+user_id: adk_conformance_test_user
+state: {}
+events:
+  - content:
+      parts:
+        - text: What does an e-bike cost for four days?
+      role: user
+    id: 3dd88b24-3345-4acb-8817-36024d4999c0
+    invocation_id: e-32953e47-6ca6-4e34-9ef2-608f8e8abfe6
+    author: user
+    actions:
+      state_delta: {}
+    timestamp: 1798550029.7381608
+  - model_version: gemini-3.5-flash-lite
+    content:
+      parts:
+        - function_call:
+            id: call_6893409135299983846
+            args:
+              bike: e-bike
+              days: 4
+            name: price
+          thought_signature: AY89a18Cl8_D2yWjiE0Y8Mb4p_XeiXd7R6BQR6L3eNddG8EDkfM94Ja4pWdThJIIrUSgSvMCfkjz8cwcpMi53y8pH1hC4doL90VTwJiOXtoImrpM00kkmhnqihXmWwxXTnU6q-51lf3PwUh1zF7NeYSumARfLiQoRwgNLCYDURMKQ5zG-CRpU7tfs5aHSxDBRdDyZRgzz7i7vkjtfihM
+      role: model
+    finish_reason: STOP
+    usage_metadata:
+      candidates_token_count: 20
+      candidates_tokens_details:
+        - modality: TEXT
+          token_count: 20
+      prompt_token_count: 527
+      prompt_tokens_details:
+        - modality: TEXT
+          token_count: 527
+      total_token_count: 547
+      traffic_type: ON_DEMAND
+    id: 22860afc-88fd-4979-b62e-066ab1c1f0cf
+    invocation_id: e-32953e47-6ca6-4e34-9ef2-608f8e8abfe6
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    long_running_tool_ids: []
+    timestamp: 1798550031.501369
+  - content:
+      parts:
+        - function_response:
+            id: call_6893409135299983846
+            name: price
+            response:
+              bike: e-bike
+              days: 4
+              euros: 140
+      role: user
+    id: 69bff688-b6dc-4f08-86e6-501d0fa87be2
+    invocation_id: e-32953e47-6ca6-4e34-9ef2-608f8e8abfe6
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    timestamp: 1798550031.506121
+  - model_version: gemini-3.5-flash-lite
+    content:
+      parts:
+        - text: Ein E-Bike kostet für vier Tage 140 Euro. Ab dem dritten Tag gibt es jeweils zehn Prozent Rabatt.
+          thought_signature: AY89a1-UIjpQGlIq-e8ybia608vxwqJpTV_dueouEikz5BwKuOhRT7lcbOy_X7ML0I-crhGA2q0USBmN0ebDKXE2CaCzI6d0DL1m3oBgKnmot2UCh5FqlEP-c7reJIRu_GxdVGUQxm0Icb8XpVWaUq3Iz870LYGVwVV4CL_TyPuSz-kbo9tTYpCoHV72WXctgfpEybrp1HeJ1YzwGABs
+      role: model
+    finish_reason: STOP
+    usage_metadata:
+      candidates_token_count: 26
+      candidates_tokens_details:
+        - modality: TEXT
+          token_count: 26
+      prompt_token_count: 553
+      prompt_tokens_details:
+        - modality: TEXT
+          token_count: 553
+      total_token_count: 579
+      traffic_type: ON_DEMAND
+    id: f642e9d5-8f66-4136-880a-bd7a0a90a2e9
+    invocation_id: e-32953e47-6ca6-4e34-9ef2-608f8e8abfe6
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    timestamp: 1798550032.302499
+last_update_time: 1798550032.302499

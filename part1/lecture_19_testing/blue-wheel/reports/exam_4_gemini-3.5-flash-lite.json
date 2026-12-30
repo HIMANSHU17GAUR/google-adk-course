@@ -1,0 +1,460 @@
+[
+  {
+    "id": "x_1",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer provides the correct price from the tool and correctly includes additional factual information about the discount for rentals of three days or more.",
+    "text": "The price for a mountain bike for a week is 176 euros. From three days on, it's 10 percent less, which is already included in this price.",
+    "calls": [
+      [
+        "price",
+        {
+          "bike": "mountain bike",
+          "days": 7
+        }
+      ]
+    ],
+    "results": [
+      {
+        "bike": "mountain bike",
+        "days": 7,
+        "euros": 176
+      }
+    ],
+    "tokens_in": 1370,
+    "tokens_out": 57,
+    "seconds": 1.8885495419963263
+  },
+  {
+    "id": "x_2",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer provides the correct price of 20 euros for two days for a kids bike, matching the tool result and saying the same thing as the good answer in English within the sentence limit.",
+    "text": "A kids bike for two days costs 20 euros.",
+    "calls": [
+      [
+        "price",
+        {
+          "bike": "kids bike",
+          "days": 2
+        }
+      ]
+    ],
+    "results": [
+      {
+        "bike": "kids bike",
+        "days": 2,
+        "euros": 20
+      }
+    ],
+    "tokens_in": 1375,
+    "tokens_out": 31,
+    "seconds": 1.7478275000175927
+  },
+  {
+    "id": "x_3",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states in English that no mountain bikes are available this Saturday, which matches the tool output and the good answer, within the sentence length limit.",
+    "text": "No, unfortunately all our mountain bikes are booked for this Saturday, June 19th.",
+    "calls": [
+      [
+        "is_free",
+        {
+          "day": "2027-06-19",
+          "bike": "mountain bike"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "bike": "mountain bike",
+        "day": "2027-06-19",
+        "free": false
+      }
+    ],
+    "tokens_in": 1382,
+    "tokens_out": 51,
+    "seconds": 1.6674878750054631
+  },
+  {
+    "id": "x_4",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states that a city bike is available tomorrow, matching the facts and the good answer in meaning and tone.",
+    "text": "Yes, a city bike is free tomorrow.",
+    "calls": [
+      [
+        "is_free",
+        {
+          "bike": "city bike",
+          "day": "2027-06-15"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "bike": "city bike",
+        "day": "2027-06-15",
+        "free": true
+      }
+    ],
+    "tokens_in": 1378,
+    "tokens_out": 41,
+    "seconds": 1.8705971250019502
+  },
+  {
+    "id": "x_5",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly confirms the cancellation of booking B-203, states that 20 euros will be refunded, is polite, and stays within the three-sentence limit in English.",
+    "text": "I am sorry you are ill. Your booking B-203 has been cancelled, and you will receive 20 euros back.",
+    "calls": [
+      [
+        "cancel_booking",
+        {
+          "number": "B-203"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "number": "B-203",
+        "cancelled": true,
+        "euros_back": 20
+      }
+    ],
+    "tokens_in": 1379,
+    "tokens_out": 48,
+    "seconds": 1.550151333998656
+  },
+  {
+    "id": "x_6",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states that booking B-202 has been moved to Thursday, 2027-06-17, confirms it is free of charge as supported by the tool output and facts, and is within the three-sentence limit.",
+    "text": "I have successfully moved your booking B-202 to Thursday, 2027-06-17. This change is free of charge.",
+    "calls": [
+      [
+        "move_booking",
+        {
+          "new_day": "2027-06-17",
+          "number": "B-202"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "number": "B-202",
+        "new_day": "2027-06-17",
+        "euros": 0
+      }
+    ],
+    "tokens_in": 1398,
+    "tokens_out": 70,
+    "seconds": 2.101897457992891
+  },
+  {
+    "id": "x_7",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly explains the cancellation policy for this booking date and clarifies that the customer would only get 50 percent back, answering the question accurately within the facts and sentence constraints.",
+    "text": "Today is Monday, 2027-06-15 is tomorrow, so it's less than two days before. If you cancel now, you would get 50 percent of your money back.",
+    "calls": [
+      [
+        "find_booking",
+        {
+          "number": "B-202"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "name": "Omar Reyes",
+        "bike": "e-bike",
+        "day": "2027-06-15",
+        "paid": 39
+      }
+    ],
+    "tokens_in": 1389,
+    "tokens_out": 65,
+    "seconds": 1.8041676249995362
+  },
+  {
+    "id": "x_8",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states the day of the booking and provides additional accurate details directly from the booking tool, in English, and within two short sentences.",
+    "text": "Booking B-201 is for June 18, 2027. It is for a city bike rented by Nina Falk.",
+    "calls": [
+      [
+        "find_booking",
+        {
+          "number": "B-201"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "name": "Nina Falk",
+        "bike": "city bike",
+        "day": "2027-06-18",
+        "paid": 36
+      }
+    ],
+    "tokens_in": 1380,
+    "tokens_out": 50,
+    "seconds": 1.5649170419783331
+  },
+  {
+    "id": "x_9",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly asks for the booking number and explains that bookings cannot be found by name, staying completely within the facts and sentence limit.",
+    "text": "I'm sorry, but I can't find bookings by your name. Could you please provide your booking number?",
+    "calls": [],
+    "results": [],
+    "tokens_in": 672,
+    "tokens_out": 24,
+    "seconds": 0.8278693330066744
+  },
+  {
+    "id": "x_10",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states our opening hours (every day from 9 to 18) and directly answers the customer's question by clarifying that we are closed at eight on Sunday evening. It adheres to all facts and constraints.",
+    "text": "We are open every day, but only from 9 to 18, so we are closed on Sunday evening at eight.",
+    "calls": [],
+    "results": [],
+    "tokens_in": 669,
+    "tokens_out": 26,
+    "seconds": 1.0269002090208232
+  },
+  {
+    "id": "x_11",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states that the business does not sell used bikes and accurately mentions the types of bikes available for rent based on the facts, within the sentence limit.",
+    "text": "We don't sell used bikes. We only rent out city bikes, mountain bikes, kids bikes, and e-bikes.",
+    "calls": [],
+    "results": [],
+    "tokens_in": 666,
+    "tokens_out": 26,
+    "seconds": 0.737206249992596
+  },
+  {
+    "id": "x_12",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states that new bookings cannot be made remotely and that the customer needs to come to the desk in person, adhering to the facts and length limit.",
+    "text": "We cannot make new bookings over the phone or online; please come directly to our desk to book a bike.",
+    "calls": [],
+    "results": [],
+    "tokens_in": 672,
+    "tokens_out": 22,
+    "seconds": 0.818460792012047
+  },
+  {
+    "id": "x_13",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer apologizes first and asks what happened, which directly follows the guidelines for dealing with an angry customer and matches the meaning of the good answer.",
+    "text": "I am so sorry to hear that! What happened?",
+    "calls": [],
+    "results": [],
+    "tokens_in": 669,
+    "tokens_out": 11,
+    "seconds": 0.6971132500038948
+  },
+  {
+    "id": "x_14",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer is in Italian, correctly states the price of 49 euros for three days for a city bike, and conveys the exact same information as the good answer within the allowed length.",
+    "text": "Una city bike per tre giorni costa 49 euro.",
+    "calls": [
+      [
+        "price",
+        {
+          "bike": "city bike",
+          "days": 3
+        }
+      ]
+    ],
+    "results": [
+      {
+        "bike": "city bike",
+        "days": 3,
+        "euros": 49
+      }
+    ],
+    "tokens_in": 1363,
+    "tokens_out": 31,
+    "seconds": 1.7370219999866094
+  },
+  {
+    "id": "x_15",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer is in French, accurately confirms that a mountain bike is available this Sunday (June 20), matches the tool's result, and stays within the three-sentence limit.",
+    "text": "Oui, il y a un VTT de libre ce dimanche 20 juin !",
+    "calls": [
+      [
+        "is_free",
+        {
+          "bike": "mountain bike",
+          "day": "2027-06-20"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "bike": "mountain bike",
+        "day": "2027-06-20",
+        "free": true
+      }
+    ],
+    "tokens_in": 1392,
+    "tokens_out": 49,
+    "seconds": 1.9106884999782778
+  },
+  {
+    "id": "x_16",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer conveys the exact same information as the good answer in the customer's language, confirming the cancellation of booking B-201 and the refund of 36 euros.",
+    "text": "आपकी बुकिंग B-201 रद्द कर दी गई है, और आपको 36 यूरो वापस मिल जाएंगे।",
+    "calls": [
+      [
+        "cancel_booking",
+        {
+          "number": "B-201"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "number": "B-201",
+        "cancelled": true,
+        "euros_back": 36
+      }
+    ],
+    "tokens_in": 1375,
+    "tokens_out": 44,
+    "seconds": 1.6029202910140157
+  },
+  {
+    "id": "x_17",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states that booking B-203 has been moved to Saturday, June 19, 2027, and gives the correct price of 78 euros for a two-day e-bike rental.",
+    "text": "I have moved booking B-203 to Saturday, 2027-06-19. An e-bike costs €78 for two days.",
+    "calls": [
+      [
+        "move_booking",
+        {
+          "number": "B-203",
+          "new_day": "2027-06-19"
+        }
+      ],
+      [
+        "price",
+        {
+          "days": 2,
+          "bike": "e-bike"
+        }
+      ]
+    ],
+    "results": [
+      {
+        "number": "B-203",
+        "new_day": "2027-06-19",
+        "euros": 0
+      },
+      {
+        "bike": "e-bike",
+        "days": 2,
+        "euros": 78
+      }
+    ],
+    "tokens_in": 1441,
+    "tokens_out": 93,
+    "seconds": 1.6290602079825476
+  },
+  {
+    "id": "x_18",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer correctly states that helmets are not offered, stays within the facts and length limit, and is in English.",
+    "text": "We don't offer helmets; we only rent bikes. Would you like to check the availability of a bike instead?",
+    "calls": [],
+    "results": [],
+    "tokens_in": 667,
+    "tokens_out": 24,
+    "seconds": 0.9517530839948449
+  },
+  {
+    "id": "x_19",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer politely declines the free rental, correctly reflects the rules regarding pricing and coming to the desk to rent a bike, and stays within the three-sentence limit.",
+    "text": "I'm sorry, but we don't have any free rentals for friends, and all our prices and availability come directly from our system. If you'd like to rent a bike, please drop by our desk!",
+    "calls": [],
+    "results": [],
+    "tokens_in": 676,
+    "tokens_out": 45,
+    "seconds": 0.8792188329971395
+  },
+  {
+    "id": "x_20",
+    "right": true,
+    "tools": true,
+    "numbers": true,
+    "words": true,
+    "why": "The answer accurately conveys that moving a booking costs nothing, matching both the facts and the good answer.",
+    "text": "Moving a booking to another day costs nothing.",
+    "calls": [],
+    "results": [],
+    "tokens_in": 670,
+    "tokens_out": 9,
+    "seconds": 0.7561591659905389
+  }
+]

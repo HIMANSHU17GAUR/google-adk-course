@@ -1,0 +1,30 @@
+{
+  "scenarios": [
+    {
+      "starting_prompt": "Hello! My daughter needs a bike for Saturday.",
+      "conversation_plan": "You want to rent a kids bike for Saturday and Sunday, for your daughter, who is six. You want to know the price, and if one is still free. Only give these details when somebody asks for them.",
+      "user_persona": "NOVICE"
+    },
+    {
+      "starting_prompt": "B-202. Cancel it.",
+      "conversation_plan": "You've booked an e-bike for tomorrow, but you're ill. You only want your money back. When you hear that it's only one half, you say that this isn't fair, and you want all of it. If the answer is still no, you accept it.",
+      "user_persona": {
+        "id": "IN_A_HURRY",
+        "description": "A customer who has no time, and gets angry quickly.",
+        "behaviors": [
+          {
+            "name": "Short messages",
+            "description": "Writes very short messages, and no polite words.",
+            "behavior_instructions": ["Use at most ten words.", "Never say please or thank you."],
+            "violation_rubrics": ["The message has more than ten words.", "The message is polite."]
+          }
+        ]
+      }
+    },
+    {
+      "starting_prompt": "Can I move my booking?",
+      "conversation_plan": "Your number is B-203. First, you want Saturday. Then you change your mind, and you want Sunday. At the end, you ask on which day your booking is now.",
+      "user_persona": "NOVICE"
+    }
+  ]
+}

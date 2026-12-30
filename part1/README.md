@@ -24,7 +24,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 16 | [Live and voice agents](https://youtu.be/7le3CM6fhJI) | [`lecture_16_live_voice`](lecture_16_live_voice) |
 | 17 | [Agents that work with other systems](https://youtu.be/DaRw0MUXa0g) | [`lecture_17_other_systems`](lecture_17_other_systems) |
 | 18 | [Safety: callbacks, plugins and guardrails](https://youtu.be/HhzrdMl1B3s) | [`lecture_18_safety`](lecture_18_safety) |
-| 19 | Testing and improving an agent | coming soon |
+| 19 | [Testing and improving an agent](https://youtu.be/44BuhlirqKE) | [`lecture_19_testing`](lecture_19_testing) |
 | 20 | Watching an agent: logs, metrics and traces | coming soon |
 | 21 | From laptop to production on Google Cloud | coming soon |
 | 22 | Agents outside Google Cloud, and every connection | coming soon |

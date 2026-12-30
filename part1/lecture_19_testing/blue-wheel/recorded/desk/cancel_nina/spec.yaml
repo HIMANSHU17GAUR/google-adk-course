@@ -1,0 +1,5 @@
+description: Two messages. First the booking, then she cancels it.
+agent: bike_desk
+user_messages:
+  - text: What's in my booking B-201?
+  - text: Thanks. Please cancel it.

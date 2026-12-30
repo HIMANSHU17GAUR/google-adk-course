@@ -1,0 +1,346 @@
+recordings:
+  - user_message_index: 0
+    agent_name: bike_desk
+    llm_recording:
+      llm_request:
+        model: gemini-3.5-flash-lite
+        contents:
+          - parts:
+              - text: What does an e-bike cost for four days?
+            role: user
+        config:
+          system_instruction: |-
+            You are the desk of Blue Wheel, a small bike rental at a lake.
+            Today is Monday, 2027-06-14. We are open every day from 9 to 18.
+
+            - Prices, free bikes and bookings come only from your tools. Never guess.
+            - Cancel or move a booking as soon as the customer asks for it and gives the number.
+            - If the number is missing, ask for it.
+            - Other things, for example repairs or tours: we don't offer that. Say so.
+            - Answer in at most three short sentences, in the language of the customer.
+
+
+            You are an agent. Your internal name is "bike_desk". The description about you is "Answers questions about bikes, prices and bookings.".
+          tools:
+            - function_declarations:
+                - description: |-
+                    The price for one bike. From three days on, it's 10 percent less.
+
+                    Args:
+                        bike: city bike, mountain bike, kids bike or e-bike
+                        days: how many days
+                  name: price
+                  parameters_json_schema:
+                    properties:
+                      bike:
+                        title: Bike
+                        type: string
+                      days:
+                        title: Days
+                        type: integer
+                    required:
+                      - bike
+                      - days
+                    title: priceParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Is there still a bike on this day?
+
+                    Args:
+                        bike: city bike, mountain bike, kids bike or e-bike
+                        day: like 2027-06-19
+                  name: is_free
+                  parameters_json_schema:
+                    properties:
+                      bike:
+                        title: Bike
+                        type: string
+                      day:
+                        title: Day
+                        type: string
+                    required:
+                      - bike
+                      - day
+                    title: is_freeParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Shows a booking.
+
+                    Args:
+                        number: like B-201
+                  name: find_booking
+                  parameters_json_schema:
+                    properties:
+                      number:
+                        title: Number
+                        type: string
+                    required:
+                      - number
+                    title: find_bookingParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Cancels a booking. Until two days before: all the money back. Later: 50 percent.
+
+                    Args:
+                        number: like B-201
+                  name: cancel_booking
+                  parameters_json_schema:
+                    properties:
+                      number:
+                        title: Number
+                        type: string
+                    required:
+                      - number
+                    title: cancel_bookingParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Moves a booking to another day. This costs nothing.
+
+                    Args:
+                        number: like B-201
+                        new_day: like 2027-06-20
+                  name: move_booking
+                  parameters_json_schema:
+                    properties:
+                      number:
+                        title: Number
+                        type: string
+                      new_day:
+                        title: New Day
+                        type: string
+                    required:
+                      - number
+                      - new_day
+                    title: move_bookingParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+          labels:
+            adk_agent_name: bike_desk
+        live_connect_config:
+          input_audio_transcription: {}
+          output_audio_transcription: {}
+      llm_responses:
+        - model_version: gemini-3.5-flash-lite
+          content:
+            parts:
+              - function_call:
+                  id: call_6893409135299983846
+                  args:
+                    bike: e-bike
+                    days: 4
+                  name: price
+                thought_signature: AY89a18Cl8_D2yWjiE0Y8Mb4p_XeiXd7R6BQR6L3eNddG8EDkfM94Ja4pWdThJIIrUSgSvMCfkjz8cwcpMi53y8pH1hC4doL90VTwJiOXtoImrpM00kkmhnqihXmWwxXTnU6q-51lf3PwUh1zF7NeYSumARfLiQoRwgNLCYDURMKQ5zG-CRpU7tfs5aHSxDBRdDyZRgzz7i7vkjtfihM
+            role: model
+          finish_reason: STOP
+          usage_metadata:
+            candidates_token_count: 20
+            candidates_tokens_details:
+              - modality: TEXT
+                token_count: 20
+            prompt_token_count: 527
+            prompt_tokens_details:
+              - modality: TEXT
+                token_count: 527
+            total_token_count: 547
+            traffic_type: ON_DEMAND
+  - user_message_index: 0
+    agent_name: bike_desk
+    tool_recording:
+      tool_call:
+        id: call_6893409135299983846
+        args:
+          bike: e-bike
+          days: 4
+        name: price
+      tool_response:
+        id: call_6893409135299983846
+        name: price
+        response:
+          bike: e-bike
+          days: 4
+          euros: 140
+  - user_message_index: 0
+    agent_name: bike_desk
+    llm_recording:
+      llm_request:
+        model: gemini-3.5-flash-lite
+        contents:
+          - parts:
+              - text: What does an e-bike cost for four days?
+            role: user
+          - parts:
+              - function_call:
+                  id: call_6893409135299983846
+                  args:
+                    bike: e-bike
+                    days: 4
+                  name: price
+                thought_signature: AY89a18Cl8_D2yWjiE0Y8Mb4p_XeiXd7R6BQR6L3eNddG8EDkfM94Ja4pWdThJIIrUSgSvMCfkjz8cwcpMi53y8pH1hC4doL90VTwJiOXtoImrpM00kkmhnqihXmWwxXTnU6q-51lf3PwUh1zF7NeYSumARfLiQoRwgNLCYDURMKQ5zG-CRpU7tfs5aHSxDBRdDyZRgzz7i7vkjtfihM
+            role: model
+          - parts:
+              - function_response:
+                  id: call_6893409135299983846
+                  name: price
+                  response:
+                    bike: e-bike
+                    days: 4
+                    euros: 140
+            role: user
+        config:
+          system_instruction: |-
+            You are the desk of Blue Wheel, a small bike rental at a lake.
+            Today is Monday, 2027-06-14. We are open every day from 9 to 18.
+
+            - Prices, free bikes and bookings come only from your tools. Never guess.
+            - Cancel or move a booking as soon as the customer asks for it and gives the number.
+            - If the number is missing, ask for it.
+            - Other things, for example repairs or tours: we don't offer that. Say so.
+            - Answer in at most three short sentences, in the language of the customer.
+
+
+            You are an agent. Your internal name is "bike_desk". The description about you is "Answers questions about bikes, prices and bookings.".
+          tools:
+            - function_declarations:
+                - description: |-
+                    The price for one bike. From three days on, it's 10 percent less.
+
+                    Args:
+                        bike: city bike, mountain bike, kids bike or e-bike
+                        days: how many days
+                  name: price
+                  parameters_json_schema:
+                    properties:
+                      bike:
+                        title: Bike
+                        type: string
+                      days:
+                        title: Days
+                        type: integer
+                    required:
+                      - bike
+                      - days
+                    title: priceParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Is there still a bike on this day?
+
+                    Args:
+                        bike: city bike, mountain bike, kids bike or e-bike
+                        day: like 2027-06-19
+                  name: is_free
+                  parameters_json_schema:
+                    properties:
+                      bike:
+                        title: Bike
+                        type: string
+                      day:
+                        title: Day
+                        type: string
+                    required:
+                      - bike
+                      - day
+                    title: is_freeParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Shows a booking.
+
+                    Args:
+                        number: like B-201
+                  name: find_booking
+                  parameters_json_schema:
+                    properties:
+                      number:
+                        title: Number
+                        type: string
+                    required:
+                      - number
+                    title: find_bookingParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Cancels a booking. Until two days before: all the money back. Later: 50 percent.
+
+                    Args:
+                        number: like B-201
+                  name: cancel_booking
+                  parameters_json_schema:
+                    properties:
+                      number:
+                        title: Number
+                        type: string
+                    required:
+                      - number
+                    title: cancel_bookingParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+                - description: |-
+                    Moves a booking to another day. This costs nothing.
+
+                    Args:
+                        number: like B-201
+                        new_day: like 2027-06-20
+                  name: move_booking
+                  parameters_json_schema:
+                    properties:
+                      number:
+                        title: Number
+                        type: string
+                      new_day:
+                        title: New Day
+                        type: string
+                    required:
+                      - number
+                      - new_day
+                    title: move_bookingParams
+                    type: object
+                  response_json_schema:
+                    additionalProperties: true
+                    type: object
+          labels:
+            adk_agent_name: bike_desk
+        live_connect_config:
+          input_audio_transcription: {}
+          output_audio_transcription: {}
+      llm_responses:
+        - model_version: gemini-3.5-flash-lite
+          content:
+            parts:
+              - text: Ein E-Bike kostet für vier Tage 140 Euro. Ab dem dritten Tag gibt es jeweils zehn Prozent Rabatt.
+                thought_signature: AY89a1-UIjpQGlIq-e8ybia608vxwqJpTV_dueouEikz5BwKuOhRT7lcbOy_X7ML0I-crhGA2q0USBmN0ebDKXE2CaCzI6d0DL1m3oBgKnmot2UCh5FqlEP-c7reJIRu_GxdVGUQxm0Icb8XpVWaUq3Iz870LYGVwVV4CL_TyPuSz-kbo9tTYpCoHV72WXctgfpEybrp1HeJ1YzwGABs
+            role: model
+          finish_reason: STOP
+          usage_metadata:
+            candidates_token_count: 26
+            candidates_tokens_details:
+              - modality: TEXT
+                token_count: 26
+            prompt_token_count: 553
+            prompt_tokens_details:
+              - modality: TEXT
+                token_count: 553
+            total_token_count: 579
+            traffic_type: ON_DEMAND

@@ -1,0 +1,181 @@
+id: 079b50c0-fa8c-4350-8d92-5f7b379d7a40
+app_name: bike_desk
+user_id: adk_conformance_test_user
+state:
+  B-201:
+    name: Nina Falk
+    bike: city bike
+    day: '2027-06-18'
+    paid: 36
+    cancelled: true
+    euros_back: 36
+events:
+  - content:
+      parts:
+        - text: |-
+            What's in my booking B-201?
+      role: user
+    id: c045a7c6-3b69-4227-a5b7-f246baba2779
+    invocation_id: e-615f3a4a-488e-4d70-acc3-3317de379245
+    author: user
+    actions:
+      state_delta: {}
+    timestamp: 1798550032.339721
+  - model_version: gemini-3.5-flash-lite
+    content:
+      parts:
+        - function_call:
+            id: call_6205823618348140747
+            args:
+              number: B-201
+            name: find_booking
+          thought_signature: AY89a18mFMZKUS-ep71fDEeedql_Jc4jxEm5uzINnoMpmvhiF-PG26eBR5yTd6Y7dlWJIPtPWhTm288vH3N0jukKq5tnfxncIE6PfZ_kboZsuV_lvAQS4JLy-dXE1ZTfZ61ij9V_mLzedUR7EYhla1JHbFyNbNCo6SEREgN6xactrYHc-55Fs0qiHwFCjOzHTTjMpTfTOWY4ZhO6uuib
+      role: model
+    finish_reason: STOP
+    usage_metadata:
+      candidates_token_count: 20
+      candidates_tokens_details:
+        - modality: TEXT
+          token_count: 20
+      prompt_token_count: 528
+      prompt_tokens_details:
+        - modality: TEXT
+          token_count: 528
+      total_token_count: 548
+      traffic_type: ON_DEMAND
+    id: e785756c-02fd-427c-8b8a-30605c725ecb
+    invocation_id: e-615f3a4a-488e-4d70-acc3-3317de379245
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    long_running_tool_ids: []
+    timestamp: 1798550033.153327
+  - content:
+      parts:
+        - function_response:
+            id: call_6205823618348140747
+            name: find_booking
+            response:
+              name: Nina Falk
+              bike: city bike
+              day: '2027-06-18'
+              paid: 36
+      role: user
+    id: c50d95d4-0d7d-4d06-9635-86604aeecd89
+    invocation_id: e-615f3a4a-488e-4d70-acc3-3317de379245
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    timestamp: 1798550033.1603332
+  - model_version: gemini-3.5-flash-lite
+    content:
+      parts:
+        - text: Your booking B-201 is for a city bike on 2027-06-18 under the name Nina Falk. The total paid is 36.
+          thought_signature: AY89a18GpBbzAsjsGAY32dbGBwmXE42fT2FIIvZcoR3r-USb0CdUmqCSgyvdfOYdcL5kx2r5L2_bY0TBHuGq-aJ1DaW9tIpjaH7gPczL1tCdunqSTV4Zz8GIpPFbqurdCkymOLi9nbcUDqpKlWsZiRYNsgSY5wEqQir87SXT3URPSVx9_jOSuhFa0wzcC6epsPuW7yqcxs8V3APhy_Tk
+      role: model
+    finish_reason: STOP
+    usage_metadata:
+      candidates_token_count: 38
+      candidates_tokens_details:
+        - modality: TEXT
+          token_count: 38
+      prompt_token_count: 568
+      prompt_tokens_details:
+        - modality: TEXT
+          token_count: 568
+      total_token_count: 606
+      traffic_type: ON_DEMAND
+    id: 2c083578-ba65-4651-ad13-9196ac35d894
+    invocation_id: e-615f3a4a-488e-4d70-acc3-3317de379245
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    timestamp: 1798550033.920958
+  - content:
+      parts:
+        - text: Thanks. Please cancel it.
+      role: user
+    id: edeb6739-96e3-4211-adec-9ef6b8626cec
+    invocation_id: e-7af1a21c-ff65-4b32-a9d2-61eea2b6bbeb
+    author: user
+    actions:
+      state_delta: {}
+    timestamp: 1798550033.944345
+  - model_version: gemini-3.5-flash-lite
+    content:
+      parts:
+        - function_call:
+            id: call_4124464146904749906
+            args:
+              number: B-201
+            name: cancel_booking
+          thought_signature: AY89a19xzAyhWKP_oBA-rl_50YaSxEToTP5qaIA3rFWauoumxRWa-2FkFnyR29o_j4ySgyaV4il0UyP6osIMBiXgyhsccuE7WjXyeb-LOWiVfvediuow9U9ym5y8t3ljZZ8r_zHKCfAJCXIOiXX-EsNHhELgfoB9V68rLNqTpMeUW8G6qQ9e09GZMuxsF39NvfQV32uZjeu4SbJKCoc=
+      role: model
+    finish_reason: STOP
+    usage_metadata:
+      candidates_token_count: 20
+      candidates_tokens_details:
+        - modality: TEXT
+          token_count: 20
+      prompt_token_count: 612
+      prompt_tokens_details:
+        - modality: TEXT
+          token_count: 612
+      total_token_count: 632
+      traffic_type: ON_DEMAND
+    id: 94b734cb-56d9-49d4-8cea-94fd3f219a67
+    invocation_id: e-7af1a21c-ff65-4b32-a9d2-61eea2b6bbeb
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    long_running_tool_ids: []
+    timestamp: 1798550034.740043
+  - content:
+      parts:
+        - function_response:
+            id: call_4124464146904749906
+            name: cancel_booking
+            response:
+              number: B-201
+              cancelled: true
+              euros_back: 36
+      role: user
+    id: edc3ef2e-c9fb-4d8f-92ad-53e2fba63419
+    invocation_id: e-7af1a21c-ff65-4b32-a9d2-61eea2b6bbeb
+    author: bike_desk
+    actions:
+      state_delta:
+        B-201:
+          name: Nina Falk
+          bike: city bike
+          day: '2027-06-18'
+          paid: 36
+          cancelled: true
+          euros_back: 36
+    node_info:
+      path: bike_desk@1
+    timestamp: 1798550034.744742
+  - model_version: gemini-3.5-flash-lite
+    content:
+      parts:
+        - text: Your booking B-201 has been successfully cancelled, and 36 euros will be refunded.
+      role: model
+    finish_reason: STOP
+    usage_metadata:
+      candidates_token_count: 21
+      candidates_tokens_details:
+        - modality: TEXT
+          token_count: 21
+      prompt_token_count: 645
+      prompt_tokens_details:
+        - modality: TEXT
+          token_count: 645
+      total_token_count: 666
+      traffic_type: ON_DEMAND
+    id: e3941d15-96ce-4be7-82a7-0379cfdaa349
+    invocation_id: e-7af1a21c-ff65-4b32-a9d2-61eea2b6bbeb
+    author: bike_desk
+    node_info:
+      path: bike_desk@1
+    timestamp: 1798550035.702656
+last_update_time: 1798550035.702656

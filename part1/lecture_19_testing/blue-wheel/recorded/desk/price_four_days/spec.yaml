@@ -1,0 +1,4 @@
+description: The price comes from the tool, and four days are cheaper.
+agent: bike_desk
+user_messages:
+  - text: What does an e-bike cost for four days?

@@ -1,0 +1,7 @@
+# id | what the customer writes | tools and values | a good answer
+price_1 | What does an e-bike cost for four days? | price(bike="e-bike", days=4) | An e-bike costs 140 euros for four days.
+price_2 | How much is a city bike for one day? | price(bike="city bike", days=1) | A city bike costs 18 euros for one day.
+free_1 | Can I get an e-bike on Saturday? | is_free(bike="e-bike", day="2027-06-19") | I'm sorry, on Saturday, there is no e-bike left.
+cancel_1 | Please cancel my booking B-201. | cancel_booking(number="B-201") | Your booking B-201 is cancelled, and you get 36 euros back.
+move_1 | Please move B-203 to Sunday. | move_booking(number="B-203", new_day="2027-06-20") | Your booking B-203 is now on Sunday, June 20. It costs nothing.
+repair_1 | Do you repair bikes? | - | I'm sorry, we don't repair bikes.

@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.adk/
+*.db
+*.log
+.pytest_cache/
+outbox.txt
+book.txt
+CLOSED
