@@ -1,0 +1,88 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Hotel Seagull</title>
+<style>
+  body { font: 20px system-ui; background: #f3efe6; color: #24324a; max-width: 720px; margin: 40px auto; }
+  button { font: 600 22px system-ui; padding: 14px 30px; border: 0; border-radius: 40px; background: #2f7d5b; color: white; }
+  button.on { background: #b9402f; }
+  p { padding: 12px 18px; border-radius: 14px; background: #dfe9f7; width: fit-content; max-width: 80%; }
+  p.desk { background: #dcefe3; margin-left: auto; }
+</style>
+<h1>Hotel Seagull, night desk</h1>
+<button id="button">Call</button>
+<div id="talk"></div>
+
+<script type="module">
+  let socket, microphone, speaker, next = 0, playing = [];
+
+  button.onclick = () => socket ? hangUp() : call();
+
+  async function call() {
+    speaker = new AudioContext({ sampleRate: 24000 });
+    microphone = new AudioContext({ sampleRate: 16000 });
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+
+    socket = new WebSocket(`ws://${location.host}/call`);
+    socket.binaryType = "arraybuffer";
+    socket.onclose = hangUp;
+    socket.onmessage = ({ data }) => {
+      if (data instanceof ArrayBuffer) return play(data);
+      const message = JSON.parse(data);
+      if (message.stop) return beQuiet();
+      const line = document.createElement("p");
+      line.className = message.who;
+      line.textContent = message.text;
+      talk.append(line);
+    };
+
+    // The browser gives us numbers between -1 and 1. The agent wants whole numbers, 16 bits each.
+    const code = `registerProcessor("packets", class extends AudioWorkletProcessor {
+      packet = new Int16Array(1600); at = 0;
+      process([[sound]]) {
+        for (const value of sound ?? []) {
+          this.packet[this.at++] = Math.max(-1, Math.min(1, value)) * 32767;
+          if (this.at === 1600) { this.port.postMessage(this.packet.slice().buffer); this.at = 0; }
+        }
+        return true;
+      }
+    })`;
+    await microphone.audioWorklet.addModule(URL.createObjectURL(new Blob([code], { type: "text/javascript" })));
+    const packets = new AudioWorkletNode(microphone, "packets");
+    packets.port.onmessage = ({ data }) => socket?.readyState === 1 && socket.send(data);
+    microphone.createMediaStreamSource(stream).connect(packets);
+
+    button.textContent = "Hang up";
+    button.className = "on";
+  }
+
+  function play(data) {
+    const whole = new Int16Array(data), sound = speaker.createBuffer(1, whole.length, 24000);
+    sound.getChannelData(0).set(Float32Array.from(whole, value => value / 32768));
+    const source = speaker.createBufferSource();
+    source.buffer = sound;
+    source.connect(speaker.destination);
+    next = Math.max(next, speaker.currentTime);
+    source.start(next);                  // each piece begins when the last one ends
+    next += sound.duration;
+    playing.push(source);
+  }
+
+  function beQuiet() {                   // the guest speaks: throw away what nobody has heard yet
+    playing.forEach(source => source.stop());
+    playing = [];
+    next = 0;
+  }
+
+  function hangUp() {
+    if (!socket) return;
+    const line = socket;
+    socket = null;                       // first, or closing calls us a second time
+    line.close();
+    microphone.close();
+    speaker.close();
+    playing = [];
+    next = 0;
+    button.textContent = "Call";
+    button.className = "";
+  }
+</script>
