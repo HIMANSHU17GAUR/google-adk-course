@@ -1,0 +1,94 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Little Lamp</title>
+<style>
+  body { margin: 0; font: 17px/1.45 system-ui, sans-serif; background: #f4efe6; color: #2b2622; display: grid; grid-template-columns: 1fr 440px; height: 100vh }
+  #window { background: #26304a; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative }
+  #lamp { transition: all .6s } #shade, #glow { transition: all .6s }
+  #price { position: absolute; bottom: 28px; left: 32px; background: #fff; border-radius: 10px; padding: 10px 20px; font-size: 26px; font-weight: 700 }
+  #right { display: flex; flex-direction: column; padding: 22px; min-height: 0 }
+  h1 { font-size: 24px; margin: 0 0 12px }
+  #chat { flex: 1.5; overflow: auto } #chat div { padding: 9px 14px; border-radius: 12px; margin: 7px 0; width: fit-content; max-width: 88% }
+  .you { background: #2f5d8a; color: #fff; margin-left: auto !important } .lamp { background: #fff }
+  #events { flex: 1; overflow: auto; background: #1d2436; color: #9fd8b4; font: 13px/1.55 ui-monospace, monospace; border-radius: 10px; padding: 10px 12px; margin: 10px 0; white-space: pre }
+  form { display: flex; gap: 8px } input { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid #c9bfae; border-radius: 10px } button { font: inherit; padding: 10px 18px; border: 0; border-radius: 10px; background: #b8562f; color: #fff }
+</style>
+
+<div id="window">
+  <svg id="lamp" width="360" viewBox="0 0 300 400">
+    <ellipse id="glow" cx="150" cy="170" rx="150" ry="140" fill="#ffd970" opacity="0" />
+    <path d="M144 200h12v150h-12z" fill="#8a7763" /><ellipse cx="150" cy="356" rx="62" ry="14" fill="#8a7763" />
+    <path id="shade" d="M95 80h110l45 130H50z" fill="#cfc6b8" />
+  </svg>
+  <div id="price">Make your own lamp</div>
+</div>
+<div id="right">
+  <h1>Little Lamp</h1>
+  <div id="chat"></div>
+  <div id="events"></div>
+  <form><input placeholder="How should your lamp look?" autofocus><button>Send</button></form>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const thread = crypto.randomUUID(), messages = [];
+
+// 1. What can this page do? The agent gets this list with each request.
+const tools = [{
+  name: "show_lamp", description: "Shows the lamp of the customer on the page.",
+  parameters: { type: "object", required: ["color", "size", "light"], properties: {
+    color: { type: "string", description: "a CSS color, for example #2e8b57" },
+    size: { type: "string", enum: ["small", "medium", "large"] },
+    light: { type: "boolean", description: "Is the light on?" } } } }];
+
+// 2. And this happens in the browser, if the agent calls it.
+function show_lamp({ color, size, light }) {
+  $("shade").style.fill = color;
+  $("glow").style.opacity = light ? 0.55 : 0;
+  $("lamp").style.width = { small: 220, medium: 360, large: 500 }[size] + "px";
+  return "The customer sees it now.";
+}
+
+function bubble(who, text = "") {
+  const div = Object.assign(document.createElement("div"), { className: who, textContent: text });
+  $("chat").append(div); div.scrollIntoView(); return div;
+}
+
+// 3. One request, and then the events come one after the other.
+async function run() {
+  let call, answer, text = "";
+  const response = await fetch("/agent", { method: "POST", headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
+    body: JSON.stringify({ threadId: thread, runId: crypto.randomUUID(), messages, tools, state: {}, context: [], forwardedProps: {} }) });
+  const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+  for (let rest = ""; ;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    const lines = (rest + value).split("\n"); rest = lines.pop();
+    for (const line of lines.filter((l) => l.startsWith("data:"))) {
+      const event = JSON.parse(line.slice(5));
+      $("events").textContent += `${event.type}  ${event.delta ? JSON.stringify(event.delta) : event.toolCallName ?? ""}\n`;
+      $("events").scrollTop = 1e6;
+      if (event.type === "TEXT_MESSAGE_START") answer = bubble("lamp");
+      if (event.type === "TEXT_MESSAGE_CONTENT") { answer.textContent = text += event.delta; answer.scrollIntoView(); }
+      if (event.type === "TOOL_CALL_START") call = { id: event.toolCallId, name: event.toolCallName, args: "" };
+      if (event.type === "TOOL_CALL_ARGS") call.args += event.delta;
+      if (event.type === "STATE_DELTA") for (const d of event.delta) if (d.path === "/price") $("price").textContent = d.value + " euros";
+    }
+  }
+  if (text) messages.push({ id: crypto.randomUUID(), role: "assistant", content: text });
+  if (call?.name === "show_lamp") {                       // 4. The agent wants something from the page
+    const result = show_lamp(JSON.parse(call.args));
+    messages.push({ id: crypto.randomUUID(), role: "assistant", toolCalls: [{ id: call.id, type: "function", function: { name: call.name, arguments: call.args } }] },
+                  { id: crypto.randomUUID(), role: "tool", toolCallId: call.id, content: result });
+    await run();                                          // and now it can go on
+  }
+}
+
+document.querySelector("form").onsubmit = async (submit) => {
+  submit.preventDefault();
+  const input = document.querySelector("input");
+  messages.push({ id: crypto.randomUUID(), role: "user", content: input.value });
+  bubble("you", input.value); input.value = "";
+  await run();
+};
+</script>

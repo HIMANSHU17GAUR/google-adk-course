@@ -1,0 +1,16 @@
+{
+  "catalogId": "https://little-lamp.example/parts.json",
+  "protocolVersion": "0.9",
+  "components": {
+    "Row": {"type": "object", "description": "Puts things next to each other.", "required": ["component", "children"],
+      "properties": {"component": {"const": "Row"}, "children": {"$ref": "common_types.json#/$defs/ChildList"}}},
+    "Card": {"type": "object", "description": "A white card. Its children are below each other.", "required": ["component", "children"],
+      "properties": {"component": {"const": "Card"}, "children": {"$ref": "common_types.json#/$defs/ChildList"}}},
+    "Lamp": {"type": "object", "description": "A picture of a lamp.", "required": ["component", "color"],
+      "properties": {"component": {"const": "Lamp"}, "color": {"type": "string", "description": "a CSS color"}}},
+    "Text": {"type": "object", "description": "One line of text.", "required": ["component", "text"],
+      "properties": {"component": {"const": "Text"}, "text": {"type": "string"}, "big": {"type": "boolean"}}},
+    "Button": {"type": "object", "description": "A button. A click sends the text in 'says' to the agent.", "required": ["component", "text", "says"],
+      "properties": {"component": {"const": "Button"}, "text": {"type": "string"}, "says": {"type": "string"}}}
+  }
+}

@@ -1,0 +1,10 @@
+[project]
+name = "red-fox"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk[a2a,mcp]==2.17.1",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]

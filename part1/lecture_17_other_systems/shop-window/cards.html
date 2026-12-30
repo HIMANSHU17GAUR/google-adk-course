@@ -1,0 +1,41 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Little Lamp: which one fits?</title>
+<style>
+  body { margin: 0; padding: 26px 40px; font: 18px/1.5 system-ui, sans-serif; background: #f4efe6; color: #2b2622 }
+  #answer { font-size: 21px; margin: 18px 0; min-height: 32px }
+  .Row { display: flex; gap: 22px } .Card { background: #fff; border-radius: 16px; padding: 20px 26px; width: 240px; text-align: center }
+  .big { font-size: 24px; font-weight: 700 }
+  button { font: inherit; padding: 9px 18px; border: 0; border-radius: 10px; background: #b8562f; color: #fff; margin-top: 10px }
+  form { display: flex; gap: 8px; width: 760px } input { flex: 1; font: inherit; padding: 10px 12px; border: 1px solid #c9bfae; border-radius: 10px } form button { margin: 0 }
+</style>
+<h2>Little Lamp: which one fits?</h2>
+<form><input placeholder="Where do you need a lamp?" autofocus><button>Send</button></form>
+<div id="answer"></div>
+<div id="screen"></div>
+<script>
+const session = crypto.randomUUID();
+const make = (tag, name, text = "") => Object.assign(document.createElement(tag), { className: name, textContent: text });
+
+// The agent says WHAT it wants. Here we decide HOW it looks.
+const DRAW = {
+  Row: (part, children) => { const div = make("div", "Row"); div.append(...children); return div; },
+  Card: (part, children) => { const div = make("div", "Card"); div.append(...children); return div; },
+  Text: (part) => make("div", part.big ? "big" : "", part.text),
+  Button: (part) => { const button = make("button", "", part.text); button.onclick = () => ask(part.says); return button; },
+  Lamp: (part) => { const div = make("div", "");
+    div.innerHTML = `<svg width="130" viewBox="0 0 300 380"><path d="M144 200h12v150h-12z" fill="#8a7763"/><ellipse cx="150" cy="356" rx="62" ry="14" fill="#8a7763"/><path class="shade" d="M95 80h110l45 130H50z"/></svg>`;
+    div.querySelector(".shade").style.fill = part.color; return div; },
+};
+
+async function ask(text) {
+  document.querySelector("input").value = text;
+  document.getElementById("answer").textContent = "…";
+  const answer = await (await fetch("/cards", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text, session }) })).json();
+  document.getElementById("answer").textContent = answer.text;
+  const byId = Object.fromEntries(answer.parts.map((part) => [part.id, part]));
+  const draw = (id) => DRAW[byId[id].component](byId[id], (byId[id].children ?? []).map(draw));
+  document.getElementById("screen").replaceChildren(...(byId.root ? [draw("root")] : []));
+}
+document.querySelector("form").onsubmit = (submit) => { submit.preventDefault(); ask(document.querySelector("input").value); };
+</script>
