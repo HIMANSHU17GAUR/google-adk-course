@@ -23,7 +23,7 @@ Playlist: [Part 1 on YouTube](https://www.youtube.com/playlist?list=PLDNeCbhHqMy
 | 15 | [Graph workflows in ADK 2](https://youtu.be/hzZwejluJIE) | [`lecture_15_workflows`](lecture_15_workflows) |
 | 16 | [Live and voice agents](https://youtu.be/7le3CM6fhJI) | [`lecture_16_live_voice`](lecture_16_live_voice) |
 | 17 | [Agents that work with other systems](https://youtu.be/DaRw0MUXa0g) | [`lecture_17_other_systems`](lecture_17_other_systems) |
-| 18 | Safety: callbacks, plugins and guardrails | coming soon |
+| 18 | [Safety: callbacks, plugins and guardrails](https://youtu.be/HhzrdMl1B3s) | [`lecture_18_safety`](lecture_18_safety) |
 | 19 | Testing and improving an agent | coming soon |
 | 20 | Watching an agent: logs, metrics and traces | coming soon |
 | 21 | From laptop to production on Google Cloud | coming soon |
