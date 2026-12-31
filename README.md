@@ -125,7 +125,7 @@ python token_count.py
 | 18 | [Safety: callbacks, plugins and guardrails](https://youtu.be/HhzrdMl1B3s) | [`lecture_18_safety`](part1/lecture_18_safety) |
 | 19 | [Testing and improving an agent](https://youtu.be/44BuhlirqKE) | [`lecture_19_testing`](part1/lecture_19_testing) |
 | 20 | [Watching an agent: logs, metrics and traces](https://youtu.be/2GMmpxBW-0U) | [`lecture_20_monitoring`](part1/lecture_20_monitoring) |
-| 21 | From laptop to production on Google Cloud | coming soon |
+| 21 | [From laptop to production on Google Cloud](https://youtu.be/o-n7J8dC7so) | [`lecture_21_production_google_cloud`](part1/lecture_21_production_google_cloud) |
 | 22 | Agents outside Google Cloud, and every connection | coming soon |
 
 ## Versions

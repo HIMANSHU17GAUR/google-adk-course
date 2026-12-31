@@ -1,0 +1,36 @@
+# The launch list of the company desk. A line without a proof is a wish.
+# proof = a command. It has to end without an error.
+[[line]]
+question = "Do our tests pass?"
+proof = "python -m pytest -q"
+person = "Omar"
+
+[[line]]
+question = "Does a missing setting stop the start?"
+proof = "python -m scripts.no_start"
+person = "Omar"
+
+[[line]]
+question = "Is there no key in our files?"
+proof = "python -m scripts.no_keys"
+person = "Omar"
+
+[[line]]
+question = "Are all versions fixed?"
+proof = "uv lock --check"
+person = "Omar"
+
+[[line]]
+question = "Is there a limit for each person and day?"
+proof = "grep -q CALLS server/settings.py"
+person = "Grace"
+
+[[line]]
+question = "Have 50 questions passed, also nasty ones?"
+proof = "test -f reports/fifty.txt"
+person = "Mia"
+
+[[line]]
+question = "Who gets the call at night?"
+proof = "test -f oncall.txt"
+person = ""

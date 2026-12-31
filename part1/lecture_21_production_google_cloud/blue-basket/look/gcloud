@@ -1,0 +1,15 @@
+#!/bin/sh
+# A gcloud that only reads the command out. Nothing leaves this computer.
+out="$(dirname "$0")/out"
+rm -rf "$out"
+echo "gcloud would now run:"
+for word in "$@"; do
+  case "$word" in
+    --*) printf '\n  %s ' "$word" ;;
+    *) printf '%s ' "$word" ;;
+  esac
+  if [ "$last" = "--source" ]; then cp -R "$word" "$out"; fi
+  last="$word"
+done
+printf '\n\n'
+if [ -d "$out" ]; then echo "The files are in look/out"; fi

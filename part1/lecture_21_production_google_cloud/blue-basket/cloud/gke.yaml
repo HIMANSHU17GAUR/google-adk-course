@@ -1,0 +1,43 @@
+# The same box on Google Kubernetes Engine. We only read this file, we don't create a cluster.
+apiVersion: v1
+kind: ServiceAccount          # the name badge of our program
+metadata:
+  name: desk-run
+---
+apiVersion: apps/v1
+kind: Deployment              # "I want two copies of this box. Always."
+metadata:
+  name: company-desk
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: company-desk}
+  template:
+    metadata:
+      labels: {app: company-desk}
+    spec:
+      serviceAccountName: desk-run
+      containers:
+        - name: desk
+          image: europe-west1-docker.pkg.dev/my-adk-project/agents/company-desk:1.0.0
+          ports: [{containerPort: 8080}]
+          envFrom:
+            - configMapRef: {name: desk-settings}   # project, location, login
+            - secretRef: {name: desk-database}      # the address of the database
+          resources:
+            requests: {cpu: 500m, memory: 512Mi}
+            limits: {memory: 1Gi}
+          readinessProbe:     # no guests before this answers
+            httpGet: {path: /health, port: 8080}
+          livenessProbe:      # no answer three times? Then a new copy
+            httpGet: {path: /health, port: 8080}
+            initialDelaySeconds: 20
+---
+apiVersion: v1
+kind: Service                 # one door for all copies
+metadata:
+  name: company-desk
+spec:
+  type: ClusterIP             # only inside of the cluster, not on the internet
+  selector: {app: company-desk}
+  ports: [{port: 80, targetPort: 8080}]
