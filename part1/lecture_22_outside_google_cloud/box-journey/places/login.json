@@ -1,0 +1,11 @@
+{
+  "universe_domain": "googleapis.com",
+  "type": "external_account",
+  "audience": "//iam.googleapis.com/projects/123456789012/locations/global/workloadIdentityPools/basement/providers/company-login",
+  "subject_token_type": "urn:ietf:params:oauth:token-type:jwt",
+  "token_url": "https://sts.googleapis.com/v1/token",
+  "credential_source": {
+    "file": "letter.txt"
+  },
+  "token_info_url": "https://sts.googleapis.com/v1/introspect"
+}

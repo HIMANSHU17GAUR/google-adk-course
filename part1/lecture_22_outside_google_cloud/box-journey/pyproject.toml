@@ -1,0 +1,19 @@
+[project]
+name = "box-journey"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk==2.17.1",
+    "asyncpg",
+    "aiosqlite",
+    "sqlalchemy[asyncio]",
+    "litellm",
+    "pyjwt[crypto]",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"

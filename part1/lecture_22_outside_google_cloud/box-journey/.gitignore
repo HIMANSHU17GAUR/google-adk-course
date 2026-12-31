@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.adk/
+*.db
+*.log
+.pytest_cache/
+look/out/
+*.pem
+letter.txt
+login-test.json
+*.dump
+*.tar.gz
+*.sum
+reports/
+island.db
+mainland.db

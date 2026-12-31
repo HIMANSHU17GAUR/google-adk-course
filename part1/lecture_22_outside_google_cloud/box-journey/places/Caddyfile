@@ -1,0 +1,4 @@
+https://desk.localhost {
+	tls internal
+	reverse_proxy desk:8080
+}

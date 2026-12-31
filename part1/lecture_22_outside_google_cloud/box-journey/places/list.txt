@@ -1,0 +1,3 @@
+oauth2.googleapis.com
+sts.googleapis.com
+aiplatform.googleapis.com
